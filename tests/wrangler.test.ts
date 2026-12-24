@@ -25,6 +25,10 @@ test("workers.dev and preview URLs are set explicitly", () => {
   expect(config.preview_urls).toBe(config.workers_dev);
 });
 
+test("serves interior-design.evanappel.me as a custom domain", () => {
+  expect(config.routes).toEqual([{ pattern: "interior-design.evanappel.me", custom_domain: true }]);
+});
+
 test("has a compatibility date", () => {
   expect(config.compatibility_date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
 });

@@ -90,7 +90,7 @@ Evan to adjudicate; nothing is auto-actioned.
   `npx wrangler deploy`, Node 26 from `.node-version`.
 - Nothing is created on GitHub, merged or deployed without Evan's explicit approval.
 
-## Open questions
+## Resolved questions
 
-- Keep the `*.workers.dev` URL on once the custom domain exists? Proposed: on, as power-mix
-  proposes (PR previews work; the page is public anyway).
+- `*.workers.dev` stays on alongside the custom domain (the proposed default, confirmed with the
+  decisions 2026-12-24): PR previews keep working, and the page is public anyway.
