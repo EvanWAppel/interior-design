@@ -7,16 +7,16 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
 ## A — Foundation (linear)
 
 - [x] T-00 Requirements interview → PRD, TASKS, DECISIONS drafts
-- [ ] T-01 Tooling: npm, Vite, TypeScript strict, Vitest + jsdom, ESLint + typescript-eslint,
+- [x] T-01 Tooling: npm, Vite, TypeScript strict, Vitest + jsdom, ESLint + typescript-eslint,
       prek, GitHub Actions `check`; `.gitignore` node_modules/dist; update `project.toml`
       commands + `CLAUDE.md` tool lines
-- [ ] T-02 Golden baseline: sha-guarded `tests/fixtures/original.html`; harness renders the
+- [x] T-02 Golden baseline: sha-guarded `tests/fixtures/original.html`; harness renders the
       original in jsdom and the TS page via `mount(document)`; body, CSS and head compared
-- [ ] T-03 Site checks: link hosts + https, CSP host allowlist, no network calls in `src/`
+- [x] T-03 Site checks: link hosts + https, CSP host allowlist, no network calls in `src/`
 
 ## B — Port (linear: each step moves code out of one script, so no fan-out)
 
-- [ ] T-04 Scaffold `index.html` + `src/style.css` + `src/main.ts` that runs the legacy script
+- [x] T-04 Scaffold `index.html` + `src/style.css` + `src/main.ts` that runs the legacy script
       body unchanged; golden goes green
 - [ ] T-05 Extract `data.ts` (palette, timeline, styles, LT, SHAFT) with types
 - [ ] T-06 Extract `draw.ts` primitives, unit tests first; id counter + defs made explicit

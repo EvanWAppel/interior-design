@@ -39,8 +39,12 @@ done = []
 
 [meta]
 description = "Interior styles field guide: eighteen decorating styles with sketches, palettes, telltale features and a timeline, led by the 1990s Global Village look"
+language = "typescript"
 
 [commands]
-setup = "uv sync"
-test = "uv run pytest -q"
-lint = "uv run ruff check ."
+setup = "npm ci && prek install"
+test = "npm test"
+lint = "npm run lint"
+typecheck = "npm run typecheck"
+dev = "npm run dev"
+deploy = "Workers Builds on merge to main (npm run build, npx wrangler deploy)"
