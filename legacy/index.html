@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interior styles field guide</title>
+<meta name="claude:search" content="An illustrated field guide to interior design styles and eras, led by a large feature on the 1990s Global Village aesthetic. Each style has a detailed, softly lit bedroom drawing, a colour palette, key features, materials and links to real photo examples. Also includes a timeline of when each style peaked. Like a decorating style quiz or mood board reference.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121615);--ink:light-dark(#1d1f1e,#ece8df);--soft:light-dark(#5b605d,#a9ada9);--line:light-dark(#e3e0d8,#2c3331);--card:light-dark(#ffffff,#181d1c);--teal:#173f43;--ochre:#e0a32e;--terra:#c1562e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.5vw,56px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:26px}
+a{color:inherit}
+p{margin:.5em 0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--teal);color:#f4ecdc}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero p{font-size:18px;max-width:34em;color:#e6dcc8}
+.hero .kick{color:var(--ochre);font-weight:600;margin-bottom:14px}
+.hero svg{width:100%;height:auto;display:block;border-radius:14px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.nav a{background:rgba(255,255,255,.1);border-radius:99px;padding:10px 16px;text-decoration:none;font-weight:500;font-size:15px}
+.nav a:hover,.nav a:focus-visible{background:var(--ochre);color:#1d1f1e;outline:none}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.gv{background:#f3e2c3;color:#2b1c12}
+:root[data-theme=dark] .gv{background:#2a1f16;color:#f1e3c9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .gv{background:#2a1f16;color:#f1e3c9}}
+.gv .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:28px}
+.gv h3{margin-bottom:10px;color:var(--terra)}
+.gv ul{margin:0;padding-left:1.1em}.gv li{margin:4px 0}
+.lead{font-size:19px;max-width:44em}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.sw div{flex:1 1 90px;border-radius:10px;overflow:hidden;background:rgba(255,255,255,.35);font-size:13px}
+.sw i{display:block;height:58px}
+.sw span{display:block;padding:6px 8px}
+.tips{margin-top:32px;border-top:2px solid var(--terra);padding-top:24px}
+.tips ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px 28px;padding-left:1.2em;margin:12px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.links a,.card .lk a{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--teal);color:#f4ecdc;text-decoration:none;font-weight:500;font-size:15px}
+.links a:hover,.card .lk a:hover{background:var(--terra)}
+.tl{margin-top:24px}
+.tl .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line)}
+.tl .tr{position:relative;height:18px}
+.tl .bar{position:absolute;top:0;height:18px;border-radius:9px;background:var(--teal)}
+:root[data-theme=dark] .tl .bar{background:#4c8f94}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tl .bar{background:#4c8f94}}
+.tl .bar.hot{background:var(--terra)}
+.tl .nm{font-size:15px}
+.tl .ax{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;font-size:13px;color:var(--soft)}
+.tl .ax div{position:relative;height:20px}.tl .ax span{position:absolute;transform:translateX(-50%)}
+@media(max-width:560px){.tl .row,.tl .ax{grid-template-columns:100px minmax(0,1fr)}.tl .nm{font-size:13px}}
+.note{font-size:14px;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card svg{display:block;width:100%;height:auto}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .era{color:var(--soft);font-size:14px}
+.card .tag{align-self:flex-start;font-size:13px;font-weight:600;border-radius:99px;padding:3px 10px;background:#f6dfb0;color:#5a3a12}
+.card .tag.mcm{background:#dfe9ea;color:#173f43}
+.card ul{margin:2px 0;padding-left:1.1em}.card li{margin:2px 0}
+.card .pal{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:6px 0}
+.card .pal i{flex:1}
+.card .mat{font-size:15px}
+.card .lk{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.card .lk a{padding:8px 12px;font-size:14px}
+.foot{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <div class="kick">A field guide to interior styles</div>
+   <h1>Find the room that feels like yours</h1>
+   <p>Eighteen decorating styles, each with a sketch, a palette, the features that give it away and links to real photos. It opens with a close look at the 1990s Global Village look.</p>
+   <nav class="nav" aria-label="Sections">
+    <a href="#global-village">Global Village</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#styles">All styles</a>
+   </nav>
+  </div>
+  <svg viewBox="0 0 640 440" role="img" aria-label="Sketch of a 1990s Global Village bedroom: sponge-painted terracotta wall, iron curtain rod with sun finials, sun plaque, papasan chair, kilim rug, palm and pierced metal lantern">
+   <defs>
+    <linearGradient id="hw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9894f"/><stop offset="1" stop-color="#b9572f"/></linearGradient>
+    <linearGradient id="hf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4a2a"/><stop offset="1" stop-color="#5a341c"/></linearGradient>
+    <linearGradient id="hwin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d48a"/><stop offset="1" stop-color="#e9a95a"/></linearGradient>
+    <pattern id="sponge" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="8" cy="10" r="7" fill="#e8a161" opacity=".35"/><circle cx="28" cy="26" r="9" fill="#a8482a" opacity=".25"/><circle cx="30" cy="6" r="4" fill="#f0b97a" opacity=".3"/></pattern>
+   </defs>
+   <rect width="640" height="440" fill="url(#hw)"/>
+   <rect width="640" height="330" fill="url(#sponge)"/>
+   <!-- stencil border -->
+   <g fill="#2f6f73" opacity=".85">
+    <rect x="0" y="40" width="640" height="6"/>
+    <g id="st"><path d="M20 58 q10 -12 20 0 q-10 12 -20 0z"/><circle cx="50" cy="58" r="3"/></g>
+   </g>
+   <g fill="#2f6f73" opacity=".85">
+    <path d="M80 58 q10 -12 20 0 q-10 12 -20 0z M140 58 q10 -12 20 0 q-10 12 -20 0z M200 58 q10 -12 20 0 q-10 12 -20 0z M260 58 q10 -12 20 0 q-10 12 -20 0z M320 58 q10 -12 20 0 q-10 12 -20 0z M380 58 q10 -12 20 0 q-10 12 -20 0z M440 58 q10 -12 20 0 q-10 12 -20 0z M500 58 q10 -12 20 0 q-10 12 -20 0z M560 58 q10 -12 20 0 q-10 12 -20 0z M620 58 q10 -12 20 0 q-10 12 -20 0z"/>
+    <circle cx="110" cy="58" r="3"/><circle cx="170" cy="58" r="3"/><circle cx="230" cy="58" r="3"/><circle cx="290" cy="58" r="3"/><circle cx="350" cy="58" r="3"/><circle cx="410" cy="58" r="3"/><circle cx="470" cy="58" r="3"/><circle cx="530" cy="58" r="3"/><circle cx="590" cy="58" r="3"/>
+   </g>
+   <!-- window with curtains -->
+   <rect x="380" y="100" width="170" height="190" rx="85" ry="85" fill="url(#hwin)"/>
+   <path d="M380 185 h170 M465 100 v190" stroke="#5a341c" stroke-width="5"/>
+   <path d="M360 92 h210" stroke="#2a1a10" stroke-width="5" stroke-linecap="round"/>
+   <g fill="#2a1a10"><circle cx="356" cy="92" r="9"/><circle cx="574" cy="92" r="9"/></g>
+   <g stroke="#2a1a10" stroke-width="2"><path d="M356 78v28M342 92h28M346 82l20 20M366 82l-20 20"/><path d="M574 78v28M560 92h28M564 82l20 20M584 82l-20 20"/></g>
+   <path d="M366 96 q-8 100 6 210 l34 0 q-18 -100 -6 -210z" fill="#5b2c4b"/>
+   <path d="M564 96 q8 100 -6 210 l-34 0 q18 -100 6 -210z" fill="#5b2c4b"/>
+   <path d="M376 200 q16 6 28 0 M554 200 q-16 6 -28 0" stroke="#e0a32e" stroke-width="4" fill="none"/>
+   <!-- sun plaque -->
+   <g transform="translate(170 150)">
+    <g fill="#e0a32e">
+     <path d="M0 -62 l8 22 -16 0z M0 62 l8 -22 -16 0z M-62 0 l22 8 0 -16z M62 0 l-22 8 0 -16z M44 -44 l-8 22 -14 -14z M-44 44 l8 -22 14 14z M44 44 l-22 -8 14 -14z M-44 -44 l22 8 -14 14z"/>
+    </g>
+    <circle r="36" fill="#e0a32e"/><circle r="36" fill="none" stroke="#8a5a14" stroke-width="3"/>
+    <path d="M-14 -6 q6 -6 12 0 M4 -6 q6 -6 12 0" stroke="#5a3a12" stroke-width="3" fill="none"/>
+    <path d="M-12 14 q12 10 24 0" stroke="#5a3a12" stroke-width="3" fill="none"/>
+   </g>
+   <!-- floor -->
+   <rect y="330" width="640" height="110" fill="url(#hf)"/>
+   <path d="M0 330 h640" stroke="#3a2010" stroke-width="3"/>
+   <!-- kilim rug -->
+   <g transform="translate(120 372)">
+    <path d="M0 0 h400 l30 52 h-460z" fill="#9c2f24"/>
+    <path d="M20 8 h360 l20 36 h-400z" fill="#e0a32e"/>
+    <path d="M40 16 h320 l12 20 h-344z" fill="#2f6f73"/>
+    <g fill="#f3e2c3"><path d="M60 26 l14 -8 14 8 -14 8z M130 26 l14 -8 14 8 -14 8z M200 26 l14 -8 14 8 -14 8z M270 26 l14 -8 14 8 -14 8z M330 26 l14 -8 14 8 -14 8z"/></g>
+   </g>
+   <!-- palm in terracotta pot -->
+   <g transform="translate(70 330)">
+    <path d="M-30 -60 h60 l-8 60 h-44z" fill="#b5532d"/>
+    <path d="M-34 -64 h68 v10 h-68z" fill="#9a4322"/>
+    <g fill="none" stroke="#5f7d3d" stroke-width="6" stroke-linecap="round">
+     <path d="M0 -64 q-10 -80 -60 -120"/><path d="M0 -64 q20 -90 60 -110"/><path d="M0 -64 q-4 -100 10 -170"/><path d="M0 -64 q-40 -40 -80 -50"/><path d="M0 -64 q40 -40 70 -40"/>
+    </g>
+    <g fill="#7d9a52"><ellipse cx="-62" cy="-182" rx="20" ry="7" transform="rotate(-40 -62 -182)"/><ellipse cx="62" cy="-176" rx="20" ry="7" transform="rotate(30 62 -176)"/><ellipse cx="10" cy="-234" rx="8" ry="22"/><ellipse cx="-82" cy="-114" rx="20" ry="7"/><ellipse cx="72" cy="-104" rx="18" ry="7"/></g>
+   </g>
+   <!-- papasan chair -->
+   <g transform="translate(300 352)">
+    <ellipse cx="0" cy="8" rx="80" ry="12" fill="#3a2010" opacity=".5"/>
+    <path d="M-40 6 q40 -40 80 0 l-12 0 q-28 -24 -56 0z" fill="#b98a4c"/>
+    <path d="M-96 -70 a96 52 0 0 0 192 0 z" fill="#d1a565"/>
+    <path d="M-96 -70 a96 52 0 0 0 192 0" fill="none" stroke="#8a5f2c" stroke-width="5"/>
+    <g stroke="#a77a40" stroke-width="2" opacity=".7"><path d="M-70 -50 q70 30 140 0 M-50 -32 q50 20 100 0 M-80 -64 q80 40 160 0"/></g>
+    <ellipse cx="0" cy="-74" rx="92" ry="20" fill="#7d3b5b"/>
+    <ellipse cx="0" cy="-76" rx="80" ry="14" fill="#934a6c"/>
+    <!-- mudcloth throw -->
+    <path d="M10 -84 l50 -8 l20 40 l-44 10z" fill="#f1e3c9"/>
+    <g stroke="#2b1c12" stroke-width="2.5"><path d="M20 -78 l36 -6 M26 -66 l38 -6 M32 -54 l38 -6"/></g>
+   </g>
+   <!-- lantern -->
+   <g transform="translate(600 330)">
+    <path d="M-18 -60 h36 l6 50 h-48z" fill="#4a3a2a"/>
+    <path d="M-12 -74 h24 l6 14 h-36z" fill="#3a2c20"/>
+    <circle cy="-80" r="5" fill="#3a2c20"/>
+    <g fill="#ffd27a"><circle cx="-8" cy="-48" r="3"/><circle cx="6" cy="-44" r="3"/><circle cx="-4" cy="-30" r="3"/><circle cx="10" cy="-24" r="3"/><circle cx="-12" cy="-18" r="3"/><circle cx="0" cy="-60" r="2"/></g>
+   </g>
+   <!-- baskets -->
+   <g transform="translate(470 330)">
+    <path d="M-30 -40 h60 l-6 40 h-48z" fill="#c9a06a"/><path d="M-30 -40 h60" stroke="#8a5f2c" stroke-width="4"/>
+    <g stroke="#a3793f" stroke-width="2"><path d="M-27 -30 h54 M-26 -20 h52 M-25 -10 h50"/></g>
+   </g>
+  </svg>
+ </div>
+</header>
+
+<section class="band gv" id="global-village">
+ <div class="wrap">
+  <h2>Global Village, the look of the 1990s</h2>
+  <p class="lead">From about 1991 to 2001, American shops and cafés sold a cosy, hand-made version of "the whole world": Moroccan lanterns, Indonesian rattan, African mudcloth, Mexican pottery and Southwestern suns, all in one warm room. The name comes from the Consumer Aesthetics Research Institute (CARI), which catalogues late-20th-century looks. Think early Starbucks and independent coffeehouses, Pier 1 Imports, Cost Plus World Market and the hand-lettered ads of the era. It is optimistic, earthy, slightly crafty, and very good at making a room feel lived in.</p>
+
+  <div class="grid">
+   <div>
+    <h3>What gives it away</h3>
+    <ul>
+     <li>Sponge-painted, rag-rolled or faux-plaster walls in warm earth tones</li>
+     <li>Stencilled borders: vines, spirals, suns, moons and stars</li>
+     <li>Wrought-iron curtain rods, candle holders and headboards with curly ends</li>
+     <li>Rattan, wicker and papasan chairs; woven baskets everywhere</li>
+     <li>Kilim and dhurrie rugs, batik and mudcloth throws, tapestries on the wall</li>
+     <li>Hand-painted pottery, terracotta pots, papier-mâché and carved wooden figures</li>
+     <li>Pierced metal or star lanterns, beeswax candles, incense</li>
+     <li>Hand-drawn squiggles and "brush" lettering on menus, signs and packaging</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Materials</h3>
+    <ul>
+     <li>Rattan, wicker, bamboo, seagrass</li>
+     <li>Wrought or black iron</li>
+     <li>Terracotta and glazed earthenware</li>
+     <li>Distressed or dark-stained pine, teak, mango wood</li>
+     <li>Jute and sisal rugs layered under woven ones</li>
+     <li>Cotton gauze, batik, block print, chenille, mudcloth</li>
+     <li>Hammered copper and brass</li>
+    </ul>
+    <h3 style="margin-top:22px">Close relatives</h3>
+    <p>Bohemian, Tuscan, Shabby chic and Maximalism, all below, share its layering and warmth. Southwestern decor of the same years feeds it the suns, cacti and Kokopelli figures.</p>
+   </div>
+   <div>
+    <h3>Its colours</h3>
+    <div class="sw" id="gvsw"></div>
+    <p class="note" style="color:inherit;opacity:.8">Spice-market colours: one warm wall, deep jewel textiles, cream to rest the eye.</p>
+   </div>
+  </div>
+
+  <div class="tips">
+   <h3>Bringing it into a bedroom today</h3>
+   <ol>
+    <li>Start with one warm wall: terracotta, ochre or a soft clay. A limewash or textured plaster paint gives the 90s sponge effect without looking dated.</li>
+    <li>Swap the curtain rod for black iron with a curly or sun finial, and hang a gauzy or block-printed panel.</li>
+    <li>Layer a flat-woven kilim or dhurrie over a jute rug.</li>
+    <li>Add one rattan or wicker piece: a papasan, a peacock chair, a headboard or a bedside table.</li>
+    <li>Pile the bed with mixed textiles: a mudcloth or batik throw, a quilt, cushions in eggplant, teal and mustard.</li>
+    <li>Group small hand-made things: a pierced lantern, terracotta pots, a carved box, a hand-painted bowl.</li>
+    <li>Add a big leafy plant, a palm or a pothos trailing from a hanging basket.</li>
+    <li>Buy real hand-made pieces from the cultures you borrow from where you can, and avoid copies of sacred objects.</li>
+   </ol>
+  </div>
+
+  <div class="links">
+   <a href="https://cari.institute/aesthetics/global-village-coffeehouse" target="_blank" rel="noopener">CARI gallery of real examples</a>
+   <a href="https://en.wikipedia.org/wiki/Global_Village_Coffeehouse" target="_blank" rel="noopener">Wikipedia article</a>
+   <a href="https://www.pinterest.com/search/pins/?q=global%20village%20coffeehouse%20aesthetic%20bedroom" target="_blank" rel="noopener">Bedroom photos on Pinterest</a>
+   <a href="https://www.google.com/search?tbm=isch&q=90s+global+village+aesthetic+interior" target="_blank" rel="noopener">Image search</a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="timeline">
+ <div class="wrap">
+  <h2>When each style peaked</h2>
+  <p class="note">Rough years each look was most popular in American homes. Many never fully go away.</p>
+  <div class="tl" id="tl"></div>
+ </div>
+</section>
+
+<section class="band" id="styles" style="padding-top:0">
+ <div class="wrap">
+  <h2>Seventeen more styles</h2>
+  <p class="note">Tags show which styles sit close to Global Village, and which share roots with mid-century modern (worth knowing if that is a look to avoid).</p>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+
+<footer class="band foot">
+ <div class="wrap">Sketches and palettes are illustrations drawn for this guide; the photo links open real examples on other sites. Mid-century modern has its own separate guide.</div>
+</footer>
+
+<script>
+{
+const gv=[['#c1562e','Terracotta'],['#e0a32e','Ochre'],['#8a9a6b','Sage'],['#2f6f73','Deep teal'],['#5b2c4b','Eggplant'],['#9c2f24','Paprika'],['#f1e3c9','Raw cotton'],['#5a341c','Cocoa']];
+document.getElementById('gvsw').innerHTML=gv.map(([c,n])=>`<div><i style="background:${c}"></i><span>${n}</span></div>`).join('');
+
+const tl=[['Victorian',1837,1901],['Art Deco',1922,1940],['Hollywood Regency',1935,1965],['Scandinavian',1950,2026],['Traditional',1900,2026],['Bohemian',1965,1979],['Memphis',1981,1988],['Shabby chic',1989,2006],['Global Village',1991,2001,1],['Tuscan',1993,2008],['Minimalism',1995,2026],['Industrial',2003,2020],['Coastal',1995,2026],['Modern farmhouse',2013,2024],['Maximalism',2018,2026],['Cottagecore',2018,2026],['Dark academia',2016,2026],['Japandi',2019,2026]];
+const a=1830,b=2026,x=y=>((y-a)/(b-a)*100).toFixed(2);
+document.getElementById('tl').innerHTML=tl.map(([n,s,e,h])=>`<div class="row"><div class="nm">${n}</div><div class="tr"><div class="bar${h?' hot':''}" style="left:${x(s)}%;width:${Math.max(1.2,x(e)-x(s))}%" title="${s}–${e===2026?'today':e}"></div></div></div>`).join('')+
+ `<div class="ax"><div></div><div>${[1850,1900,1950,2000].map(y=>`<span style="left:${x(y)}%">${y}</span>`).join('')}</div></div>`;
+
+// detailed bedroom sketches, one per style
+let gi=0,defs=[];
+const G=(a,b,h)=>{const id='g'+(++gi);defs.push(`<linearGradient id="${id}" x1="0" y1="0" x2="${h?1:0}" y2="${h?0:1}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`);return `url(#${id})`};
+const PT=(w,h,inner)=>{const id='p'+(++gi);defs.push(`<pattern id="${id}" width="${w}" height="${h}" patternUnits="userSpaceOnUse">${inner}</pattern>`);return `url(#${id})`};
+const sh=(x,y,rx,ry=5)=>`<ellipse cx="${x}" cy="${y}" rx="${rx*1.05}" ry="${ry*1.6}" fill="#000" opacity=".28" filter="url(#blr)"/>`;
+const R=(x,y,w,h,f,ex='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${ex}/>`;
+const planks=(c,y=170)=>`${R(0,y,380,60,c)}<g stroke="#000" stroke-opacity=".1" stroke-width="1.5">${[...Array(7)].map((_,i)=>`<path d="M${i*60+(i%2?20:0)} ${y}l${-30+i*8} 60"/>`).join('')}<path d="M0 ${y+18}h380M0 ${y+38}h380"/></g>`;
+const tiles=(c,y=170)=>`${R(0,y,380,60,c)}<g stroke="#000" stroke-opacity=".14" stroke-width="1.5">${[...Array(13)].map((_,i)=>`<path d="M${190+(i-6)*30} ${y}L${190+(i-6)*70} 230"/>`).join('')}<path d="M0 ${y+14}h380M0 ${y+32}h380"/></g>`;
+const win=(x,y,w,h,o={})=>{const f=o.frame||'#fff',k=o.sky||G('#bcdbe6','#eef6f4');let s=o.arch?`<path d="M${x} ${y+h}V${y+w/2}a${w/2} ${w/2} 0 0 1 ${w} 0V${y+h}z" fill="${k}"/>`:R(x,y,w,h,k);
+ s+=o.view||'';const m=o.mull||'cross';
+ if(m==='cross')s+=`<path d="M${x+w/2} ${y}v${h}M${x} ${y+h/2}h${w}" stroke="${f}" stroke-width="4"/>`;
+ if(m==='grid'){for(let i=1;i<(o.n||3);i++)s+=`<path d="M${x+w*i/(o.n||3)} ${y}v${h}" stroke="${f}" stroke-width="3"/>`;for(let j=1;j<(o.m||4);j++)s+=`<path d="M${x} ${y+h*j/(o.m||4)}h${w}" stroke="${f}" stroke-width="3"/>`;}
+ s+=o.arch?`<path d="M${x} ${y+h}V${y+w/2}a${w/2} ${w/2} 0 0 1 ${w} 0V${y+h}" fill="none" stroke="${f}" stroke-width="5"/>`:`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${f}" stroke-width="5"/>`;
+ s+=R(x-6,y+h,w+12,5,f);
+ if(o.curt){const c=o.curt;s+=`<path d="M${x-14} ${y-8}q-4 ${h/2} 4 ${h+14}h16q-10 ${-h/2} 2 ${-h-14}z" fill="${c}"/><path d="M${x+w+14} ${y-8}q4 ${h/2} -4 ${h+14}h-16q10 ${-h/2} -2 ${-h-14}z" fill="${c}"/><path d="M${x-20} ${y-9}h${w+40}" stroke="${o.rod||'#333'}" stroke-width="3" stroke-linecap="round"/>`}
+ return s};
+const plant=(x,y,pot,k='fid')=>{let l='';
+ if(k==='fid')l=`<path d="M${x} ${y-18}v-50" stroke="#4d6b35" stroke-width="3"/>`+[[-12,-62],[10,-56],[-10,-44],[12,-38],[0,-74],[-14,-30]].map(([a,b])=>`<ellipse cx="${x+a}" cy="${y+b}" rx="9" ry="13" fill="${b%4?'#5f8a45':'#4d7a3a'}" transform="rotate(${a*3} ${x+a} ${y+b})"/>`).join('');
+ if(k==='palm')l=`<g stroke="#5f8a45" stroke-width="4" fill="none" stroke-linecap="round"><path d="M${x} ${y-18}q-6 -30 -30 -46"/><path d="M${x} ${y-18}q4 -36 26 -50"/><path d="M${x} ${y-18}q0 -40 2 -62"/><path d="M${x} ${y-18}q-20 -14 -38 -16"/><path d="M${x} ${y-18}q18 -16 36 -14"/></g>`;
+ if(k==='snake')l=[-8,-3,2,7].map((a,i)=>`<path d="M${x+a} ${y-18}q${-3+i*2} -24 ${a/2} -${34+i%2*10}q4 14 4 ${34+i%2*10}z" fill="${i%2?'#5f7d3d':'#47683a'}"/>`).join('');
+ if(k==='trail')l=`<ellipse cx="${x}" cy="${y-20}" rx="16" ry="6" fill="#5f8a45"/>`+[-12,-2,10].map(a=>`<path d="M${x+a} ${y-18}q${a} 30 ${a/2} 50" stroke="#5f8a45" stroke-width="2" fill="none"/>`+[10,22,34,46].map(d=>`<ellipse cx="${x+a+a/2*(d/46)}" cy="${y-18+d}" rx="4" ry="3" fill="#6b9a4c"/>`).join('')).join('');
+ if(k==='branch')l=`<path d="M${x} ${y-18}q-4 -30 -16 -52M${x} ${y-24}q8 -20 22 -34" stroke="#4a3a2a" stroke-width="2" fill="none"/>`+[[-14,-62],[-8,-50],[18,-52],[12,-44],[-4,-40]].map(([a,b])=>`<circle cx="${x+a}" cy="${y+b}" r="3" fill="${o2}"/>`).join('');
+ return l+`<path d="M${x-12} ${y-20}h24l-3 20h-18z" fill="${pot}"/>`+sh(x,y+1,16,3)};
+let o2='#e8b4b8';
+const books=(x,y,w,cs)=>{let s='',i=0,cx=x;while(cx<x+w-6){const bw=5+(i*7)%5,bh=18+(i*11)%9;s+=R(cx,y-bh,bw,bh,cs[i%cs.length]);cx+=bw+1;i++}return s};
+const frame=(x,y,w,h,f,inner)=>`${R(x-4,y-4,w+8,h+8,f)}<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">${inner}</svg>`;
+const tlamp=(x,y,base,shade,ex='')=>`<path d="M${x-6} ${y}q-6 -12 0 -20h12q6 8 0 20z" fill="${base}"/><path d="M${x} ${y-20}v-6" stroke="#333" stroke-width="2"/><path d="M${x-14} ${y-26}l5 -18h18l5 18z" fill="${shade}"/>${ex}<path d="M${x-30} ${y-26}q30 26 60 0" fill="#fff6d0" opacity=".15"/>`;
+const stand=(x,y,w,h,c,leg='#0000')=>`${R(x,y-h,w,h,c,'rx="2"')}${R(x,y-h,w,4,'#fff','opacity=".15"')}${R(x,y-h,w,h,'url(#side)','rx="2"')}<path d="M${x+3} ${y-h/2}h${w-6}" stroke="#000" stroke-opacity=".2"/><circle cx="${x+w/2}" cy="${y-h*0.72}" r="1.8" fill="#c9a13d"/>${sh(x+w/2,y+1,w/1.6,3)}`;
+const bed=(x,w,o)=>{const y=170,hb=o.hb||'',top=y-38;
+ return `${sh(x+w/2,y+2,w/1.8,6)}${hb}${R(x,top,w,30,o.duvet,'rx="5"')}${o.pat||''}${R(x,top,w,30,'url(#dv)','rx="5"')}${R(x,top+22,w,16,o.skirt||o.duvet,'rx="3"')}${R(x,top+22,w,16,'#000','opacity=".1" rx="3"')}${(o.pil||[]).map((c,i,a)=>`<rect x="${x+8+i*((w-16)/a.length)}" y="${top-14+(i%2?3:0)}" width="${(w-16)/a.length-4}" height="${16-(i%2?3:0)}" rx="7" fill="${c}"/><rect x="${x+8+i*((w-16)/a.length)}" y="${top-14+(i%2?3:0)}" width="${(w-16)/a.length-4}" height="${16-(i%2?3:0)}" rx="7" fill="url(#pl)"/>`).join('')}${o.thr?`<path d="M${x+w*0.55} ${top+1}h${w*0.45}v${34}h${-w*0.45}q-6 -18 0 -34z" fill="${o.thr}"/>${o.thrp||''}`:''}${o.leg?`<path d="M${x+4} ${y-2}v6M${x+w-4} ${y-2}v6" stroke="${o.leg}" stroke-width="5"/>`:''}`};
+const rug=(cx,cy,rx,ry,c1,c2,c3)=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${c1}"/><ellipse cx="${cx}" cy="${cy}" rx="${rx-10}" ry="${ry-4}" fill="none" stroke="${c2}" stroke-width="3"/>${c3?`<ellipse cx="${cx}" cy="${cy}" rx="${rx*0.45}" ry="${ry*0.45}" fill="${c3}"/>`:''}`;
+const trap=(x1,x2,y,c1,c2,c3,pat='')=>`<path d="M${x1} ${y}h${x2-x1}l24 46h${-(x2-x1)-48}z" fill="${c1}"/><path d="M${x1+6} ${y+5}h${x2-x1-12}l18 36h${-(x2-x1)-24}z" fill="none" stroke="${c2}" stroke-width="3"/>${pat}`;
+
+const SC={
+'Bohemian':()=>{o2='#e8b4b8';return `${R(0,0,380,230,'#efe3d0')}${win(250,34,70,104,{arch:1,frame:'#b88a5a',sky:G('#f6d79a','#f2ead6'),mull:'none',curt:'#f6efe2',rod:'#8a5f2c'})}
+${planks('#c59a6a')}${trap(60,290,180,'#c9a26b','#8a5f2c','')}${trap(90,270,186,'#a4442b','#e0a32e','',`<g fill="#f1e3c9">${[120,150,180,210,240].map(x=>`<path d="M${x} 205l8 -6 8 6 -8 6z"/>`).join('')}</g>`)}
+<g transform="translate(150 22)"><path d="M0 0h70" stroke="#8a5f2c" stroke-width="3"/>${[...Array(9)].map((_,i)=>`<path d="M${4+i*8} 0q${i%2?4:-4} 24 0 ${40+(i%3)*8}" stroke="#f6efe2" stroke-width="2.5" fill="none"/>`).join('')}<path d="M4 18l31 22 31 -22M4 30l31 22 31 -22" stroke="#f6efe2" stroke-width="2" fill="none"/></g>
+${bed(100,170,{duvet:'#f4ebd9',pil:['#d78b2e','#a4442b','#7a8a5a','#e7c9a3'],thr:'#d78b2e',thrp:`<g stroke="#a4442b" stroke-width="2">${[0,1,2,3].map(i=>`<path d="M${200+i*16} 134v34"/>`).join('')}</g>`,hb:`<rect x="96" y="104" width="178" height="30" rx="3" fill="#b88a5a"/>`})}
+${R(26,152,40,18,'#a4442b','rx="9"')}${R(32,142,30,14,'#d78b2e','rx="7"')}${sh(46,171,24,3)}
+<path d="M70 0v40" stroke="#8a5f2c" stroke-width="1.5"/>${plant(70,62,'#c9a26b','trail')}
+<path d="M340 0v30" stroke="#333" stroke-width="1.5"/><path d="M322 46q18 -22 36 0z" fill="#c9a26b"/><g stroke="#8a5f2c" stroke-width="1"><path d="M326 42l28 0M330 37l20 0"/></g>
+${plant(330,170,'#a4442b','fid')}${stand(284,170,26,28,'#8a5f2c')}<path d="M290 142q7 -14 14 0" fill="#c9a26b"/>
+<g fill="#ffd98a">${[...Array(10)].map((_,i)=>`<circle cx="${100+i*18}" cy="${12+Math.abs(5-i)*2}" r="2"/>`).join('')}</g><path d="M96 10q90 30 180 0" stroke="#555" stroke-width=".8" fill="none"/>`},
+
+'Tuscan':()=>`${R(0,0,380,230,G('#e3b877','#c98d4e'))}<g fill="#f0c98a" opacity=".35">${[[40,60,30],[120,30,22],[300,50,26],[220,110,30],[60,130,20]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*0.7}"/>`).join('')}</g>
+${R(0,0,380,14,'#5a341c')}${[30,110,190,270,350].map(x=>R(x-8,0,16,22,'#5a341c')+R(x-8,18,16,4,'#3a2010')).join('')}
+${win(250,40,72,100,{arch:1,frame:'#3a2414',mull:'cross',sky:G('#a9c9d9','#e8e4c8'),view:`<path d="M250 140q20 -20 36 -10q20 -16 36 -6v16h-72z" fill="#8a9a5a"/><path d="M268 130q3 -26 6 0zM300 128q3 -30 6 0z" fill="#3e5a2c"/>`})}${R(236,44,12,92,'#5f7340')}${R(324,44,12,92,'#5f7340')}<g stroke="#4a5a32">${[54,66,78,90,102,114,126].map(y=>`<path d="M237 ${y}h10M325 ${y}h10"/>`).join('')}</g>
+${tiles('#b35f36')}${trap(80,280,182,'#6b6b3a','#d8b04a','')}
+<g fill="none" stroke="#1e1e1e" stroke-width="3"><path d="M96 170V96M274 170V96M96 104q89 -36 178 0M96 128h178"/>${[120,148,176,204,232,258].map(x=>`<path d="M${x} 128v-${x>150&&x<220?24:16}q-8 -8 0 -14"/>`).join('')}</g><g fill="#1e1e1e"><circle cx="96" cy="94" r="5"/><circle cx="274" cy="94" r="5"/></g>
+${bed(100,170,{duvet:'#e9dcc0',skirt:'#7a3b2e',pil:['#7a3b2e','#d8b04a','#7a3b2e'],thr:'#6b6b3a'})}
+${stand(30,170,44,40,'#5a341c')}${tlamp(52,130,'#b35f36','#e9dcc0')}
+<g transform="translate(345 170)">${sh(0,1,18,3)}<path d="M-14 0q-10 -26 2 -42h24q12 16 2 42z" fill="#b35f36"/><path d="M-10 -42h20v-6h-20z" fill="#9a4a2a"/><path d="M0 -48q-6 -20 -16 -30M0 -48q6 -24 14 -32M0 -48v-36" stroke="#5a5a3a" stroke-width="1.5" fill="none"/>${[[-14,-74],[12,-76],[0,-82],[-8,-62],[8,-64]].map(([a,b])=>`<ellipse cx="${a}" cy="${b}" rx="5" ry="2" fill="#8a9a6a" transform="rotate(${a*3} ${a} ${b})"/>`).join('')}</g>
+${frame(140,44,90,40,'#8a6a2a',`${R(0,0,90,40,'#e9dcc0')}<g fill="#5b2c4b">${[[30,20],[36,16],[42,20],[36,24],[33,28],[39,28],[36,32]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="4"/>`).join('')}</g><path d="M36 12q4 -8 10 -6" stroke="#5a5a3a" stroke-width="2" fill="none"/><ellipse cx="62" cy="28" rx="12" ry="8" fill="#d8b04a"/>`)}`,
+
+'Shabby chic':()=>`${R(0,0,380,230,PT(28,28,`${R(0,0,28,28,'#f7efe9')}<circle cx="7" cy="7" r="3.5" fill="#e8b4b8" opacity=".7"/><circle cx="21" cy="21" r="3.5" fill="#e8b4b8" opacity=".7"/><path d="M10 9l3 2M24 23l3 2" stroke="#b9cfa8" stroke-width="2"/>`))}
+${R(0,112,380,58,'#fbf8f4')}<g stroke="#e3dbd0" stroke-width="2" fill="none">${[0,1,2,3,4].map(i=>`<rect x="${10+i*76}" y="120" width="64" height="42"/>`).join('')}</g>${R(0,110,380,4,'#efe6dc')}
+${planks('#e6dccd')}${rug(190,198,140,18,'#f2e3e3','#d6b0b0','#e8d6d6')}
+<g transform="translate(190 0)"><path d="M0 0v18" stroke="#c9bfae" stroke-width="2"/><path d="M-26 30q26 -16 52 0M-20 22q20 -10 40 0" stroke="#d6cdbd" stroke-width="3" fill="none"/>${[-24,-12,0,12,24].map(x=>`<path d="M${x} ${30-Math.abs(x)/3}v8" stroke="#c9d9e2" stroke-width="1.5"/><circle cx="${x}" cy="${40-Math.abs(x)/3}" r="2.2" fill="#dbe9f0"/>`).join('')}${[-26,-13,0,13,26].map(x=>`<path d="M${x-2} ${26-Math.abs(x)/4}h4v-6h-4z" fill="#fff"/>`).join('')}</g>
+<g fill="none" stroke="#d6cbbb" stroke-width="4"><path d="M100 170V84M280 170V84M100 92q90 -40 180 0"/><path d="M120 120q0 -16 14 -16q14 0 14 16M160 112q0 -16 14 -16q14 0 14 16M198 112q0 -16 14 -16q14 0 14 16M236 120q0 -16 14 -16q14 0 14 16"/></g><g fill="#d6cbbb"><circle cx="100" cy="82" r="5"/><circle cx="280" cy="82" r="5"/></g>
+${bed(104,172,{duvet:PT(22,22,`${R(0,0,22,22,'#fbf6f2')}<circle cx="11" cy="11" r="6" fill="#efc2c4"/><circle cx="11" cy="11" r="3" fill="#e39ea3"/><path d="M4 18q3 -4 6 -2" stroke="#a9c29a" stroke-width="2" fill="none"/>`),skirt:'#fbf8f4',pil:['#fbf8f4','#e5c3c3','#b9cfd9','#fbf8f4'],pat:`<path d="M104 154q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0q8 6 16 0" stroke="#e6dcd0" stroke-width="2" fill="none"/>`})}
+${stand(30,170,46,44,'#f3eee6')}<g stroke="#c9bfae" stroke-width="1"><path d="M34 140l6 4M66 158l4 -3" /></g><path d="M44 126q-4 -10 6 -14h8q10 4 6 14z" fill="#b9cfd9"/>${[[48,108],[56,106],[52,102],[60,110]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="4" fill="#efc2c4"/>`).join('')}
+${frame(300,40,50,60,'#efe6dc',`${R(0,0,50,60,G('#dfe7ea','#f7f7f5'))}`)}<path d="M296 36q29 -14 58 0" stroke="#efe6dc" stroke-width="6" fill="none"/>
+${stand(300,170,48,40,'#f3eee6')}${R(306,124,8,6,'#b9cfd9')}${R(316,120,8,10,'#e5c3c3')}${R(326,122,14,8,'#efe6dc')}`,
+
+'Maximalism':()=>`${R(0,0,380,230,PT(30,30,`${R(0,0,30,30,'#1f5c4a')}<path d="M0 15q7.5 -10 15 0t15 0" stroke="#2c7a62" stroke-width="3" fill="none"/>`))}${R(0,0,380,10,'#d14a6a')}
+${[[22,20,40,50,'#c9a13d','#e0a32e'],[72,18,30,30,'#111','#d14a6a'],[110,14,50,36,'#c9a13d','#3a4fa0'],[168,20,30,40,'#fff','#e0a32e'],[206,12,60,44,'#d14a6a','#f6c7d1'],[274,18,36,36,'#c9a13d','#2c7a62'],[318,14,44,56,'#111','#e0a32e'],[22,78,30,24,'#fff','#d14a6a'],[60,62,40,40,'#c9a13d','#f6c7d1'],[318,80,44,26,'#c9a13d','#3a4fa0']].map(([x,y,w,h,f,c],i)=>frame(x,y,w,h,f,`${R(0,0,w,h,c)}${i%3==0?`<circle cx="${w/2}" cy="${h/2}" r="${Math.min(w,h)/3}" fill="#fff" opacity=".6"/>`:i%3==1?`<path d="M0 ${h}L${w/2} ${h/3}L${w} ${h}z" fill="#111" opacity=".35"/>`:`<path d="M0 ${h*0.6}q${w/2} -${h/2} ${w} 0v${h}h-${w}z" fill="#fff" opacity=".35"/>`}`)).join('')}
+${planks('#5a2a2a')}${trap(70,300,182,PT(14,14,`${R(0,0,14,14,'#e0a32e')}<path d="M3 4q4 -3 6 1q-2 4 -6 2z" fill="#3a2414"/><circle cx="11" cy="11" r="2" fill="#3a2414"/>`),'#111','')}
+<path d="M98 136V92q0 -14 14 -14q8 -14 22 -2q12 -14 26 0q12 -14 26 0q12 -14 26 0q14 -12 24 2q14 0 14 14v44z" fill="#d14a6a"/>${[124,150,176,202,228].map(x=>`<path d="M${x} 82v52" stroke="#000" stroke-opacity=".15" stroke-width="2"/>`).join('')}
+${bed(104,172,{duvet:PT(16,16,`${R(0,0,8,16,'#f6c7d1')}${R(8,0,8,16,'#fff')}`),skirt:'#3a4fa0',pil:['#e0a32e','#3a4fa0','#2c7a62','#d14a6a'],thr:PT(10,10,`${R(0,0,10,10,'#e0a32e')}<circle cx="5" cy="5" r="2.5" fill="#d14a6a"/>`)})}
+${stand(36,170,46,40,'#3a4fa0')}${tlamp(58,130,'#e0a32e','#d14a6a',`<g fill="#e0a32e">${[-12,-6,0,6,12].map(a=>`<path d="M${58+a} 104v4" stroke="#e0a32e" stroke-width="1.5"/>`).join('')}</g>`)}
+${stand(296,170,50,40,'#e0a32e')}${books(300,130,40,['#d14a6a','#3a4fa0','#111','#fff','#2c7a62'])}${plant(352,170,'#d14a6a','fid')}`,
+
+'Traditional':()=>`${R(0,0,380,230,'#e9e1cf')}${R(0,0,380,10,'#fbf6ea')}${R(0,10,380,4,'#d6ccb6')}
+${R(0,112,380,58,'#f3ecdc')}${R(0,110,380,5,'#d6ccb6')}<g stroke="#d6ccb6" stroke-width="2" fill="none">${[0,1,2,3,4,5].map(i=>`<rect x="${8+i*64}" y="122" width="52" height="40"/>`).join('')}</g>
+${planks('#6a4a30')}${trap(70,310,182,'#6b2e2e','#c9a86a','',`<rect x="140" y="196" width="100" height="16" fill="#1f3a5f"/><g fill="#c9a86a">${[150,170,190,210,230].map(x=>`<path d="M${x} 204l5 -5 5 5 -5 5z"/>`).join('')}</g>`)}
+<path d="M110 136V80q80 -36 160 0v56z" fill="#1f3a5f"/>${[130,150,170,190,210,230,250].map(x=>[96,112].map(y=>`<circle cx="${x}" cy="${y-(x>150&&x<230?6:0)}" r="1.6" fill="#c9a86a"/>`).join('')).join('')}
+${frame(160,30,60,40,'#c9a86a',`${R(0,0,60,40,G('#c9d6d0','#e9dcbf'))}<path d="M0 30q20 -14 30 -4t30 -6v20h-60z" fill="#6a7a4a"/><circle cx="44" cy="12" r="5" fill="#f2e2b0"/>`)}
+${bed(104,172,{duvet:'#f7f2e6',skirt:'#6b2e2e',pil:['#6b2e2e','#f7f2e6','#c9a86a','#f7f2e6','#6b2e2e'],thr:'#1f3a5f',thrp:`<path d="M199 140h77M199 150h77" stroke="#c9a86a" stroke-width="2"/>`})}
+${[[28,62],[300,322]].map(([x,lx])=>stand(x,170,44,42,'#5a3a24')+tlamp(lx,128,'#c9a86a','#f3ecdc')).join('')}`,
+
+'Victorian':()=>`${R(0,0,380,230,PT(26,34,`${R(0,0,26,34,'#3c2a3a')}<path d="M13 4q8 10 0 26q-8 -16 0 -26zM13 17q8 -4 12 0q-4 4 -12 0zM13 17q-8 -4 -12 0q4 4 12 0z" fill="#5a3f56"/>`))}${R(0,0,380,12,'#2a1a20')}${R(0,24,380,3,'#c9a13d')}
+${[[20,40,24,30],[50,36,20,24],[50,66,20,18]].map(([x,y,w,h])=>frame(x,y,w,h,'#c9a13d',R(0,0,w,h,'#d9c8a8')+`<ellipse cx="${w/2}" cy="${h/2.2}" rx="${w/4}" ry="${h/3}" fill="#3a2418"/>`)).join('')}
+${win(290,40,50,90,{frame:'#2a1a20',sky:G('#6a7a8a','#a9b4b8')})}<path d="M270 30q45 50 90 0v-4h-90z" fill="#6b1f2a"/><path d="M270 30q-6 70 10 136h20q-14 -60 0 -110z M360 30q6 70 -10 136h-20q14 -60 0 -110z" fill="#6b1f2a"/><g fill="#c9a13d"><circle cx="280" cy="98" r="5"/><circle cx="350" cy="98" r="5"/></g><path d="M276 30q45 52 78 0" stroke="#c9a13d" stroke-width="2" fill="none"/>
+${planks('#3a2418')}${trap(50,290,182,'#6b1f2a','#c9a13d','',`<g fill="#2e4a32">${[90,130,170,210,250].map(x=>`<circle cx="${x}" cy="205" r="6"/>`).join('')}</g>`)}
+<path d="M96 136V70q12 -16 28 -6q20 -24 46 -10q10 -18 28 0q26 -14 46 10q16 -10 28 6v66z" fill="#2a1810"/><path d="M110 132V80q20 -10 40 -4q20 -16 40 0q20 -6 40 4v52z" fill="#4a2a1a"/><path d="M150 76q20 -24 40 0" stroke="#c9a13d" stroke-width="2" fill="none"/>
+${bed(100,172,{duvet:'#6b1f2a',skirt:'#2e4a32',pil:['#e9dcc0','#c9a13d','#e9dcc0'],pat:`<path d="M100 154q86 6 172 0" stroke="#c9a13d" stroke-width="2" fill="none"/><g fill="#c9a13d">${[...Array(15)].map((_,i)=>`<path d="M${104+i*11} 154v6" stroke="#c9a13d" stroke-width="1.5"/>`).join('')}</g>`})}
+${stand(30,170,46,44,'#2a1810')}${tlamp(52,126,'#c9a13d','#b8402a',`<g stroke="#c9a13d" stroke-width="1.5">${[-14,-9,-4,1,6,11,16].map(a=>`<path d="M${52+a} 100v6"/>`).join('')}</g>`)}
+<g transform="translate(345 170)"><path d="M-3 0v-40M-10 0h20" stroke="#2a1810" stroke-width="3"/><ellipse cx="0" cy="-44" rx="10" ry="4" fill="#2a1810"/>${[-24,-12,0,12,24].map(a=>`<path d="M0 -46q${a} -14 ${a*1.4} ${-4+Math.abs(a)/2}" stroke="#4f7a3a" stroke-width="3" fill="none"/>`).join('')}</g>`,
+
+'Art Deco':()=>`${R(0,0,380,230,'#14302b')}<g transform="translate(190 140)" fill="none" stroke="#c9a13d" stroke-width="2">${[30,50,70,90,110].map(r=>`<path d="M-${r} 0a${r} ${r} 0 0 1 ${r*2} 0"/>`).join('')}${[...Array(11)].map((_,i)=>{const a=Math.PI+i*Math.PI/10;return `<path d="M0 0L${(Math.cos(a)*120).toFixed(1)} ${(Math.sin(a)*120).toFixed(1)}"/>`}).join('')}</g>
+${R(0,170,380,60,PT(40,30,`${R(0,0,20,15,'#111')}${R(20,0,20,15,'#e9e2cf')}${R(0,15,20,15,'#e9e2cf')}${R(20,15,20,15,'#111')}`))}<path d="M0 170h380" stroke="#c9a13d" stroke-width="3"/>${trap(80,300,182,'#d6c08a','#111','',`<path d="M140 190l50 18 50 -18" stroke="#0f6b5a" stroke-width="6" fill="none"/>`)}
+<path d="M96 138V96a94 60 0 0 1 188 0v42z" fill="#0f6b5a"/>${[110,126,142,158,174,190,206,222,238,254,270].map(x=>`<path d="M${x} ${x<130||x>250?96:66}v70" stroke="#000" stroke-opacity=".22" stroke-width="3"/>`).join('')}<path d="M96 96a94 60 0 0 1 188 0" stroke="#c9a13d" stroke-width="3" fill="none"/>
+${bed(100,180,{duvet:'#e9e2cf',skirt:'#111',pil:['#0f6b5a','#c9a13d','#0f6b5a'],thr:'#111',thrp:`<path d="M199 136h81" stroke="#c9a13d" stroke-width="3"/>`})}
+${[[30,52],[306,328]].map(([x,lx])=>stand(x,170,44,36,'#111')+`<path d="M${x} 134h44" stroke="#c9a13d" stroke-width="2"/>`+`<path d="M${lx-10} 134h20v-4h-16v-4h12v-4h-8v-4" fill="#c9a13d"/><circle cx="${lx}" cy="108" r="12" fill="#f6ebc8"/><circle cx="${lx}" cy="108" r="20" fill="#f6ebc8" opacity=".15"/>`).join('')}
+<path d="M24 20h40v50h-40zM28 24h32v42h-32z" fill="#c9a13d" fill-rule="evenodd"/><path d="M34 20v-6h20v6" fill="#c9a13d"/>${R(28,24,32,42,G('#3a5a55','#14302b'))}`,
+
+'Hollywood Regency':()=>`${R(0,0,380,230,'#f3c5cf')}${R(0,0,380,8,'#fff')}${R(0,170,380,60,PT(30,30,`${R(0,0,15,15,'#111')}${R(15,0,15,15,'#fff')}${R(0,15,15,15,'#fff')}${R(15,15,15,15,'#111')}`))}
+<g transform="translate(190 50)" stroke="#c9a13d" stroke-width="3" stroke-linecap="round">${[...Array(20)].map((_,i)=>{const a=i*Math.PI/10;return `<path d="M${(Math.cos(a)*18).toFixed(1)} ${(Math.sin(a)*18).toFixed(1)}L${(Math.cos(a)*(i%2?32:40)).toFixed(1)} ${(Math.sin(a)*(i%2?32:40)).toFixed(1)}"/>`}).join('')}<circle r="17" fill="${G('#e7eef2','#b8c6cc')}" stroke="#c9a13d"/></g>
+<path d="M110 136V92q0 -12 12 -12h136q12 0 12 12v44z" fill="#fff"/>${[130,160,190,220,250].map(x=>[96,116].map(y=>`<circle cx="${x+(y>100?15:0)}" cy="${y}" r="2" fill="#d9d2d4"/>`).join('')).join('')}<path d="M110 136V92q0 -12 12 -12h136q12 0 12 12v44" stroke="#111" stroke-width="3" fill="none"/>
+${trap(80,300,184,'#fff','#111','')}${bed(110,160,{duvet:'#fff',skirt:'#0f6a55',pil:['#0f6a55',PT(10,10,`${R(0,0,10,10,'#e7c27a')}<circle cx="3" cy="3" r="2" fill="#3a2414"/><circle cx="8" cy="7" r="1.6" fill="#3a2414"/>`),'#f3c5cf','#0f6a55'],thr:'#f06a95'})}
+${[[30,52],[306,328]].map(([x,lx])=>stand(x,170,46,38,'#0f6a55')+`<path d="M${x} 168h46" stroke="#c9a13d" stroke-width="3"/><path d="M${lx-8} 132q-4 -10 2 -18h12q6 8 2 18z" fill="#fff"/><path d="M${lx-18} 114l8 -8h20l8 8q-18 -4 -36 0z" fill="#111"/><path d="M${lx-10} 106l10 -14 10 14z" fill="#111"/>`).join('')}`,
+
+'Memphis':()=>`${R(0,0,380,230,PT(60,50,`${R(0,0,60,50,'#fff4d6')}<path d="M5 12q5 -6 10 0t10 0t10 0" stroke="#111" stroke-width="2" fill="none"/><circle cx="45" cy="10" r="3" fill="#ff5a5f"/><path d="M30 34l6 -8 6 8z" fill="#33b8e0"/><circle cx="12" cy="38" r="2" fill="#111"/>`))}
+${R(0,170,380,60,PT(40,40,`${R(0,0,40,40,'#ece6da')}<circle cx="6" cy="8" r="2" fill="#ff5a5f"/><circle cx="24" cy="18" r="1.6" fill="#33b8e0"/><path d="M30 30l4 2-3 3z" fill="#111"/><circle cx="12" cy="30" r="1.8" fill="#ffd23f"/>`))}
+${R(80,182,220,34,PT(20,20,`${R(0,0,10,10,'#111')}${R(10,0,10,10,'#fff')}${R(0,10,10,10,'#fff')}${R(10,10,10,10,'#111')}`))}
+${R(96,90,190,48,'#33b8e0')}<circle cx="120" cy="90" r="26" fill="#ffd23f"/><path d="M250 64l36 26h-36z" fill="#ff5a5f"/><path d="M150 96q10 -10 20 0t20 0t20 0t20 0" stroke="#111" stroke-width="3" fill="none"/>
+${bed(100,186,{duvet:PT(18,18,`${R(0,0,18,18,'#fff')}<path d="M0 9q4.5 -6 9 0t9 0" stroke="#ff5a5f" stroke-width="2" fill="none"/>`),skirt:'#111',pil:['#ffd23f','#ff5a5f','#33b8e0']})}
+<g transform="translate(46 170)">${R(-18,-40,36,40,'#ff5a5f')}<circle cx="0" cy="-48" r="12" fill="#33b8e0"/><path d="M-10 -60l10 -24 10 24z" fill="#ffd23f"/><path d="M0 -84v-6" stroke="#111" stroke-width="3"/>${R(-18,-40,36,6,'#111')}</g>
+<g transform="translate(334 170)"><path d="M-22 0l22 -70 22 70z" fill="#ffd23f"/><path d="M-14 -24h28M-8 -46h16" stroke="#111" stroke-width="3"/>${R(-6,-32,6,8,'#ff5a5f')}<circle cx="4" cy="-52" r="4" fill="#33b8e0"/></g>`,
+
+'Scandinavian':()=>`${R(0,0,380,230,'#f4f3ef')}${win(260,30,80,110,{frame:'#fff',sky:G('#c5d9e2','#eef3f2'),mull:'grid',n:2,m:3,view:`<path d="M260 140l14 -30 12 30zM286 140l16 -40 16 40zM316 140l12 -26 12 26z" fill="#9fb3a0"/>`})}${R(252,28,4,120,'#e6e2da')}
+${planks('#e0cfae')}${rug(180,198,140,18,'#e6e2da','#c9c9c4','')}<path d="M96 196q14 -14 40 -10q20 4 26 12q-10 12 -40 10q-20 -2 -26 -12z" fill="#fbfaf6"/>
+${R(102,110,180,28,'#d9c7a8','rx="4"')}
+${bed(100,184,{duvet:'#fbfaf6',skirt:'#e6e2da',pil:['#fbfaf6','#c9c9c4','#9fb3a0'],thr:'#8e8e8a',thrp:`<g stroke="#a6a6a2" stroke-width="1.5">${[0,1,2,3,4,5].map(i=>`<path d="M${206+i*12} 134v34"/>`).join('')}</g>`,leg:'#c9b08a'})}
+<path d="M140 0v40" stroke="#4a4a48" stroke-width="1.5"/><path d="M124 58q16 -26 32 0z" fill="#fbfaf6" stroke="#d6d2c8"/>
+${frame(150,50,40,50,'#c9b08a',`${R(0,0,40,50,'#fff')}<path d="M8 40q12 -30 24 0" stroke="#4a4a48" stroke-width="1.5" fill="none"/><circle cx="20" cy="18" r="6" fill="#e2b9a0"/>`)}${frame(200,62,28,38,'#c9b08a',`${R(0,0,28,38,'#9fb3a0')}`)}
+${stand(36,170,40,34,'#e6d6b8')}<g transform="translate(46 136)"><rect width="6" height="12" fill="#fbfaf6"/><path d="M3 -6q-3 4 0 6q3 -2 0 -6" fill="#f2b33a"/></g><g transform="translate(58 136)"><rect width="6" height="8" fill="#fbfaf6"/></g>
+<g stroke="#c9b08a" stroke-width="3"><path d="M340 170l10 -110M364 170l-4 -110"/>${[80,100,120,140,160].map(y=>`<path d="M${340+(170-y)*0.09} ${y}h${22-((170-y)*0.13)}"/>`).join('')}</g><path d="M344 86h18v30q-10 6 -18 0z" fill="#8e8e8a"/>${plant(310,170,'#fbfaf6','snake')}`,
+
+'Japandi':()=>`${R(0,0,380,230,'#ebe5da')}${R(230,20,130,150,'#f4efe4')}<g stroke="#a88b6a" stroke-width="2.5" fill="none"><rect x="230" y="20" width="130" height="150"/>${[1,2,3,4].map(i=>`<path d="M${230+i*26} 20v150"/>`).join('')}${[1,2,3,4,5].map(i=>`<path d="M230 ${20+i*25}h130"/>`).join('')}</g><path d="M295 20v150" stroke="#8a6f52" stroke-width="5"/>
+${planks('#c9b08f')}${R(70,180,220,40,'#d9d2c4')}<g stroke="#bfb6a6" stroke-width="1">${[...Array(14)].map((_,i)=>`<path d="M${74+i*16} 180v40"/>`).join('')}</g>
+${R(90,150,200,22,'#a88b6a','rx="2"')}${R(90,168,200,4,'#8a6f52')}${R(94,128,192,24,'#e9e3d6','rx="4"')}${R(160,128,126,24,'#cbbfae','rx="4"')}<rect x="100" y="116" width="44" height="14" rx="6" fill="#f4efe4"/><rect x="148" y="118" width="40" height="12" rx="6" fill="#5f6b55"/>${sh(190,173,110,4)}
+${frame(130,46,70,46,'#3a332c',`${R(0,0,70,46,'#f4efe4')}<circle cx="35" cy="23" r="13" fill="none" stroke="#3a332c" stroke-width="4" stroke-dasharray="70 12"/>`)}
+<g transform="translate(46 170)">${R(-16,-16,32,16,'#8a6f52','rx="2"')}<path d="M-6 -16q-6 -10 0 -20h12q6 10 0 20z" fill="#d9d2c4"/><path d="M0 -36q-4 -20 -16 -30M0 -36q6 -14 14 -18M-4 -46q-6 -4 -12 -2" stroke="#3a332c" stroke-width="1.5" fill="none"/><circle cx="-16" cy="-66" r="2" fill="#5f6b55"/><circle cx="14" cy="-54" r="2" fill="#5f6b55"/></g>
+<g transform="translate(330 170)"><path d="M0 0v-24" stroke="#3a332c" stroke-width="2"/><ellipse cx="0" cy="-46" rx="18" ry="24" fill="#fbf6ea" stroke="#d9d2c4"/><g stroke="#e2d9c6">${[-60,-52,-44,-36,-28].map(y=>`<path d="M-16 ${y+14}h32"/>`).join('')}</g><circle cx="0" cy="-46" r="30" fill="#fff3d0" opacity=".25"/></g>`,
+
+'Minimalism':()=>`${R(0,0,380,230,'#f5f5f3')}${win(40,24,150,130,{frame:'#d4d0c8',mull:'none',sky:G('#dfe6ea','#f4f6f6')})}<path d="M190 24v130" stroke="#d4d0c8" stroke-width="3"/>
+${R(0,170,380,60,'#d8d5cf')}<g fill="#000" opacity=".04"><ellipse cx="80" cy="200" rx="60" ry="8"/><ellipse cx="280" cy="214" rx="50" ry="6"/></g><path d="M40 170l-30 60h200l-20 -60z" fill="#fff" opacity=".35"/>
+<g stroke="#e4e2dd" stroke-width="1.5"><path d="M300 20v150M330 20v150M360 20v150"/></g><g fill="#c9c5bc"><circle cx="322" cy="96" r="1.6"/><circle cx="338" cy="96" r="1.6"/></g>
+${R(150,150,150,20,'#e8e6e1','rx="2"')}${R(154,132,142,20,'#fbfbfa','rx="4"')}${R(160,122,38,12,'#fff','rx="5"')}${R(204,122,38,12,'#fff','rx="5"')}${R(236,132,60,20,'#bdbab3','rx="3"')}${sh(225,171,90,4)}
+<circle cx="250" cy="70" r="26" fill="${G('#e6ecee','#cdd3d4')}" stroke="#bdbab3" stroke-width="2"/>
+${plant(120,170,'#bdbab3','branch')}`,
+
+'Industrial':()=>`${R(0,0,380,230,'#a9573a')}<g stroke="#7a3a24" stroke-width="1.5">${[...Array(12)].map((_,i)=>`<path d="M0 ${8+i*14}h380"/>`+[...Array(10)].map((_,j)=>`<path d="M${j*40+(i%2?20:0)} ${i*14-6}v14"/>`).join('')).join('')}</g>${[[40,40],[300,90],[180,30],[90,120]].map(([x,y])=>R(x,y,40,14,'#b9694a','opacity=".7"')).join('')}
+${R(0,0,380,16,'#5b5853')}<rect x="10" y="20" width="360" height="12" rx="6" fill="#8a8780"/><g stroke="#6a6762" stroke-width="2">${[60,140,220,300].map(x=>`<path d="M${x} 20v12"/>`).join('')}</g>
+${win(230,46,110,100,{frame:'#222',mull:'grid',n:4,m:4,sky:G('#c9d3d2','#e6eae8')})}
+${R(0,170,380,60,G('#8a8780','#6d6a65'))}<g fill="#000" opacity=".07"><ellipse cx="90" cy="200" rx="40" ry="5"/><ellipse cx="300" cy="215" rx="50" ry="6"/></g>
+${[110,190,270].map((x,i)=>`<path d="M${x} 32v${36+i*8}" stroke="#222" stroke-width="1.5"/><path d="M${x-3} ${68+i*8}h6v6h-6z" fill="#222"/><ellipse cx="${x}" cy="${82+i*8}" rx="6" ry="8" fill="#ffd27a" opacity=".9"/><circle cx="${x}" cy="${82+i*8}" r="14" fill="#ffd27a" opacity=".2"/>`).join('')}
+<g fill="none" stroke="#222" stroke-width="5"><path d="M96 170V100M284 170V100M96 104h188"/>${[120,144,168,192,216,240,264].map(x=>`<path d="M${x} 104v34" stroke-width="3"/>`).join('')}</g>
+${bed(100,184,{duvet:'#d9d6cf',skirt:'#3d3b38',pil:['#7b4a2a','#bfbab0','#3d3b38'],thr:'#3d3b38'})}
+<g transform="translate(36 170)">${R(-20,-34,40,34,'#8a5a32')}<path d="M-20 -22h40M-20 -10h40" stroke="#5a3a1e" stroke-width="2"/>${sh(0,1,24,3)}<path d="M8 -34v-28M8 -62l-14 -8" stroke="#222" stroke-width="2.5" fill="none"/><path d="M-12 -74l10 6 -6 8z" fill="#222"/></g>
+<g transform="translate(340 170)">${sh(0,1,28,4)}<path d="M-26 -18q-2 -30 6 -40h40q8 10 6 40z" fill="#7b4a2a"/><path d="M-30 -20h60v14h-60z" fill="#6a3c22"/><path d="M-24 -6v6M24 -6v6" stroke="#222" stroke-width="4"/></g>`,
+
+'Modern farmhouse':()=>`${R(0,0,380,230,'#f7f6f2')}<g stroke="#e0ddd4" stroke-width="1.5">${[...Array(12)].map((_,i)=>`<path d="M0 ${12+i*14}h380"/>`).join('')}</g>
+<path d="M290 24h80" stroke="#2b2b2b" stroke-width="3"/><g transform="translate(296 28)">${R(0,0,70,142,'#b08a60')}<g stroke="#8a6a46" stroke-width="1.5">${[14,28,42,56].map(x=>`<path d="M${x} 0v142"/>`).join('')}</g><path d="M4 4l62 134M66 4l-62 134" stroke="#9a7650" stroke-width="7"/><rect x="2" y="2" width="66" height="138" fill="none" stroke="#9a7650" stroke-width="5"/><circle cx="10" cy="0" r="3" fill="#2b2b2b"/><circle cx="60" cy="0" r="3" fill="#2b2b2b"/><path d="M10 70v20" stroke="#2b2b2b" stroke-width="3"/></g>
+${planks('#a07a52')}${trap(60,270,182,'#d8d2c6','#2b2b2b','',`<path d="M60 196h234" stroke="#2b2b2b" stroke-width="2"/>`)}
+<circle cx="170" cy="62" r="28" fill="${G('#e9eef0','#c9d0d2')}" stroke="#2b2b2b" stroke-width="5"/>
+<g fill="none" stroke="#2b2b2b" stroke-width="4"><path d="M90 170V98M250 170V98M90 104h160M90 132h160"/>${[114,138,162,186,210,234].map(x=>`<path d="M${x} 104v28" stroke-width="2.5"/>`).join('')}</g>
+${bed(94,152,{duvet:'#fbfaf7',skirt:'#e9e5dc',pil:['#fbfaf7','#d8d2c6','#6b5a48'],thr:PT(12,12,`${R(0,0,12,12,'#e9e5dc')}<path d="M0 6h12M6 0v12" stroke="#2b2b2b" stroke-width="1"/>`)})}
+${R(110,160,120,10,'#a07a52')}<path d="M116 170v10M224 170v10" stroke="#8a6a46" stroke-width="4"/>
+${stand(28,170,44,40,'#f7f6f2')}<path d="M28 130h44" stroke="#a07a52" stroke-width="5"/><g transform="translate(50 130)"><path d="M-9 0l2 -16h14l2 16z" fill="#a6aaad"/><path d="M-9 -12h18" stroke="#8a8e90"/><path d="M0 -16q-4 -14 -12 -20M0 -16q2 -16 10 -22M0 -16v-24" stroke="#7a8a78" stroke-width="1.5" fill="none"/>${[[-12,-36],[10,-38],[0,-40],[-6,-26],[6,-28]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="3" fill="#9fb0a0"/>`).join('')}</g>
+<path d="M170 0v20" stroke="#2b2b2b" stroke-width="1.5"/>`,
+
+'Coastal':()=>`${R(0,0,380,230,'#eef4f6')}${win(240,34,100,96,{frame:'#fff',sky:G('#9fd0e6','#e6f4f8'),mull:'cross',view:`${R(240,92,100,38,'#4f93b8')}<path d="M240 92h100" stroke="#fff" stroke-width="1.5"/><circle cx="310" cy="66" r="8" fill="#fff6d0"/>`,curt:'#ffffff',rod:'#c4b08a'})}
+${planks('#d9c8a8')}${rug(180,198,140,18,'#d9c59a','#b89f70','')}<g stroke="#b89f70" stroke-width="1">${[...Array(8)].map((_,i)=>`<ellipse cx="180" cy="198" rx="${20+i*15}" ry="${3+i*1.8}" fill="none"/>`).join('')}</g>
+<path d="M98 136V90q0 -14 14 -14h140q14 0 14 14v46z" fill="#c9a66b"/><g stroke="#a8854a" stroke-width="1.5">${[...Array(9)].map((_,i)=>`<path d="M${104+i*18} 80l12 54M${116+i*18} 80l-12 54"/>`).join('')}</g><path d="M98 136V90q0 -14 14 -14h140q14 0 14 14v46" stroke="#a8854a" stroke-width="4" fill="none"/>
+${bed(100,170,{duvet:PT(12,12,`${R(0,0,12,6,'#fff')}${R(0,6,12,6,'#2f5d8a')}`),skirt:'#fff',pil:['#fff','#7fb3c8','#2f5d8a','#fff'],thr:'#fff'})}
+${frame(150,30,60,36,'#e8dcc2',`${R(0,0,60,36,'#fff')}<path d="M30 32q-4 -12 -14 -18M30 32q0 -14 4 -24M30 32q6 -10 14 -14M22 20l-6 -4M34 16l4 -6" stroke="#e07a5f" stroke-width="3" fill="none" stroke-linecap="round"/>`)}
+${stand(30,170,44,38,'#fff')}${tlamp(52,132,G('#cfe6ef','#7fb3c8'),'#fff')}
+<g transform="translate(350 170)"><path d="M-14 0l-2 -26h32l-2 26z" fill="#c9a66b"/><g stroke="#a8854a"><path d="M-15 -18h30M-15 -9h30"/></g>${sh(0,1,16,3)}</g><path d="M90 166l-12 -104" stroke="#cdb48a" stroke-width="5" stroke-linecap="round"/><ellipse cx="77" cy="56" rx="6" ry="14" fill="#cdb48a" transform="rotate(-7 77 56)"/>`,
+
+'Cottagecore':()=>`${R(0,0,380,230,PT(30,30,`${R(0,0,30,30,'#f3ead8')}<circle cx="8" cy="8" r="4" fill="#d9a5a0"/><circle cx="8" cy="8" r="1.5" fill="#e8c46a"/><path d="M12 10q6 2 6 8" stroke="#9cb07a" stroke-width="1.5" fill="none"/><circle cx="23" cy="22" r="3" fill="#b5c4e0"/><circle cx="23" cy="22" r="1" fill="#fff"/>`))}
+${win(250,40,80,80,{frame:'#fff',mull:'grid',n:3,m:3,sky:G('#cfe3c4','#f1f5e8'),view:`<path d="M250 120q20 -24 40 -10q20 -16 40 -4v14z" fill="#9cb07a"/>`})}<path d="M244 82q46 18 92 0v-6h-92z" fill="#fff"/><path d="M244 84q5 4 10 0q5 4 10 0q5 4 10 0q5 4 10 0q5 4 10 0q5 4 10 0q5 4 10 0q5 4 10 0q5 4 10 0" stroke="#e5c3c3" stroke-width="2" fill="none"/>
+<path d="M30 14h70" stroke="#9c7a55" stroke-width="3"/>${[40,56,72,88].map((x,i)=>`<path d="M${x} 14v${10+i%2*6}" stroke="#9c7a55"/><path d="M${x} ${24+i%2*6}l-6 22h12z" fill="${['#c98a8a','#e8c46a','#b5a0c8','#c9d6b0'][i]}"/>`).join('')}
+${planks('#9c7a55')}<ellipse cx="190" cy="198" rx="140" ry="18" fill="#c9d6b0"/>${[...Array(5)].map((_,i)=>`<ellipse cx="190" cy="198" rx="${130-i*24}" ry="${16-i*3}" fill="none" stroke="${['#d9a5a0','#e8c46a','#6a7d55','#d9a5a0','#e8c46a'][i]}" stroke-width="3"/>`).join('')}
+<path d="M100 136V92q90 -30 180 0v44z" fill="#e9e1d0"/><path d="M110 130V98q80 -22 160 0v32z" fill="none" stroke="#c9d6b0" stroke-width="3"/>
+${bed(100,180,{duvet:PT(36,30,`${R(0,0,18,15,'#d9a5a0')}${R(18,0,18,15,'#f3ead8')}${R(0,15,18,15,'#c9d6b0')}${R(18,15,18,15,'#e8c46a')}<path d="M0 0h36v30h-36z" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="2 2"/>`),skirt:'#fff',pil:['#fff','#d9a5a0','#fff'],pat:`<path d="M100 154q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0q5 5 10 0" stroke="#fff" stroke-width="2" fill="none"/>`})}
+${stand(30,170,46,40,'#b9cfa8')}<ellipse cx="53" cy="130" rx="20" ry="3" fill="#fff"/><path d="M42 130q-2 -10 4 -12h10q6 2 4 12z" fill="#fff" stroke="#d9a5a0"/><path d="M60 122q6 0 4 6" stroke="#d9a5a0" fill="none"/><path d="M60 130h-2" />
+<g transform="translate(340 170)"><path d="M-20 0l-4 -26h48l-4 26z" fill="#c9a26b"/><path d="M-22 -26q22 -26 44 0" stroke="#a7834f" stroke-width="3" fill="none"/><g stroke="#a7834f">${[-18,-9,0,9,18].map(a=>`<path d="M${a} -24v22"/>`).join('')}</g>${sh(0,1,24,3)}</g>`,
+
+'Dark academia':()=>`${R(0,0,380,230,'#2d2a24')}<g>${[0,1,2,3].map(r=>R(0,34+r*36,380,6,'#3a2418')+books(4,34+r*36,370,['#5a3a26','#2e4636','#6b1f2a','#8a6a3a','#3a3a46','#a08a5a'])).join('')}</g>${R(0,0,380,8,'#3a2418')}${[0,126,252,374].map(x=>R(x,0,6,170,'#3a2418')).join('')}
+${planks('#3a2418')}${trap(60,300,182,'#6b1f2a','#b8923e','',`<g fill="#2e4636">${[110,170,230].map(x=>`<path d="M${x} 205l16 -8 16 8 -16 8z"/>`).join('')}</g>`)}
+<g transform="translate(90 170)">${sh(0,2,56,5)}<path d="M-50 -30q-8 -40 6 -52h88q14 12 6 52z" fill="#5a2e1e"/>${[-36,-18,0,18,36].map(x=>[-70,-56,-42].map(y=>`<circle cx="${x+(y==-56?9:0)}" cy="${y}" r="1.6" fill="#2a160e"/>`).join('')).join('')}<path d="M-56 -36q-12 0 -10 14v22h18v-36zM56 -36q12 0 10 14v22h-18v-36z" fill="#6a3824"/><rect x="-44" y="-36" width="88" height="20" rx="4" fill="#6a3824"/><path d="M-62 0v8M62 0v8" stroke="#2a160e" stroke-width="5"/><path d="M10 -82h28v60h-28z" fill="${PT(10,10,`${R(0,0,10,10,'#2e4636')}<path d="M0 3h10M3 0v10" stroke="#b8923e" stroke-width="1.2"/><path d="M0 7h10M7 0v10" stroke="#6b1f2a" stroke-width="1.5"/>`)}"/></g>
+<g transform="translate(250 170)">${R(-50,-44,100,6,'#4a2c1a')}<path d="M-44 -38v38M44 -38v38" stroke="#4a2c1a" stroke-width="5"/>${sh(0,2,54,4)}
+<path d="M-30 -44v-26M-38 -44h16" stroke="#b8923e" stroke-width="3"/><path d="M-44 -70h28q2 -10 -14 -12q-16 2 -14 12z" fill="#1f5c3a"/><circle cx="-30" cy="-66" r="10" fill="#ffd27a" opacity=".18"/>
+<circle cx="8" cy="-64" r="14" fill="#7a8a6a"/><path d="M-4 -70q12 4 22 -6M-2 -58q10 -6 22 2" stroke="#b8923e" stroke-width="1.2" fill="none"/><path d="M8 -50v6M0 -44h16" stroke="#b8923e" stroke-width="3"/><path d="M-8 -64a16 16 0 0 0 32 0" stroke="#b8923e" stroke-width="1.5" fill="none"/>
+<path d="M32 -44h16v-4h-4v-10q4 -6 0 -14q-4 -8 -8 0q-4 8 0 14v10h-4z" fill="#d9d2c4"/>${R(-10,-50,30,6,'#6b1f2a')}${R(-8,-56,26,6,'#2e4636')}</g>
+<g transform="translate(350 170)">${R(-6,-34,12,34,'#4a2c1a')}${R(-12,-6,24,6,'#4a2c1a')}${R(-4,-48,8,14,'#efe6d2')}<path d="M0 -56q-4 6 0 8q4 -2 0 -8" fill="#f2b33a"/><circle cx="0" cy="-52" r="16" fill="#ffd27a" opacity=".14"/></g>`
+};
+const LT={'Bohemian':[285,0],'Tuscan':[286,0],'Shabby chic':[190,0],'Maximalism':[60,1],'Traditional':[190,0],'Victorian':[315,1],'Art Deco':[190,1],'Hollywood Regency':[190,0],'Memphis':[190,0],'Scandinavian':[300,0],'Japandi':[295,0],'Minimalism':[115,0],'Industrial':[285,1],'Modern farmhouse':[170,0],'Coastal':[290,0],'Cottagecore':[290,0],'Dark academia':[220,1]};
+const SHAFT={'Bohemian':[250,320],'Tuscan':[250,322],'Scandinavian':[260,340],'Minimalism':[40,190],'Industrial':[230,340],'Coastal':[240,340],'Cottagecore':[250,330]};
+const FX=`<filter id="blr" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="grn"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter>
+<filter id="tone"><feColorMatrix type="saturate" values=".85"/></filter>
+<linearGradient id="dv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+<linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+<linearGradient id="ao1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
+<linearGradient id="ao2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="lw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="rw" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+<linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e0" stop-opacity=".2"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient>`;
+function scene(n){defs=[];gi++;const body=SC[n]();const [lx,warm]=LT[n],lc=warm?'#ffcf80':'#fffaf0',sf=SHAFT[n];
+ const glow=`<radialGradient id="glow${gi}" cx="${(lx/380).toFixed(3)}" cy=".25" r=".7"><stop offset="0" stop-color="${lc}" stop-opacity="${warm?.3:.4}"/><stop offset="1" stop-color="${lc}" stop-opacity="0"/></radialGradient>`;
+ return `<svg viewBox="0 0 380 230" role="img" aria-label="Drawing of a ${n} bedroom"><defs>${FX}${defs.join('')}${glow}</defs><g filter="url(#tone)">${body}</g>
+<rect width="380" height="230" fill="url(#glow${gi})" style="mix-blend-mode:soft-light"/>
+<rect width="380" height="230" fill="url(#glow${gi})" opacity=".18"/>
+${sf?`<path d="M${sf[0]} 150h${sf[1]-sf[0]}l${(sf[1]-sf[0])*0.6} 80h${-(sf[1]-sf[0])*1.9}z" fill="url(#shaft)" style="mix-blend-mode:screen"/>`:''}
+<rect y="0" width="380" height="40" fill="url(#ceil)"/><rect y="148" width="380" height="22" fill="url(#ao1)"/><rect y="170" width="380" height="16" fill="url(#ao2)"/><rect y="186" width="380" height="44" fill="url(#fl)"/>
+<path d="M0 0L22 10V168L0 186z" fill="url(#lw)"/><path d="M380 0L358 10V168L380 186z" fill="url(#rw)"/>
+<rect width="380" height="230" filter="url(#grn)" opacity=".14" style="mix-blend-mode:multiply"/>
+<rect width="380" height="230" fill="url(#vig)"/></svg>`}
+
+// p = [wall, floor, sofa, rug, accent, trim]
+const S=[
+ {n:'Bohemian',e:'1960s–70s, revived in the 2010s',t:'gv',d:'Free-spirited and collected, with no rule except "more texture". The modern cousin of Global Village, with more plants and lighter walls.',f:['Layered rugs and floor cushions','Macramé, tapestries and trailing plants','Mixed patterns from many places','Low, lounge-y seating'],m:'Rattan, jute, cotton, wool, reclaimed wood, brass',p:['#efe3d0','#b88a5a','#c9a26b','#a4442b','#d78b2e','#5a3a22'],o:{wall:'arch',sofa:'floor',lamp:'plant'},q:'bohemian bedroom'},
+ {n:'Tuscan',e:'1990s–2000s (Italian farmhouse roots)',t:'gv',d:'A sun-baked Italian villa imagined for American suburbs. Same decade and the same warm walls as Global Village, with grapes and olive branches in place of world crafts.',f:['Faux-plaster or Venetian plaster walls','Wrought iron and scrolled details','Terracotta floor tile, exposed beams','Grapes, roosters, olive jars'],m:'Terracotta, travertine, iron, distressed walnut, linen',p:['#d9a868','#9c5a35','#7a3b2e','#6b6b3a','#d8b04a','#3a2414'],o:{wall:'arch',sofa:'roll',lamp:'iron',sky:'#c9d5a8'},q:'tuscan style interior 90s'},
+ {n:'Shabby chic',e:'Late 1980s–2000s',t:'gv',d:'Soft, faded and romantic: flea-market finds painted white and allowed to chip. Popularised by designer Rachel Ashwell, whose Shabby Chic shop opened in 1989.',f:['White painted, distressed furniture','Faded cabbage-rose florals','Loose slipcovers, ruffles','Chandeliers in plain rooms'],m:'Painted pine, linen, cotton, chippy iron, crystal',p:['#f6f1ea','#d8c8b4','#efe6dc','#e5c3c3','#b9cfd9','#c9bfae'],o:{wall:'panels',sofa:'slip',lamp:'candle'},q:'shabby chic bedroom'},
+ {n:'Maximalism',e:'Always, peaking again since about 2018',t:'gv',d:'More is more: saturated colour, clashing pattern, and every wall used. Global Village is one flavour of maximalism.',f:['Gallery walls floor to ceiling','Pattern on pattern','Bold painted ceilings and trim','Collections on display'],m:'Velvet, wallpaper, lacquer, anything with personality',p:['#1f5c4a','#5a2a2a','#d14a6a','#e0a32e','#3a4fa0','#111111'],o:{wall:'gallery',sofa:'tufted',lamp:'floor'},q:'maximalist bedroom'},
+ {n:'Traditional',e:'18th–19th-century roots, never left',d:'Calm, formal and symmetrical, built on English and French classics. Feels inherited rather than bought.',f:['Matched pairs of lamps and chairs','Rolled-arm sofas, wingback chairs','Crown moulding and wainscoting','Damask, toile and florals'],m:'Mahogany, cherry, silk, velvet, brass',p:['#e9e1cf','#6a4a30','#6b2e2e','#1f3a5f','#c9a86a','#4b3a2a'],o:{wall:'panels',sofa:'roll',lamp:'floor'},q:'traditional interior design bedroom'},
+ {n:'Victorian',e:'1837–1901',d:'Dark, rich and crowded. Every surface patterned, every shelf full, heavy curtains shutting out the street.',f:['Busy wallpaper and fringed lampshades','Button-tufted chairs and fainting couches','Curio cabinets, ornate carved wood','Heavy layered drapes'],m:'Carved walnut, velvet, brocade, stained glass',p:['#3c2a3a','#3a2418','#6b1f2a','#2e4a32','#c9a13d','#1a1210'],o:{wall:'panels',sofa:'tufted',lamp:'floor'},q:'victorian interior',w:'Victorian_decorative_arts'},
+ {n:'Art Deco',e:'1920s–1930s',d:'Jazz Age glamour: geometry, gloss and gold. Fan shapes, sunbursts and stepped forms like a skyscraper.',f:['Fan and sunburst motifs','Lacquer, mirror and chrome','Curved, channel-tufted seating','Black and gold with jewel colour'],m:'Lacquered wood, marble, chrome, brass, velvet',p:['#14302b','#111111','#0f6b5a','#d6c08a','#c9a13d','#c9a13d'],o:{wall:'sunburst',sofa:'tufted',lamp:'floor'},q:'art deco bedroom',w:'Art_Deco'},
+ {n:'Hollywood Regency',e:'1930s–1960s, revived in the 2000s',d:'Movie-star glamour turned up loud: lacquered colour, mirrors, gilt and high contrast.',f:['Black-and-white floors','Mirrored and lacquered furniture','Hot pink, emerald and turquoise','Gilded bamboo and animal print'],m:'Lacquer, mirror glass, gilt metal, velvet, silk',p:['#f3c5cf','#222222','#0f6a55','#ffffff','#c9a13d','#111111'],o:{wall:'panels',sofa:'tufted',lamp:'floor'},q:'hollywood regency interior',w:'Hollywood_Regency'},
+ {n:'Memphis',e:'1981–1988',d:'A Milan design group led by Ettore Sottsass broke every rule of good taste: toy-like shapes, squiggles and clashing colour.',f:['Squiggles, confetti dots and terrazzo','Primary colours plus pastel','Furniture built from simple shapes','Plastic laminate as a feature'],m:'Laminate, terrazzo, painted metal, glass',p:['#fff4d6','#e9e3d6','#ff5a5f','#33b8e0','#ffd23f','#111111'],o:{wall:'geo',sofa:'memphis',lamp:'pendant'},q:'memphis design interior',w:'Memphis_Group'},
+ {n:'Scandinavian',e:'1930s on, mainstream since the 1950s',t:'mcm',d:'Light, functional and cosy for long dark winters. Shares its roots with mid-century modern (the "Danish modern" branch), so look closely at the legs and wood.',f:['White walls, pale floors','Simple, useful furniture','Sheepskin, wool throws, candles','Very little ornament'],m:'Birch, ash, pine, wool, linen, sheepskin',p:['#f4f3ef','#d9c7a8','#c9c9c4','#e6e2da','#9fb3a0','#4a4a48'],o:{wall:'window',sofa:'box',lamp:'pendant'},q:'scandinavian bedroom',w:'Scandinavian_design'},
+ {n:'Japandi',e:'Late 2010s to today',t:'mcm',d:'Japanese calm meets Scandinavian comfort: low furniture, natural texture and quiet, handmade imperfection. Its low, clean-lined wood pieces can read as mid-century.',f:['Low beds and seating','Paper lanterns and ceramics','Muted earth tones','Wabi-sabi: beauty in imperfection'],m:'Oak, ash, bamboo, paper, stone, linen',p:['#ebe5da','#a88b6a','#cbbfae','#d9d2c4','#5f6b55','#3a332c'],o:{wall:'lantern',sofa:'low',lamp:'plant'},q:'japandi bedroom',w:'Japandi'},
+ {n:'Minimalism',e:'1990s to today',d:'Only what is needed, and lots of empty space. Storage is hidden, colour is quiet and every object is chosen.',f:['Clear surfaces, hidden storage','Monochrome or neutral palette','Few, simple furniture pieces','Light as decoration'],m:'Plaster, concrete, pale wood, linen, glass',p:['#f5f5f3','#d4d0c8','#e8e6e1','#ecebe7','#bdbab3','#8a8780'],o:{wall:'window',sofa:'low',lamp:'pendant'},q:'minimalist bedroom',w:'Minimalism'},
+ {n:'Industrial',e:'Loft conversions from the 1970s, peak about 2005–2020',d:'Old factories made into homes: the raw building is the decoration.',f:['Exposed brick, ducts and pipes','Black steel and factory windows','Bare-bulb (Edison) lights','Worn leather and reclaimed wood'],m:'Brick, steel, concrete, reclaimed timber, leather',p:['#a9573a','#5b5853','#7b4a2a','#3d3b38','#d9a441','#2a2725'],o:{wall:'brick',sofa:'leather',lamp:'pendant',sky:'#cfd8d6'},q:'industrial loft bedroom'},
+ {n:'Modern farmhouse',e:'2010s (boosted by TV renovation shows)',d:'Country comfort made crisp: white walls, black accents and barn details.',f:['Shiplap walls and sliding barn doors','White, black and natural wood','Galvanised metal and farm signs','Big round mirrors, linen bedding'],m:'Painted pine, reclaimed wood, galvanised steel, linen',p:['#f7f6f2','#a07a52','#e9e5dc','#d8d2c6','#2b2b2b','#6b5a48'],o:{wall:'shiplap',sofa:'slip',lamp:'pendant'},q:'modern farmhouse bedroom'},
+ {n:'Coastal',e:'Beach-house classic',d:'Breezy and bright, like a summer rental: blue and white, sun-bleached wood and woven texture.',f:['Blue and white stripes','Driftwood and whitewashed wood','Rattan and seagrass','Shells, coral and sea glass, used lightly'],m:'Linen, cotton, rattan, seagrass, whitewashed wood',p:['#eef4f6','#d9c8a8','#ffffff','#2f5d8a','#7fb3c8','#c4b08a'],o:{wall:'window',sofa:'slip',lamp:'plant',sky:'#8fc6dc'},q:'coastal bedroom'},
+ {n:'Cottagecore',e:'Internet revival from about 2018',d:'A cosy English cottage: florals, quilts and things you could have made yourself.',f:['Floral wallpaper and chintz','Patchwork quilts, crochet, lace','Dried flowers and baskets','Painted vintage furniture'],m:'Cotton, wool, painted wood, wicker, ceramic',p:['#f3ead8','#9c7a55','#c9d6b0','#d9a5a0','#e8c46a','#6a7d55'],o:{wall:'window',sofa:'slip',lamp:'candle',sky:'#d8e8c9'},q:'cottagecore bedroom',w:'Cottagecore'},
+ {n:'Dark academia',e:'Internet aesthetic from about 2015',d:'An old university library at night: deep colour, books everywhere, brass lamps and worn leather.',f:['Floor-to-ceiling books','Deep green, brown and burgundy','Leather armchairs, tweed and plaid','Busts, globes, candles'],m:'Dark wood, leather, brass, wool, tweed',p:['#2d2a24','#3a2418','#5a3a26','#2e4636','#b8923e','#1a1512'],o:{wall:'shelves',sofa:'leather',lamp:'candle'},q:'dark academia bedroom',w:'Dark_academia'}
+];
+document.getElementById('cards').innerHTML=S.map(s=>`<article class="card">${scene(s.n)}<div class="bd">
+ <h3>${s.n}</h3><div class="era">${s.e}</div>
+ ${s.t==='gv'?'<span class="tag">Close to Global Village</span>':s.t==='mcm'?'<span class="tag mcm">Shares roots with mid-century modern</span>':''}
+ <p>${s.d}</p>
+ <div class="pal">${s.p.map(c=>`<i style="background:${c}"></i>`).join('')}</div>
+ <ul>${s.f.map(f=>`<li>${f}</li>`).join('')}</ul>
+ <div class="mat"><b>Materials:</b> ${s.m}</div>
+ <div class="lk"><a href="https://www.pinterest.com/search/pins/?q=${encodeURIComponent(s.q)}" target="_blank" rel="noopener">Photos</a>${s.w?`<a href="https://en.wikipedia.org/wiki/${s.w}" target="_blank" rel="noopener">Read more</a>`:''}</div>
+</div></article>`).join('');
+}
+</script>
+</body>
+</html>
