@@ -18,9 +18,9 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
 
 - [x] T-04 Scaffold `index.html` + `src/style.css` + `src/main.ts` that runs the legacy script
       body unchanged; golden goes green
-- [ ] T-05 Extract `data.ts` (palette, timeline, styles, LT, SHAFT) with types
-- [ ] T-06 Extract `draw.ts` primitives, unit tests first; id counter + defs made explicit
-- [ ] T-07 Extract `scenes.ts` and `render.ts`; `main.ts` is just `mount`; no `any`, no
+- [x] T-05 Extract `data.ts` (palette, timeline, styles, LT, SHAFT) with types
+- [x] T-06 Extract `draw.ts` primitives, unit tests first; id counter + defs made explicit
+- [x] T-07 Extract `scenes.ts` and `render.ts`; `main.ts` is just `mount`; no `any`, no
       `@ts-nocheck`
 - [ ] T-08 Review + merge group B (full suite first)
 
