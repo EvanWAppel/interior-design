@@ -38,7 +38,7 @@ test("fonts and styles allow Google Fonts and the page's inline styles", () => {
 
 test("locked down otherwise", () => {
   expect(csp["default-src"]).toEqual(["'self'"]);
-  expect(csp["img-src"]).toEqual(["'self'", "data:"]);
+  expect(csp["img-src"]).toEqual(["'self'"]);
   for (const d of ["frame-ancestors", "base-uri", "form-action", "object-src"]) expect(csp[d], d).toEqual(["'none'"]);
   expect(headers).toMatch(/X-Content-Type-Options: nosniff/);
   expect(headers).toMatch(/Referrer-Policy: strict-origin-when-cross-origin/);
