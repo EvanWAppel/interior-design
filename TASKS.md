@@ -26,18 +26,18 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
 
 ## C — Launch extras (disjoint files; small, so done linearly)
 
-- [ ] T-09 `CONTENT-REVIEW.md` generated from `data.ts` + prose in `index.html` (script + test
+- [x] T-09 `CONTENT-REVIEW.md` generated from `data.ts` + prose in `index.html` (script + test
       that it's current) → Evan checks
-- [ ] T-10 `public/_headers`: CSP per PRD + security headers; test against the allowlist
-- [ ] T-11 OG/Twitter meta + preview image (headless Chrome screenshot of the hero)
+- [x] T-10 `public/_headers`: CSP per PRD + security headers; test against the allowlist
+- [x] T-11 OG/Twitter meta + preview image (headless Chrome screenshot of the hero)
 - [ ] T-12 enki: portfolio card PR, merged once live
 
 ## D — Deploy
 
 - [ ] T-13 Create public `EvanWAppel/interior-design`, push, apply branch protection (needs
       Evan's go)
-- [ ] T-14a `wrangler.jsonc` (assets-only Worker on `dist/`), `.node-version`; verify with
-      `wrangler dev` + curl
+- [x] T-14a `wrangler.jsonc` (assets-only Worker on `dist/`), `.node-version`; verify with
+      `wrangler dev` + curl (200, CSP, immutable /assets/*)
 - [ ] T-14 Workers Builds: import repo as Worker `interior-design` (Evan, dashboard)
 - [ ] T-15 Custom domain `routes` entry (after content check); Web Analytics (Evan)
 - [ ] T-16 Verify with curl (200, headers, CSP, assets); update `project.toml` [deploy];

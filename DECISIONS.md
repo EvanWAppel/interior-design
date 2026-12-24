@@ -36,3 +36,10 @@ behaviour can't be verified. Bugs found go to the backlog.
 prose and every outbound link, which Evan ticks before the custom domain goes on.
 **Rejected:** an automated link check only; no gate. **Why:** the agent doesn't judge the
 facts, the list lives in git, and it regenerates when the data changes.
+
+## D-007 · Ship the CSS unminified (2026-12-24) — draft
+**Chose:** `build.cssMinify: false`, and a test that the built stylesheet is byte-identical to
+the original's. **Rejected:** Vite's default minifier, which lowers `light-dark()` into variable
+tricks and rewrites media queries. **Why:** the review found that the minified CSS was
+equivalent today, but no test could prove it, and a toolchain upgrade could change it quietly.
+The cost is about 1 KB more over the wire after gzip.
