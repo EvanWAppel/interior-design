@@ -82,6 +82,10 @@ describe("built site (vite build)", () => {
     expect(dom.window.document.body.innerHTML).toBe(renderOriginal().body);
   });
 
+  test("ships public/ alongside the page: _headers and the preview image", () => {
+    for (const f of ["_headers", "og.png"]) expect(readdirSync(dir), f).toContain(f);
+  });
+
   test("ships one stylesheet, byte-identical to the original's CSS", () => {
     const css = readdirSync(join(dir, "assets")).filter((f) => f.endsWith(".css"));
     expect(css).toHaveLength(1);

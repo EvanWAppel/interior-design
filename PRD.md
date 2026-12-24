@@ -42,7 +42,7 @@ Interview: 2026-12-24. Decisions D-001 to D-006 in `DECISIONS.md` (drafts, await
      `style-src 'self' 'unsafe-inline' https://fonts.googleapis.com` (inline `style=` and the
      SVG `mix-blend-mode` styles are part of the parity baseline);
      `font-src https://fonts.gstatic.com`; `connect-src 'self' https://cloudflareinsights.com`;
-     `img-src 'self' data:`; `frame-ancestors 'none'`; `base-uri 'none'`; `form-action 'none'`;
+     `img-src 'self'`; `frame-ancestors 'none'`; `base-uri 'none'`; `form-action 'none'`;
      plus `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`.
      Curl-verified on the preview.
    - Open Graph / Twitter meta and a 1200×630 preview image of the hero.

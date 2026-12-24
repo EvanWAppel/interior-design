@@ -11,8 +11,8 @@ on_site = false
 verified = true
 
 [deploy]
-host = "none"
-services = []
+host = "cloudflare-workers"
+services = ["interior-design"]
 domain = ""
 origin_urls_closed = "n/a"
 
