@@ -13,7 +13,6 @@ export interface Snapshot {
   /** Every `<head>` element except scripts, styles and the port's own stylesheet link. */
   head: string[];
   css: string;
-  errors: string[];
 }
 
 function strip(doc: Document): void {
@@ -28,7 +27,7 @@ function headParts(doc: Document): string[] {
 }
 
 /** Runs the original's inline script in jsdom, exactly as a browser would at parse time. */
-export function renderOriginal(): Snapshot {
+export function renderOriginal(): Snapshot & { errors: string[] } {
   const errors: string[] = [];
   const dom = new JSDOM(readFileSync(ORIGINAL, "utf8"), { runScripts: "dangerously" });
   dom.window.addEventListener("error", (e) => errors.push(String(e.message)));
@@ -44,5 +43,5 @@ export function renderPort(): Snapshot {
   const doc = dom.window.document;
   mount(doc);
   strip(doc);
-  return { body: doc.body.innerHTML, head: headParts(doc), css: readFileSync(PORT_CSS, "utf8"), errors: [] };
+  return { body: doc.body.innerHTML, head: headParts(doc), css: readFileSync(PORT_CSS, "utf8") };
 }

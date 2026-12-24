@@ -44,7 +44,7 @@ describe("resources", () => {
       (el) => el.getAttribute("href") ?? el.getAttribute("src")!,
     );
     for (const u of urls) {
-      if (u.startsWith("/")) continue;
+      if (u.startsWith("/") && !u.startsWith("//")) continue;
       expect(LOAD_HOSTS, u).toContain(new URL(u).hostname);
     }
   });
@@ -82,8 +82,9 @@ describe("built site (vite build)", () => {
     expect(dom.window.document.body.innerHTML).toBe(renderOriginal().body);
   });
 
-  test("ships one stylesheet, the original CSS", () => {
+  test("ships one stylesheet, byte-identical to the original's CSS", () => {
     const css = readdirSync(join(dir, "assets")).filter((f) => f.endsWith(".css"));
     expect(css).toHaveLength(1);
+    expect(readFileSync(join(dir, "assets", css[0]), "utf8").trim()).toBe(renderOriginal().css.trim());
   });
 });

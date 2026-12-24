@@ -7,7 +7,10 @@ import { ORIGINAL, renderOriginal, renderPort, type Snapshot } from "./helpers.t
 // sha256 of the artifact as imported (commit dd0c42b). The baseline must never drift.
 const ORIGINAL_SHA = "f0880cc2e33cdde31025f3b912f5479f59c793c8dc1d7d936599047848dcc413";
 
-let want: Snapshot;
+// Head elements the port adds on purpose: link-preview metadata (T-11). Nothing else may differ.
+const PORT_HEAD_EXTRAS = /^<meta (name="description"|property="og:|name="twitter:)/;
+
+let want: ReturnType<typeof renderOriginal>;
 let got: Snapshot;
 beforeAll(() => {
   want = renderOriginal();
@@ -39,7 +42,7 @@ describe("port matches the original", () => {
   });
   test("whole body", () => expect(got.body).toBe(want.body));
   test("CSS is the original's, verbatim", () => expect(got.css.trim()).toBe(want.css.trim()));
-  test("head keeps every original element, in order", () => {
-    expect(got.head.filter((h) => want.head.includes(h))).toEqual(want.head);
+  test("head is the original's plus link-preview metadata only", () => {
+    expect(got.head.filter((h) => !PORT_HEAD_EXTRAS.test(h))).toEqual(want.head);
   });
 });

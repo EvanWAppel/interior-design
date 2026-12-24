@@ -22,7 +22,7 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
 - [x] T-06 Extract `draw.ts` primitives, unit tests first; id counter + defs made explicit
 - [x] T-07 Extract `scenes.ts` and `render.ts`; `main.ts` is just `mount`; no `any`, no
       `@ts-nocheck`
-- [ ] T-08 Review + merge group B (full suite first)
+- [~] T-08 Review + merge group B (full suite first): review done, no high findings; fixes applied
 
 ## C — Launch extras (disjoint files; small, so done linearly)
 

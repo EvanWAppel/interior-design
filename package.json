@@ -14,7 +14,7 @@
   },
   "license": "UNLICENSED",
   "type": "module",
-  "private": "true",
+  "private": true,
   "engines": {
     "node": ">=26"
   },
