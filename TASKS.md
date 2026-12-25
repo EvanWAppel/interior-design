@@ -30,7 +30,7 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
       that it's current) → Evan checks
 - [x] T-10 `public/_headers`: CSP per PRD + security headers; test against the allowlist
 - [x] T-11 OG/Twitter meta + preview image (headless Chrome screenshot of the hero)
-- [~] T-12 enki: portfolio card, draft PR EvanWAppel/enki#95, merge once live
+- [x] T-12 enki: portfolio card, EvanWAppel/enki#95 merged 2026-12-25
 
 ## D — Deploy
 
@@ -39,6 +39,7 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
 - [x] T-14a `wrangler.jsonc` (assets-only Worker on `dist/`), `.node-version`; verify with
       `wrangler dev` + curl (200, CSP, immutable /assets/*)
 - [x] T-14 Workers Builds: import repo as Worker `interior-design` (Evan, dashboard)
-- [~] T-15 Custom domain live + `routes` entry (done); Web Analytics (Evan, open)
+- [x] T-15 Custom domain live + `routes` entry; Web Analytics on via the evanappel.me zone's
+      automatic setup (beacon verified with curl 2026-12-25)
 - [x] T-16 Verify with curl (200, headers, CSP, assets); update `project.toml` [deploy];
       refresh domain atlas
