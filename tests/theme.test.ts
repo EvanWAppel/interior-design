@@ -36,6 +36,9 @@ describe.each(STYLES.map((s) => [s.name, s] as const))("%s theme", (_, s) => {
     expect(contrast(t.hero, t.heroText)).toBeGreaterThanOrEqual(4.5);
     expect(contrast(t.band, t.bandText)).toBeGreaterThanOrEqual(4.5);
   });
+  test("swatch labels pass 4.5:1 on the band", () => {
+    expect(contrast(t.bandText, t.band)).toBeGreaterThanOrEqual(4.5);
+  });
   test("accent numerals pass 3:1 on the page (large text)", () => {
     expect(contrast(t.accent, PAGE)).toBeGreaterThanOrEqual(3);
   });

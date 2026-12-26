@@ -17,7 +17,7 @@ function hero(s: Style): string {
 <p class="summary">${esc(s.summary)}</p>
 <dl class="facts">${join(facts, ([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`)}</dl>
 </div>
-<img src="/rooms/${s.slug}.svg" alt="Drawing of a ${esc(s.name)} room" width="380" height="230">
+<img src="/rooms/${esc(s.slug)}.svg" alt="Drawing of a ${esc(s.name)} room" width="380" height="230">
 </div></section>
 `;
 }
@@ -41,7 +41,7 @@ const colours = (s: Style) => `<section class="band" aria-labelledby="pal-h"><di
 <div>
 <h2 id="pal-h">Colours</h2>
 ${s.paletteNote ? `<p class="note">${esc(s.paletteNote)}</p>` : ""}
-<ul class="swatches">${join(s.palette, (c) => `<li><i style="background: ${c.hex}"></i><span>${esc(c.name)}</span><code>${c.hex}</code></li>`)}</ul>
+<ul class="swatches">${join(s.palette, (c) => `<li><i style="background: ${esc(c.hex)}"></i><span>${esc(c.name)}</span><code>${esc(c.hex)}</code></li>`)}</ul>
 </div>
 <div class="lists">
 <div><h3>Materials</h3><ul>${join(s.materials, (m) => `<li>${esc(m)}</li>`)}</ul></div>
@@ -57,7 +57,7 @@ const pieces = (s: Style) =>
 <ul class="pieces">${join(
         s.pieces,
         (p) => `<li><a class="piece" href="${esc(p.url)}" target="_blank" rel="noopener">
-${p.sketch ? `<img src="/rooms/pieces/${p.sketch}" alt="Sketch of the ${esc(p.name)}" width="200" height="150" loading="lazy">` : ""}
+${p.sketch ? `<img src="/rooms/pieces/${esc(p.sketch)}" alt="Sketch of the ${esc(p.name)}" width="200" height="150" loading="lazy">` : ""}
 <span class="by">${esc([p.by, p.year].filter(Boolean).join(", "))}</span><span class="name">${esc(p.name)}</span><span class="note">${esc(p.note)}</span>
 </a></li>`,
       )}</ul>
@@ -79,7 +79,8 @@ const relatives = (s: Style) =>
     ? `<section class="relatives" aria-labelledby="rel-h"><div class="wrap s-section">
 <h2 id="rel-h">Relatives and look-alikes</h2>
 <div class="grid">${join(s.relatives, (r) => {
-        const page = STYLES.find((x) => x.name.toLowerCase() === r.name.toLowerCase());
+        // "1970s retro" still names the 1970s page.
+        const page = STYLES.find((x) => r.name.toLowerCase() === x.name.toLowerCase() || r.name.toLowerCase().startsWith(x.name.toLowerCase() + " "));
         const name = page ? `<a href="${stylePath(page)}">${esc(r.name)}</a>` : esc(r.name);
         return `<div><h3>${name}</h3><p>${esc(r.text)}</p></div>`;
       })}</div>
@@ -92,7 +93,7 @@ const seeMore = (s: Style) => `<section class="wrap s-section" aria-labelledby="
 <p class="links">${join(s.links, (l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)}</p>
 ${
   s.sources?.length
-    ? `<details class="sources" style="margin-top: 32px"><summary>Sources (${s.sources.length})</summary><ol>${join(
+    ? `<details class="sources" style="margin-top: 32px"><summary>Sources (${new Set(s.sources.map((x) => x.url)).size} pages)</summary><ol>${join(
         [...new Map(s.sources.map((x) => [x.url, x])).values()],
         (x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url)}</a></li>`,
       )}</ol></details>`

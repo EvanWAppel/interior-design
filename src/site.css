@@ -55,6 +55,20 @@ p {
   position: absolute;
   left: -9999px;
 }
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* Coloured cards draw their focus ring inside, in their own text colour (4.5:1 on the card). */
+.tile:focus-visible,
+.pager a:focus-visible {
+  outline: 3px solid var(--tile-text);
+  outline-offset: -8px;
+}
 .skip:focus {
   left: var(--gutter);
   top: 8px;
@@ -404,7 +418,6 @@ p {
 }
 .band .note {
   margin: -12px 0 24px;
-  opacity: 0.88;
 }
 .swatches {
   display: grid;
@@ -433,7 +446,6 @@ p {
   display: block;
   padding: 0 8px 8px;
   font: 12px ui-monospace, Menlo, monospace;
-  opacity: 0.85;
 }
 .lists {
   display: grid;

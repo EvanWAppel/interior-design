@@ -2,7 +2,7 @@
 // scripts, no data: URIs, and the stylesheet ships as written.
 import { mkdtempSync, readdirSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { build } from "vite";
 import { beforeAll, describe, expect, test } from "vitest";
 import { STYLES } from "../src/content/index.ts";
@@ -11,9 +11,16 @@ import { prerender } from "../scripts/prerender.ts";
 let dir: string;
 let html: string[];
 beforeAll(async () => {
-  prerender();
+  // Its own site/ and dist/ in temp, so a running dev server or build is never disturbed.
+  const site = mkdtempSync(join(tmpdir(), "interior-design-site-"));
+  prerender(site);
   dir = mkdtempSync(join(tmpdir(), "interior-design-dist-"));
-  await build({ logLevel: "silent", build: { outDir: dir, emptyOutDir: true } });
+  process.env.SITE_ROOT = site;
+  try {
+    await build({ configFile: resolve("vite.config.ts"), logLevel: "silent", build: { outDir: dir, emptyOutDir: true } });
+  } finally {
+    delete process.env.SITE_ROOT;
+  }
   html = readdirSync(dir, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".html"));
 }, 60_000);
 
@@ -28,7 +35,10 @@ describe("every built page", () => {
       expect(text, f).not.toMatch(/<script/);
       expect(text, f).not.toContain("data:");
       for (const [, u] of text.matchAll(/(?:src|href)="(\/[^"#]*)"/g)) {
-        if (u === "/" || u.startsWith("/styles/")) continue;
+        if (u === "/" || u.startsWith("/styles/")) {
+          expect(readdirSync(join(dir, u)), `${f} → ${u}`).toContain("index.html");
+          continue;
+        }
         expect(readdirSync(join(dir, u.split("/").slice(1, -1).join("/"))), `${f} → ${u}`).toContain(u.split("/").pop());
       }
     }

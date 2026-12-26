@@ -28,6 +28,15 @@ function styleRows(s: Style): Row[] {
   const rows: Row[] = [
     { id: `era:${n}`, text: `**${n}** era: ${s.era}${cites(s, "era")}` },
     { id: `about:${n}`, text: `**${n}**: ${s.summary}${cites(s, "summary")}` },
+    ...(s.paletteNote ? [{ id: `palette:${n}`, text: `**${n}** colours: ${s.paletteNote}${cites(s, "paletteNote")}` }] : []),
+    // Materials and motifs carry claims where a style cites them or came from outside the
+    // original field guide; the original's material lists were design notes.
+    ...(s.sources?.length || s.motifs?.length
+      ? [
+          ...s.materials.map((m, i) => ({ id: `material:${n}:${i + 1}`, text: `**${n}** material: ${m}${cites(s, `materials[${i}]`)}` })),
+          ...(s.motifs ?? []).map((m, i) => ({ id: `motif:${n}:${i + 1}`, text: `**${n}** motif: ${m}${cites(s, `motifs[${i}]`)}` })),
+        ]
+      : []),
     ...s.essay.map((p, i) => ({ id: `essay:${n}:${i + 1}`, text: `**${n}** story: ${p}${cites(s, `essay[${i}]`)}` })),
     // Tells with a sentence make claims; bare feature names (most original styles) are design notes.
     ...s.tells.flatMap((t, i) => (t.p ? [{ id: `tell:${n}:${i + 1}`, text: `**${n}** tell: ${t.h}. ${t.p}${cites(s, `tells[${i}]`)}` }] : [])),
@@ -47,7 +56,7 @@ function sections(): { section: string; note: string; rows: Row[] }[] {
       note: "Rough years each look peaked in American homes.",
       rows: STYLES.filter((s) => s.start !== null && s.end !== null).map((s) => ({
         id: `timeline:${s.name}`,
-        text: `**${s.name}**: ${s.start}–${s.end === 2026 ? "today" : s.end}${cites(s, "start")}`,
+        text: `**${s.name}**: ${s.start}–${s.end === 2026 ? "today" : s.end}${cites(s, "start")}${cites(s, "end")}`,
       })),
     },
     ...STYLES.map((s) => ({

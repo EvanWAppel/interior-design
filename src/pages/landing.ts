@@ -35,8 +35,8 @@ const tile = (s: Style) => {
   return `<li><a class="tile" href="${stylePath(s)}" style="--tile: ${c.bg}; --tile-text: ${c.text}">
 <span class="tile-meta"><span>No. ${numberOf(s)}</span><span>${esc(s.era)}</span></span>
 <h3><span style="${esc(s.tile.css)}">${esc(s.name)}</span></h3>
-<img src="/rooms/${s.slug}.svg" alt="" width="380" height="230" loading="lazy">
-<span class="chips" aria-hidden="true">${join(s.palette.slice(0, 6), (c) => `<span style="background: ${c.hex}"></span>`)}</span>
+<img src="/rooms/${esc(s.slug)}.svg" alt="" width="380" height="230" loading="lazy">
+<span class="chips" aria-hidden="true">${join(s.palette.slice(0, 6), (c) => `<span style="background: ${esc(c.hex)}"></span>`)}</span>
 </a></li>
 `;
 };
@@ -50,7 +50,7 @@ function timeline(styles: readonly Style[]): string {
     const end = s.end as number;
     const width = Math.max(0.8, ((end - Math.max(start, TIMELINE_START)) / (TIMELINE_END - TIMELINE_START)) * 100);
     const span = `${start}–${end === TIMELINE_END ? "today" : end}`;
-    return `<div class="tl-name"><a href="${stylePath(s)}">${esc(s.name)}</a></div><div class="tl-track"><span class="tl-bar${start < TIMELINE_START ? " open" : ""}" style="left: ${pct(start)}; width: ${width.toFixed(2)}%; background: ${s.tile.bg}" title="${esc(s.name)}: ${span}"></span></div>
+    return `<div class="tl-name"><a href="${stylePath(s)}">${esc(s.name)}</a></div><div class="tl-track"><span class="sr">${span}</span><span class="tl-bar${start < TIMELINE_START ? " open" : ""}" style="left: ${pct(start)}; width: ${width.toFixed(2)}%; background: ${esc(s.tile.bg)}" title="${esc(s.name)}: ${span}" aria-hidden="true"></span></div>
 `;
   });
   return `<section class="wrap timeline" id="timeline" aria-labelledby="tl-h">
