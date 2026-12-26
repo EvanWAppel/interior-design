@@ -1,3 +1,3 @@
 # BLOCKED — what I need from Evan
 
-Nothing blocked right now.
+- [ ] 🔴 **Workers Builds preview builds fail on every branch since PR #3 (production builds on `main` pass).** Both redesign commits on PR #5 show "Workers Builds: interior-design = failure", so no online preview of the redesign was built. Clean-clone `npm ci && npm run build`, `wrangler deploy --dry-run` and `wrangler versions upload --dry-run` all pass locally. Open the failed build and copy its log to Claude: https://dash.cloudflare.com/af05765748e1ed1616142fcbd39c75c7/workers/services/view/interior-design/production/builds/148e4546-bb9a-4b60-b737-cf26b892d1d6 (also check **Settings → Build → Branch control**: the preview command should be `npx wrangler preview` or `npx wrangler versions upload`, and the build command `npm run build`).

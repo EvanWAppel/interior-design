@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "description": "Interior styles field guide: eighteen decorating styles with sketches, palettes, telltale features and a timeline",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node scripts/prerender.ts && (node --watch-path=src --watch-path=scripts scripts/prerender.ts & vite)",
+    "build": "node scripts/prerender.ts && vite build",
     "preview": "wrangler dev",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "check": "npm run lint && npm run typecheck && npm test && npm run build",
     "deploy": "wrangler deploy",
     "test": "vitest run",
-    "content-review": "node scripts/content-review.ts"
+    "content-review": "node scripts/content-review.ts",
+    "prerender": "node scripts/prerender.ts"
   },
   "license": "UNLICENSED",
   "type": "module",
@@ -23,6 +24,7 @@
     "@eslint/js": "^10.0.1",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
+    "axe-core": "^4.14.1",
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "jsdom": "^31.3.0",
