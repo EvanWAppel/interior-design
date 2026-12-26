@@ -47,7 +47,7 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
 ## R — Redesign (target Sun 2026-12-27)
 
 - [x] R-00 Requirements interview → PRD phase 2, D-008..D-012 drafts
-- [ ] R-01 Mockups: 3 directions × (landing + MCM style page) → Evan picks (D-012)
+- [~] R-01 Mockups: 3 directions × (landing + MCM style page) on a private canvas → Evan picks (D-012)
 - [ ] R-02 Content model: one `Style` type for all 23; migrate the 18, restore MCM from its
       artifact, neutral-voice pass (facts kept)
 - [ ] R-03 Draft Bauhaus, Art Nouveau, 1970s, Wabi-sabi from cited sources (sources in data)
