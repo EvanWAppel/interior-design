@@ -10,15 +10,15 @@ the launch (D-006). Fix wrong facts in `src/content/`, then regenerate.
 Rough years each look peaked in American homes.
 
 - [x] **Victorian**: 1837–1901 <!-- timeline:Victorian 4b9bac92 -->
-- [ ] **Art Nouveau**: 1890–1910 <!-- timeline:Art Nouveau f7784599 -->
+- [x] **Art Nouveau**: 1890–1910 <!-- timeline:Art Nouveau f7784599 -->
 - [x] **Traditional**: 1900–today <!-- timeline:Traditional 720c9686 -->
-- [ ] **Bauhaus**: 1919–1933 <!-- timeline:Bauhaus aee7703d -->
+- [x] **Bauhaus**: 1919–1933 <!-- timeline:Bauhaus aee7703d -->
 - [x] **Art Deco**: 1922–1940 <!-- timeline:Art Deco f3aed1cf -->
 - [x] **Hollywood Regency**: 1935–1965 <!-- timeline:Hollywood Regency acfcffe7 -->
-- [ ] **Mid-century modern**: 1945–1969 <!-- timeline:Mid-century modern 11cbb8c0 -->
+- [x] **Mid-century modern**: 1945–1969 <!-- timeline:Mid-century modern 11cbb8c0 -->
 - [x] **Scandinavian**: 1950–today <!-- timeline:Scandinavian 4b978dfe -->
 - [x] **Bohemian**: 1965–1979 <!-- timeline:Bohemian d79404ef -->
-- [ ] **1970s**: 1970–1979 <!-- timeline:1970s 60b3b170 -->
+- [x] **1970s**: 1970–1979 <!-- timeline:1970s 60b3b170 -->
 - [x] **Memphis**: 1981–1988 <!-- timeline:Memphis a835373e -->
 - [x] **Shabby chic**: 1989–2006 <!-- timeline:Shabby chic d94b1ac1 -->
 - [x] **Global Village**: 1991–2001 <!-- timeline:Global Village 1a2f56ca -->
@@ -43,41 +43,41 @@ From the original fact-checked guide.
 
 Drafted from 6 cited pages; each row lists its sources.
 
-- [ ] **Art Nouveau** era: 1890–1910 · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- era:Art Nouveau 4780ea50 -->
-- [ ] **Art Nouveau**: Whiplash curves, plant forms, stained glass and ironwork, with every detail of a room designed to match. <!-- about:Art Nouveau 0c71fa61 -->
-- [ ] **Art Nouveau** material: Cast and wrought iron <!-- material:Art Nouveau:1 f9f8a094 -->
-- [ ] **Art Nouveau** material: Stained glass <!-- material:Art Nouveau:2 ae58ca3e -->
-- [ ] **Art Nouveau** material: Copper-foiled leaded glass <!-- material:Art Nouveau:3 7bea94fd -->
-- [ ] **Art Nouveau** material: Ceramics <!-- material:Art Nouveau:4 a9406087 -->
-- [ ] **Art Nouveau** material: Carved wood <!-- material:Art Nouveau:5 cf85fd3f -->
-- [ ] **Art Nouveau** material: Mosaic <!-- material:Art Nouveau:6 9ff906dc -->
-- [ ] **Art Nouveau** motif: The whiplash line <!-- motif:Art Nouveau:1 4d64d893 -->
-- [ ] **Art Nouveau** motif: Lilies, irises and water lilies <!-- motif:Art Nouveau:2 233c04f9 -->
-- [ ] **Art Nouveau** motif: Dragonflies and butterflies <!-- motif:Art Nouveau:3 3ebacec2 -->
-- [ ] **Art Nouveau** motif: Peacocks and swans <!-- motif:Art Nouveau:4 aa21f5f9 -->
-- [ ] **Art Nouveau** motif: Stems and roots <!-- motif:Art Nouveau:5 fee57f49 -->
-- [ ] **Art Nouveau** story: Art Nouveau was an international style, popular between 1890 and 1910. It took its name from the Maison de l'Art Nouveau, a gallery the dealer Siegfried Bing opened in Paris in 1895. It had other names elsewhere: Jugendstil in Germany, Stile Liberty in Italy, Modernisme in Catalonia and Secession in Austria. Designers drew on Japanese prints and the Arts and Crafts movement. By the start of the First World War it was largely exhausted, and Art Deco took its place. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- essay:Art Nouveau:1 afd4c840 -->
-- [ ] **Art Nouveau** story: Its designers wanted architecture, furniture and decoration to work as one. In the Hôtel Tassel in Brussels, finished in 1893, Victor Horta designed everything from the iron columns to the mosaic floors and the door handles. The key line is the whiplash: an asymmetric S-curve modelled on stems, roots and flowers. Iron, glass, ceramics, wood and mosaic were shaped to follow it. Lilies, irises, dragonflies, peacocks and swans appear again and again. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> <!-- essay:Art Nouveau:2 862547b7 -->
-- [ ] **Art Nouveau** tell: Whiplash curves. Lines bend into long, asymmetric S-curves that coil like a flicked whip. · sources: <https://www.vam.ac.uk/articles/the-whiplash> <!-- tell:Art Nouveau:1 2230f3d6 -->
-- [ ] **Art Nouveau** tell: Stems and flowers. Plant stalks become lamp stands, railings and frames, some likened to lily of the valley. · sources: <https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard> <!-- tell:Art Nouveau:2 1642e3d8 -->
-- [ ] **Art Nouveau** tell: Coloured glass. Stained glass fills skylights, panels and lampshades. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- tell:Art Nouveau:3 589c7835 -->
-- [ ] **Art Nouveau** tell: Curling ironwork. Iron is left on view and cast or wrought into plant-like shapes. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- tell:Art Nouveau:4 9e50ebeb -->
-- [ ] **Art Nouveau** tell: Mosaic floors. Floors and walls carry mosaic arabesques in floral and leafy forms. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- tell:Art Nouveau:5 ab593599 -->
-- [ ] **Art Nouveau** tell: One design throughout. Architecture, furniture and fittings share one style, down to the door handles. · sources: <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> <!-- tell:Art Nouveau:6 d65d931a -->
-- [ ] **Art Nouveau** piece: Hôtel Tassel, Victor Horta, 1893: Brussels town house with whiplash mosaics and an iron-and-glass stair hall. <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> · sources: <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> <!-- piece:Art Nouveau:1 497116a6 -->
-- [ ] **Art Nouveau** piece: Cyclamen wall hanging, Hermann Obrist, 1895: Embroidered stems and roots that gave the whiplash its name. <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> · sources: <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> <!-- piece:Art Nouveau:2 a2e9169f -->
-- [ ] **Art Nouveau** piece: Paris Métro entrances, Hector Guimard, 1900: Green-painted cast iron and glass, 86 still standing. <https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard> · sources: <https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard> <!-- piece:Art Nouveau:3 dba6d8c8 -->
-- [ ] **Art Nouveau** piece: Tiffany lamp, Tiffany Studios (designs by Clara Driscoll), 1890s–1920s: Coloured glass joined with copper foil. <https://en.wikipedia.org/wiki/Tiffany_lamp> · sources: <https://en.wikipedia.org/wiki/Tiffany_lamp> <!-- piece:Art Nouveau:4 2f471299 -->
-- [ ] **Art Nouveau** 1893: Victor Horta completes the Hôtel Tassel in Brussels. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:1 9561b51f -->
-- [ ] **Art Nouveau** 1895: Siegfried Bing opens the Maison de l'Art Nouveau in Paris, giving the style its name. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:2 c3f9815b -->
-- [ ] **Art Nouveau** 1895: Hermann Obrist makes his Cyclamen hanging, whose curves critics call the whiplash. · sources: <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> <!-- history:Art Nouveau:3 394c619b -->
-- [ ] **Art Nouveau** 1900: The Paris Exposition Universelle shows the style to the world, and Guimard's Métro entrances begin to appear. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:4 772daf25 -->
-- [ ] **Art Nouveau** 1901: Gallé, Majorelle and others form the École de Nancy. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:5 94bdf9f3 -->
-- [ ] **Art Nouveau** 1914: With the First World War the style is largely exhausted. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:6 f0fbfcf2 -->
-- [ ] **Art Nouveau** vs Arts and Crafts: One of Art Nouveau's sources, sharing its respect for handmade work. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- relative:Art Nouveau:1 dcd7ab83 -->
-- [ ] **Art Nouveau** vs Art Deco: Replaced Art Nouveau in the 1920s, trading organic curves for crisper geometry. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- relative:Art Nouveau:2 d80be22e -->
-- [ ] **Art Nouveau** vs Victorian: Overlaps in date with late Victorian rooms, but swaps revived historic patterns for lines taken from plants. <!-- relative:Art Nouveau:3 0020f1c4 -->
-- [ ] **Art Nouveau** vs Bauhaus: Part of the modernism that followed it, and stripped away the ornament Art Nouveau loved. <!-- relative:Art Nouveau:4 8efd2346 -->
+- [x] **Art Nouveau** era: 1890–1910 · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- era:Art Nouveau 4780ea50 -->
+- [x] **Art Nouveau**: Whiplash curves, plant forms, stained glass and ironwork, with every detail of a room designed to match. <!-- about:Art Nouveau 0c71fa61 -->
+- [x] **Art Nouveau** material: Cast and wrought iron <!-- material:Art Nouveau:1 f9f8a094 -->
+- [x] **Art Nouveau** material: Stained glass <!-- material:Art Nouveau:2 ae58ca3e -->
+- [x] **Art Nouveau** material: Copper-foiled leaded glass <!-- material:Art Nouveau:3 7bea94fd -->
+- [x] **Art Nouveau** material: Ceramics <!-- material:Art Nouveau:4 a9406087 -->
+- [x] **Art Nouveau** material: Carved wood <!-- material:Art Nouveau:5 cf85fd3f -->
+- [x] **Art Nouveau** material: Mosaic <!-- material:Art Nouveau:6 9ff906dc -->
+- [x] **Art Nouveau** motif: The whiplash line <!-- motif:Art Nouveau:1 4d64d893 -->
+- [x] **Art Nouveau** motif: Lilies, irises and water lilies <!-- motif:Art Nouveau:2 233c04f9 -->
+- [x] **Art Nouveau** motif: Dragonflies and butterflies <!-- motif:Art Nouveau:3 3ebacec2 -->
+- [x] **Art Nouveau** motif: Peacocks and swans <!-- motif:Art Nouveau:4 aa21f5f9 -->
+- [x] **Art Nouveau** motif: Stems and roots <!-- motif:Art Nouveau:5 fee57f49 -->
+- [x] **Art Nouveau** story: Art Nouveau was an international style, popular between 1890 and 1910. It took its name from the Maison de l'Art Nouveau, a gallery the dealer Siegfried Bing opened in Paris in 1895. It had other names elsewhere: Jugendstil in Germany, Stile Liberty in Italy, Modernisme in Catalonia and Secession in Austria. Designers drew on Japanese prints and the Arts and Crafts movement. By the start of the First World War it was largely exhausted, and Art Deco took its place. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- essay:Art Nouveau:1 afd4c840 -->
+- [x] **Art Nouveau** story: Its designers wanted architecture, furniture and decoration to work as one. In the Hôtel Tassel in Brussels, finished in 1893, Victor Horta designed everything from the iron columns to the mosaic floors and the door handles. The key line is the whiplash: an asymmetric S-curve modelled on stems, roots and flowers. Iron, glass, ceramics, wood and mosaic were shaped to follow it. Lilies, irises, dragonflies, peacocks and swans appear again and again. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> <!-- essay:Art Nouveau:2 862547b7 -->
+- [x] **Art Nouveau** tell: Whiplash curves. Lines bend into long, asymmetric S-curves that coil like a flicked whip. · sources: <https://www.vam.ac.uk/articles/the-whiplash> <!-- tell:Art Nouveau:1 2230f3d6 -->
+- [x] **Art Nouveau** tell: Stems and flowers. Plant stalks become lamp stands, railings and frames, some likened to lily of the valley. · sources: <https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard> <!-- tell:Art Nouveau:2 1642e3d8 -->
+- [x] **Art Nouveau** tell: Coloured glass. Stained glass fills skylights, panels and lampshades. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- tell:Art Nouveau:3 589c7835 -->
+- [x] **Art Nouveau** tell: Curling ironwork. Iron is left on view and cast or wrought into plant-like shapes. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- tell:Art Nouveau:4 9e50ebeb -->
+- [x] **Art Nouveau** tell: Mosaic floors. Floors and walls carry mosaic arabesques in floral and leafy forms. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- tell:Art Nouveau:5 ab593599 -->
+- [x] **Art Nouveau** tell: One design throughout. Architecture, furniture and fittings share one style, down to the door handles. · sources: <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> <!-- tell:Art Nouveau:6 d65d931a -->
+- [x] **Art Nouveau** piece: Hôtel Tassel, Victor Horta, 1893: Brussels town house with whiplash mosaics and an iron-and-glass stair hall. <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> · sources: <https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel> <!-- piece:Art Nouveau:1 497116a6 -->
+- [x] **Art Nouveau** piece: Cyclamen wall hanging, Hermann Obrist, 1895: Embroidered stems and roots that gave the whiplash its name. <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> · sources: <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> <!-- piece:Art Nouveau:2 a2e9169f -->
+- [x] **Art Nouveau** piece: Paris Métro entrances, Hector Guimard, 1900: Green-painted cast iron and glass, 86 still standing. <https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard> · sources: <https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_entrances_by_Hector_Guimard> <!-- piece:Art Nouveau:3 dba6d8c8 -->
+- [x] **Art Nouveau** piece: Tiffany lamp, Tiffany Studios (designs by Clara Driscoll), 1890s–1920s: Coloured glass joined with copper foil. <https://en.wikipedia.org/wiki/Tiffany_lamp> · sources: <https://en.wikipedia.org/wiki/Tiffany_lamp> <!-- piece:Art Nouveau:4 2f471299 -->
+- [x] **Art Nouveau** 1893: Victor Horta completes the Hôtel Tassel in Brussels. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:1 9561b51f -->
+- [x] **Art Nouveau** 1895: Siegfried Bing opens the Maison de l'Art Nouveau in Paris, giving the style its name. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:2 c3f9815b -->
+- [x] **Art Nouveau** 1895: Hermann Obrist makes his Cyclamen hanging, whose curves critics call the whiplash. · sources: <https://en.wikipedia.org/wiki/Whiplash_(decorative_art)> <!-- history:Art Nouveau:3 394c619b -->
+- [x] **Art Nouveau** 1900: The Paris Exposition Universelle shows the style to the world, and Guimard's Métro entrances begin to appear. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:4 772daf25 -->
+- [x] **Art Nouveau** 1901: Gallé, Majorelle and others form the École de Nancy. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:5 94bdf9f3 -->
+- [x] **Art Nouveau** 1914: With the First World War the style is largely exhausted. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- history:Art Nouveau:6 f0fbfcf2 -->
+- [x] **Art Nouveau** vs Arts and Crafts: One of Art Nouveau's sources, sharing its respect for handmade work. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- relative:Art Nouveau:1 dcd7ab83 -->
+- [x] **Art Nouveau** vs Art Deco: Replaced Art Nouveau in the 1920s, trading organic curves for crisper geometry. · sources: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- relative:Art Nouveau:2 d80be22e -->
+- [x] **Art Nouveau** vs Victorian: Overlaps in date with late Victorian rooms, but swaps revived historic patterns for lines taken from plants. <!-- relative:Art Nouveau:3 0020f1c4 -->
+- [x] **Art Nouveau** vs Bauhaus: Part of the modernism that followed it, and stripped away the ornament Art Nouveau loved. <!-- relative:Art Nouveau:4 8efd2346 -->
 
 ## Traditional (2)
 
@@ -90,43 +90,43 @@ From the original fact-checked guide.
 
 Drafted from 12 cited pages; each row lists its sources.
 
-- [ ] **Bauhaus** era: 1919–1933 · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- era:Bauhaus b4e0bdc4 -->
-- [ ] **Bauhaus**: The look of a German design school: plain geometry, tubular steel and glass, made with mass production in mind. <!-- about:Bauhaus 3e422781 -->
-- [ ] **Bauhaus** material: Bent tubular steel <!-- material:Bauhaus:1 26da85b0 -->
-- [ ] **Bauhaus** material: Glass <!-- material:Bauhaus:2 cabd25ac -->
-- [ ] **Bauhaus** material: Poured concrete <!-- material:Bauhaus:3 95f10318 -->
-- [ ] **Bauhaus** material: Leather and Eisengarn (waxed cotton thread) <!-- material:Bauhaus:4 005bbdb1 -->
-- [ ] **Bauhaus** material: Silver plate and brass <!-- material:Bauhaus:5 ef06311a -->
-- [ ] **Bauhaus** material: Ebony <!-- material:Bauhaus:6 77416b5c -->
-- [ ] **Bauhaus** material: Woven textiles <!-- material:Bauhaus:7 9d6c3459 -->
-- [ ] **Bauhaus** motif: Circle, square and triangle <!-- motif:Bauhaus:1 8ac11b91 -->
-- [ ] **Bauhaus** motif: Flat blocks of primary colour <!-- motif:Bauhaus:2 f05d1a0a -->
-- [ ] **Bauhaus** motif: Spheres and cylinders <!-- motif:Bauhaus:3 84d3ecfa -->
-- [ ] **Bauhaus** motif: Asymmetric layouts <!-- motif:Bauhaus:4 b2fbd791 -->
-- [ ] **Bauhaus** motif: Lower-case sans-serif lettering <!-- motif:Bauhaus:5 7da627ff -->
-- [ ] **Bauhaus** story: The Bauhaus was a school of art and design founded by Walter Gropius in Weimar in 1919. It set out to join craft and fine art, and to bring an artist's eye to mass production. Students trained in workshops for metal, furniture, weaving, wall painting and print. The school moved to Dessau in 1925, into a building Gropius designed, and then to Berlin in 1932. It closed in 1933 under pressure from the Nazi regime. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <https://en.wikipedia.org/wiki/Wassily_Chair> <https://en.wikipedia.org/wiki/Marianne_Brandt> <https://en.wikipedia.org/wiki/Gunta_St%C3%B6lzl> <https://artsandculture.google.com/story/OwURAJwcVUkTow> <https://en.wikipedia.org/wiki/Herbert_Bayer> <https://en.wikipedia.org/wiki/Bauhaus_Dessau> <!-- essay:Bauhaus:1 480e1565 -->
-- [ ] **Bauhaus** story: A Bauhaus room is built from simple geometric shapes with no added decoration. Furniture is light and open: Marcel Breuer bent tubular steel into chairs after admiring the frame of his first bicycle. Lamps are made of discs, cylinders and spheres. The wall painting workshop tested links between the primary colours and the circle, square and triangle. When Gropius, Breuer and Mies van der Rohe moved to the United States, the ideas fed into American mid-century modern design. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <https://en.wikipedia.org/wiki/Wassily_Chair> <https://www.moma.org/collection/works/4056> <https://artsandculture.google.com/story/OwURAJwcVUkTow> <https://en.wikipedia.org/wiki/Mid-century_modern> <!-- essay:Bauhaus:2 bc8a08cf -->
-- [ ] **Bauhaus** tell: Tubular steel. Chair frames are bent steel tube, with seats and backs of stretched fabric or leather. · sources: <https://en.wikipedia.org/wiki/Wassily_Chair> <!-- tell:Bauhaus:1 7d260b4a -->
-- [ ] **Bauhaus** tell: Plain geometry. Objects are built from circles, spheres, cylinders and rectangles, with no applied ornament. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- tell:Bauhaus:2 74f43242 -->
-- [ ] **Bauhaus** tell: Primary colours. Yellow, red and blue are paired with the triangle, square and circle and used in flat blocks. · sources: <https://artsandculture.google.com/story/OwURAJwcVUkTow> <!-- tell:Bauhaus:3 ed855e9d -->
-- [ ] **Bauhaus** tell: Walls of glass. Large glass walls, flat roofs and an asymmetric plan bring light into plain rooms. · sources: <https://en.wikipedia.org/wiki/Bauhaus_Dessau> <!-- tell:Bauhaus:4 29cfbeaa -->
-- [ ] **Bauhaus** tell: Honest materials. Concrete, steel and glass are left on show instead of being disguised. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- tell:Bauhaus:5 f0766f95 -->
-- [ ] **Bauhaus** tell: Lower-case type. Signs and print use plain sans-serif letters, often all in lower case. · sources: <https://en.wikipedia.org/wiki/Herbert_Bayer> <!-- tell:Bauhaus:6 5c92122a -->
-- [ ] **Bauhaus** piece: Wassily Chair, Marcel Breuer, 1925–26: Bent tubular steel, inspired by a bicycle frame. <https://en.wikipedia.org/wiki/Wassily_Chair> · sources: <https://en.wikipedia.org/wiki/Wassily_Chair> <!-- piece:Bauhaus:1 526d7504 -->
-- [ ] **Bauhaus** piece: Wagenfeld table lamp, Wilhelm Wagenfeld and Carl Jakob Jucker, 1924: Disc base, cylinder stem, spherical glass shade. <https://en.wikipedia.org/wiki/Wilhelm_Wagenfeld> · sources: <https://en.wikipedia.org/wiki/Wilhelm_Wagenfeld> <https://www.moma.org/collection/works/4056> <!-- piece:Bauhaus:2 1452a6b7 -->
-- [ ] **Bauhaus** piece: Tea infuser MT 49, Marianne Brandt, 1924: Silver and ebony, made by hand in the metal workshop. <https://bauhauskooperation.de/en/knowledge/the-bauhaus/works/metal/tea-infuser-mt-49> · sources: <https://bauhauskooperation.de/en/knowledge/the-bauhaus/works/metal/tea-infuser-mt-49> <https://www.metmuseum.org/art/collection/search/491299> <!-- piece:Bauhaus:3 75cb3712 -->
-- [ ] **Bauhaus** piece: Bauhaus Dessau building, Walter Gropius, 1925–26: Glass curtain wall, flat roofs, no single front. <https://en.wikipedia.org/wiki/Bauhaus_Dessau> · sources: <https://en.wikipedia.org/wiki/Bauhaus_Dessau> <!-- piece:Bauhaus:4 c356e6cb -->
-- [ ] **Bauhaus** 1919: Walter Gropius founds the Bauhaus in Weimar on 1 April. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:1 e9bde925 -->
-- [ ] **Bauhaus** 1923: The school shows its work in an exhibition that includes the experimental Haus am Horn. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:2 eb41f5af -->
-- [ ] **Bauhaus** 1925: The Bauhaus moves to Dessau. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:3 c2e9ea26 -->
-- [ ] **Bauhaus** 1926: The new Dessau building by Gropius opens. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:4 581b91fc -->
-- [ ] **Bauhaus** 1932: The school relocates to Berlin. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:5 de4b2669 -->
-- [ ] **Bauhaus** 1933: The Bauhaus closes under pressure from the Nazi regime. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:6 8ce62181 -->
-- [ ] **Bauhaus** vs Mid-century modern: The American version grew partly from the Bauhaus, carried over by Gropius, Breuer and Mies van der Rohe. · sources: <https://en.wikipedia.org/wiki/Mid-century_modern> <!-- relative:Bauhaus:1 a62a80c9 -->
-- [ ] **Bauhaus** vs Minimalism: Takes the Bauhaus habit of stripping things back further, usually with even less colour. <!-- relative:Bauhaus:2 e86449fd -->
-- [ ] **Bauhaus** vs Industrial: Both leave steel and concrete on show, but industrial reuses old factory buildings where the Bauhaus designed new ones. <!-- relative:Bauhaus:3 1b1d73fc -->
-- [ ] **Bauhaus** vs Scandinavian: Shares the aim of plain, useful objects for ordinary homes, but prefers pale wood to steel. <!-- relative:Bauhaus:4 3cf11c08 -->
-- [ ] **Bauhaus** vs Art Deco: Also loves geometry, but adds the ornament and luxury the Bauhaus left out. <!-- relative:Bauhaus:5 75d382ae -->
+- [x] **Bauhaus** era: 1919–1933 · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- era:Bauhaus b4e0bdc4 -->
+- [x] **Bauhaus**: The look of a German design school: plain geometry, tubular steel and glass, made with mass production in mind. <!-- about:Bauhaus 3e422781 -->
+- [x] **Bauhaus** material: Bent tubular steel <!-- material:Bauhaus:1 26da85b0 -->
+- [x] **Bauhaus** material: Glass <!-- material:Bauhaus:2 cabd25ac -->
+- [x] **Bauhaus** material: Poured concrete <!-- material:Bauhaus:3 95f10318 -->
+- [x] **Bauhaus** material: Leather and Eisengarn (waxed cotton thread) <!-- material:Bauhaus:4 005bbdb1 -->
+- [x] **Bauhaus** material: Silver plate and brass <!-- material:Bauhaus:5 ef06311a -->
+- [x] **Bauhaus** material: Ebony <!-- material:Bauhaus:6 77416b5c -->
+- [x] **Bauhaus** material: Woven textiles <!-- material:Bauhaus:7 9d6c3459 -->
+- [x] **Bauhaus** motif: Circle, square and triangle <!-- motif:Bauhaus:1 8ac11b91 -->
+- [x] **Bauhaus** motif: Flat blocks of primary colour <!-- motif:Bauhaus:2 f05d1a0a -->
+- [x] **Bauhaus** motif: Spheres and cylinders <!-- motif:Bauhaus:3 84d3ecfa -->
+- [x] **Bauhaus** motif: Asymmetric layouts <!-- motif:Bauhaus:4 b2fbd791 -->
+- [x] **Bauhaus** motif: Lower-case sans-serif lettering <!-- motif:Bauhaus:5 7da627ff -->
+- [x] **Bauhaus** story: The Bauhaus was a school of art and design founded by Walter Gropius in Weimar in 1919. It set out to join craft and fine art, and to bring an artist's eye to mass production. Students trained in workshops for metal, furniture, weaving, wall painting and print. The school moved to Dessau in 1925, into a building Gropius designed, and then to Berlin in 1932. It closed in 1933 under pressure from the Nazi regime. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <https://en.wikipedia.org/wiki/Wassily_Chair> <https://en.wikipedia.org/wiki/Marianne_Brandt> <https://en.wikipedia.org/wiki/Gunta_St%C3%B6lzl> <https://artsandculture.google.com/story/OwURAJwcVUkTow> <https://en.wikipedia.org/wiki/Herbert_Bayer> <https://en.wikipedia.org/wiki/Bauhaus_Dessau> <!-- essay:Bauhaus:1 480e1565 -->
+- [x] **Bauhaus** story: A Bauhaus room is built from simple geometric shapes with no added decoration. Furniture is light and open: Marcel Breuer bent tubular steel into chairs after admiring the frame of his first bicycle. Lamps are made of discs, cylinders and spheres. The wall painting workshop tested links between the primary colours and the circle, square and triangle. When Gropius, Breuer and Mies van der Rohe moved to the United States, the ideas fed into American mid-century modern design. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <https://en.wikipedia.org/wiki/Wassily_Chair> <https://www.moma.org/collection/works/4056> <https://artsandculture.google.com/story/OwURAJwcVUkTow> <https://en.wikipedia.org/wiki/Mid-century_modern> <!-- essay:Bauhaus:2 bc8a08cf -->
+- [x] **Bauhaus** tell: Tubular steel. Chair frames are bent steel tube, with seats and backs of stretched fabric or leather. · sources: <https://en.wikipedia.org/wiki/Wassily_Chair> <!-- tell:Bauhaus:1 7d260b4a -->
+- [x] **Bauhaus** tell: Plain geometry. Objects are built from circles, spheres, cylinders and rectangles, with no applied ornament. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- tell:Bauhaus:2 74f43242 -->
+- [x] **Bauhaus** tell: Primary colours. Yellow, red and blue are paired with the triangle, square and circle and used in flat blocks. · sources: <https://artsandculture.google.com/story/OwURAJwcVUkTow> <!-- tell:Bauhaus:3 ed855e9d -->
+- [x] **Bauhaus** tell: Walls of glass. Large glass walls, flat roofs and an asymmetric plan bring light into plain rooms. · sources: <https://en.wikipedia.org/wiki/Bauhaus_Dessau> <!-- tell:Bauhaus:4 29cfbeaa -->
+- [x] **Bauhaus** tell: Honest materials. Concrete, steel and glass are left on show instead of being disguised. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- tell:Bauhaus:5 f0766f95 -->
+- [x] **Bauhaus** tell: Lower-case type. Signs and print use plain sans-serif letters, often all in lower case. · sources: <https://en.wikipedia.org/wiki/Herbert_Bayer> <!-- tell:Bauhaus:6 5c92122a -->
+- [x] **Bauhaus** piece: Wassily Chair, Marcel Breuer, 1925–26: Bent tubular steel, inspired by a bicycle frame. <https://en.wikipedia.org/wiki/Wassily_Chair> · sources: <https://en.wikipedia.org/wiki/Wassily_Chair> <!-- piece:Bauhaus:1 526d7504 -->
+- [x] **Bauhaus** piece: Wagenfeld table lamp, Wilhelm Wagenfeld and Carl Jakob Jucker, 1924: Disc base, cylinder stem, spherical glass shade. <https://en.wikipedia.org/wiki/Wilhelm_Wagenfeld> · sources: <https://en.wikipedia.org/wiki/Wilhelm_Wagenfeld> <https://www.moma.org/collection/works/4056> <!-- piece:Bauhaus:2 1452a6b7 -->
+- [x] **Bauhaus** piece: Tea infuser MT 49, Marianne Brandt, 1924: Silver and ebony, made by hand in the metal workshop. <https://bauhauskooperation.de/en/knowledge/the-bauhaus/works/metal/tea-infuser-mt-49> · sources: <https://bauhauskooperation.de/en/knowledge/the-bauhaus/works/metal/tea-infuser-mt-49> <https://www.metmuseum.org/art/collection/search/491299> <!-- piece:Bauhaus:3 75cb3712 -->
+- [x] **Bauhaus** piece: Bauhaus Dessau building, Walter Gropius, 1925–26: Glass curtain wall, flat roofs, no single front. <https://en.wikipedia.org/wiki/Bauhaus_Dessau> · sources: <https://en.wikipedia.org/wiki/Bauhaus_Dessau> <!-- piece:Bauhaus:4 c356e6cb -->
+- [x] **Bauhaus** 1919: Walter Gropius founds the Bauhaus in Weimar on 1 April. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:1 e9bde925 -->
+- [x] **Bauhaus** 1923: The school shows its work in an exhibition that includes the experimental Haus am Horn. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:2 eb41f5af -->
+- [x] **Bauhaus** 1925: The Bauhaus moves to Dessau. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:3 c2e9ea26 -->
+- [x] **Bauhaus** 1926: The new Dessau building by Gropius opens. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:4 581b91fc -->
+- [x] **Bauhaus** 1932: The school relocates to Berlin. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:5 de4b2669 -->
+- [x] **Bauhaus** 1933: The Bauhaus closes under pressure from the Nazi regime. · sources: <https://en.wikipedia.org/wiki/Bauhaus> <!-- history:Bauhaus:6 8ce62181 -->
+- [x] **Bauhaus** vs Mid-century modern: The American version grew partly from the Bauhaus, carried over by Gropius, Breuer and Mies van der Rohe. · sources: <https://en.wikipedia.org/wiki/Mid-century_modern> <!-- relative:Bauhaus:1 a62a80c9 -->
+- [x] **Bauhaus** vs Minimalism: Takes the Bauhaus habit of stripping things back further, usually with even less colour. <!-- relative:Bauhaus:2 e86449fd -->
+- [x] **Bauhaus** vs Industrial: Both leave steel and concrete on show, but industrial reuses old factory buildings where the Bauhaus designed new ones. <!-- relative:Bauhaus:3 1b1d73fc -->
+- [x] **Bauhaus** vs Scandinavian: Shares the aim of plain, useful objects for ordinary homes, but prefers pale wood to steel. <!-- relative:Bauhaus:4 3cf11c08 -->
+- [x] **Bauhaus** vs Art Deco: Also loves geometry, but adds the ornament and luxury the Bauhaus left out. <!-- relative:Bauhaus:5 75d382ae -->
 
 ## Art Deco (2)
 
@@ -146,49 +146,49 @@ From the original fact-checked guide.
 
 From the original fact-checked guide.
 
-- [ ] **Mid-century modern** era: 1945–1969 <!-- era:Mid-century modern 717c0335 -->
-- [ ] **Mid-century modern**: The furniture and houses of the post-war boom: low, light, clean-lined and made of warm wood, with a dash of space-age optimism. <!-- about:Mid-century modern 6b4e457c -->
-- [ ] **Mid-century modern** colours: Warm wood is the base colour of nearly every room. On top of it come earthy brights (mustard, burnt orange, olive) or cooler ones (teal, turquoise), usually with white walls. <!-- palette:Mid-century modern 16d1bf16 -->
-- [ ] **Mid-century modern** material: Teak and walnut, often as thin veneer with a strong grain <!-- material:Mid-century modern:1 9d6c7a6a -->
-- [ ] **Mid-century modern** material: Moulded plywood, bent into curves with new wartime techniques <!-- material:Mid-century modern:2 7dfccc54 -->
-- [ ] **Mid-century modern** material: Fibreglass and early plastics for one-piece shell chairs <!-- material:Mid-century modern:3 87876930 -->
-- [ ] **Mid-century modern** material: Steel wire, chrome and aluminium for slim frames and bases <!-- material:Mid-century modern:4 70409b35 -->
-- [ ] **Mid-century modern** material: Leather and nubby wool upholstery <!-- material:Mid-century modern:5 871af5fa -->
-- [ ] **Mid-century modern** material: Glass: tabletops, and whole walls of it in the houses <!-- material:Mid-century modern:6 dfe5beff -->
-- [ ] **Mid-century modern** material: Brick, stone and terrazzo on floors and fireplaces <!-- material:Mid-century modern:7 0e48e830 -->
-- [ ] **Mid-century modern** motif: Starbursts and sunbursts (clocks, mirrors) <!-- motif:Mid-century modern:1 d7c7ca6f -->
-- [ ] **Mid-century modern** motif: "Atomic" balls-and-sticks, boomerangs and kidney shapes <!-- motif:Mid-century modern:2 3dc88fe7 -->
-- [ ] **Mid-century modern** motif: Simple abstract art and graphic textiles <!-- motif:Mid-century modern:3 ffcb126b -->
-- [ ] **Mid-century modern** motif: Globe and cone light shades, Sputnik chandeliers <!-- motif:Mid-century modern:4 946fe462 -->
-- [ ] **Mid-century modern** motif: Big-leaf houseplants in pots on thin legs <!-- motif:Mid-century modern:5 6c26c5ea -->
-- [ ] **Mid-century modern** story: Mid-century modern began in architecture. Open-plan, single-storey houses with flat or low-pitched roofs, post-and-beam frames and floor-to-ceiling glass blurred inside and outside. Well-known examples are the Case Study Houses in Los Angeles (1945–1966), the tract homes built by Joseph Eichler in California and the desert modernism of Palm Springs. <!-- essay:Mid-century modern:1 e5ec65bb -->
-- [ ] **Mid-century modern** tell: Thin, tapered legs. Furniture stands on slim, angled ("splayed") peg legs or hairpin metal legs, lifting it off the floor so the room looks airy. <!-- tell:Mid-century modern:1 ecbd96f7 -->
-- [ ] **Mid-century modern** tell: Warm, grainy wood. Teak and walnut in an orange-brown tone, with the grain on show. Often the single biggest clue. <!-- tell:Mid-century modern:2 c9a29ceb -->
-- [ ] **Mid-century modern** tell: Clean lines with soft curves. Plain, unornamented shapes. No carving, fringe or tufting, but plenty of gentle, organic curves. <!-- tell:Mid-century modern:3 c6d179bd -->
-- [ ] **Mid-century modern** tell: Low and long. Sofas, sideboards and beds sit low and stretch wide, matching long, low-roofed houses. <!-- tell:Mid-century modern:4 02052adb -->
-- [ ] **Mid-century modern** tell: New materials. Moulded plywood, fibreglass shells, wire and chrome: post-war factories turned wartime techniques into furniture. <!-- tell:Mid-century modern:5 2bcdb0ea -->
-- [ ] **Mid-century modern** tell: Space-age motifs. Starburst clocks, atomic ball-and-stick shapes, boomerangs and kidney-shaped tables. <!-- tell:Mid-century modern:6 705e90cc -->
-- [ ] **Mid-century modern** piece: Lounge chair and ottoman, Charles and Ray Eames, 1956: Moulded plywood shells in rosewood or walnut, black leather cushions, swivel base <https://en.wikipedia.org/wiki/Eames_Lounge_Chair> <!-- piece:Mid-century modern:1 9f1bcee5 -->
-- [ ] **Mid-century modern** piece: Moulded plastic shell chair, Charles and Ray Eames, 1950: One-piece seat on wire "Eiffel" or wooden dowel legs; endlessly copied <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Eames%20fiberglass%20chair> <!-- piece:Mid-century modern:2 09ba4c7a -->
-- [ ] **Mid-century modern** piece: Tulip table and chair, Eero Saarinen, 1957: White pedestal base, a single stem instead of four legs <https://en.wikipedia.org/wiki/Tulip_chair> <!-- piece:Mid-century modern:3 becd4ff6 -->
-- [ ] **Mid-century modern** piece: Womb chair, Eero Saarinen, 1948: Big enveloping shell you curl up in <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Womb%20chair> <!-- piece:Mid-century modern:4 5e25a759 -->
-- [ ] **Mid-century modern** piece: Coffee table, Isamu Noguchi, 1947: Free-form glass top resting on two interlocking wooden pieces <https://en.wikipedia.org/wiki/Noguchi_table> <!-- piece:Mid-century modern:5 b81e6ffc -->
-- [ ] **Mid-century modern** piece: Wishbone chair, Hans Wegner, 1949: Y-shaped back splat, woven paper-cord seat <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Wishbone%20chair> <!-- piece:Mid-century modern:6 fb756a6e -->
-- [ ] **Mid-century modern** piece: Egg chair, Arne Jacobsen, 1958: Curved high-backed shell on a swivel base <https://en.wikipedia.org/wiki/Egg_(chair)> <!-- piece:Mid-century modern:7 398a0089 -->
-- [ ] **Mid-century modern** piece: Diamond chair, Harry Bertoia, 1952: Welded steel wire grid shaped like a gem <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bertoia%20Diamond%20chair> <!-- piece:Mid-century modern:8 1a10f164 -->
-- [ ] **Mid-century modern** piece: Ball clock, George Nelson studio, late 1940s: Coloured balls on spokes instead of numbers <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ball%20Clock%20George%20Nelson> <!-- piece:Mid-century modern:9 750f8794 -->
-- [ ] **Mid-century modern** 1945: Post-war building boom. Young families move to new suburbs and want light, affordable, modern homes. <!-- history:Mid-century modern:1 0c9fe640 -->
-- [ ] **Mid-century modern** 1950s: The peak. Herman Miller, Knoll and Danish workshops make the famous pieces; magazines spread the look. <!-- history:Mid-century modern:2 a74c2596 -->
-- [ ] **Mid-century modern** 1960s: The style goes pop and space-age, then fades as the 1970s bring darker, heavier, cosier rooms. <!-- history:Mid-century modern:3 f6b0222e -->
-- [ ] **Mid-century modern** 1984: Writer Cara Greenberg's book "Mid-Century Modern: Furniture of the 1950s" gives the look its name. <!-- history:Mid-century modern:4 27b5c42b -->
-- [ ] **Mid-century modern** 1990s: Collectors and designers rediscover it; original pieces start rising in value. <!-- history:Mid-century modern:5 499e7361 -->
-- [ ] **Mid-century modern** 2007: The TV series Mad Men turns it into a mass trend. <!-- history:Mid-century modern:6 2204143d -->
-- [ ] **Mid-century modern** 2010s: Big chains sell affordable versions everywhere, which is why many people now find it overfamiliar. <!-- history:Mid-century modern:7 0f3f8801 -->
-- [ ] **Mid-century modern** vs Scandinavian: A sibling: the Danish and Swedish branch of the same movement. Scandinavian rooms use paler woods (birch, ash, oak) and more white, wool and sheepskin. <!-- relative:Mid-century modern:1 cd3af926 -->
-- [ ] **Mid-century modern** vs Japandi: Shares the low, clean-lined wood pieces, but in pale or very dark wood with stone, paper and linen, and almost no bright colour. <!-- relative:Mid-century modern:2 fa1fd644 -->
-- [ ] **Mid-century modern** vs 1970s retro: Picks up where MCM left off: darker browns, shag carpet, rounder and puffier furniture, avocado and harvest gold. <!-- relative:Mid-century modern:3 11c6fdf3 -->
-- [ ] **Mid-century modern** vs Atomic and Googie: The playful, space-age end of the same years: boomerangs, starbursts and diner signs, louder than classic MCM. <!-- relative:Mid-century modern:4 f257735f -->
-- [ ] **Mid-century modern** vs Hollywood Regency: Same decades, opposite mood: glossy, gilded and glamorous rather than plain and practical. <!-- relative:Mid-century modern:5 5fa97d6a -->
+- [x] **Mid-century modern** era: 1945–1969 <!-- era:Mid-century modern 717c0335 -->
+- [x] **Mid-century modern**: The furniture and houses of the post-war boom: low, light, clean-lined and made of warm wood, with a dash of space-age optimism. <!-- about:Mid-century modern 6b4e457c -->
+- [x] **Mid-century modern** colours: Warm wood is the base colour of nearly every room. On top of it come earthy brights (mustard, burnt orange, olive) or cooler ones (teal, turquoise), usually with white walls. <!-- palette:Mid-century modern 16d1bf16 -->
+- [x] **Mid-century modern** material: Teak and walnut, often as thin veneer with a strong grain <!-- material:Mid-century modern:1 9d6c7a6a -->
+- [x] **Mid-century modern** material: Moulded plywood, bent into curves with new wartime techniques <!-- material:Mid-century modern:2 7dfccc54 -->
+- [x] **Mid-century modern** material: Fibreglass and early plastics for one-piece shell chairs <!-- material:Mid-century modern:3 87876930 -->
+- [x] **Mid-century modern** material: Steel wire, chrome and aluminium for slim frames and bases <!-- material:Mid-century modern:4 70409b35 -->
+- [x] **Mid-century modern** material: Leather and nubby wool upholstery <!-- material:Mid-century modern:5 871af5fa -->
+- [x] **Mid-century modern** material: Glass: tabletops, and whole walls of it in the houses <!-- material:Mid-century modern:6 dfe5beff -->
+- [x] **Mid-century modern** material: Brick, stone and terrazzo on floors and fireplaces <!-- material:Mid-century modern:7 0e48e830 -->
+- [x] **Mid-century modern** motif: Starbursts and sunbursts (clocks, mirrors) <!-- motif:Mid-century modern:1 d7c7ca6f -->
+- [x] **Mid-century modern** motif: "Atomic" balls-and-sticks, boomerangs and kidney shapes <!-- motif:Mid-century modern:2 3dc88fe7 -->
+- [x] **Mid-century modern** motif: Simple abstract art and graphic textiles <!-- motif:Mid-century modern:3 ffcb126b -->
+- [x] **Mid-century modern** motif: Globe and cone light shades, Sputnik chandeliers <!-- motif:Mid-century modern:4 946fe462 -->
+- [x] **Mid-century modern** motif: Big-leaf houseplants in pots on thin legs <!-- motif:Mid-century modern:5 6c26c5ea -->
+- [x] **Mid-century modern** story: Mid-century modern began in architecture. Open-plan, single-storey houses with flat or low-pitched roofs, post-and-beam frames and floor-to-ceiling glass blurred inside and outside. Well-known examples are the Case Study Houses in Los Angeles (1945–1966), the tract homes built by Joseph Eichler in California and the desert modernism of Palm Springs. <!-- essay:Mid-century modern:1 e5ec65bb -->
+- [x] **Mid-century modern** tell: Thin, tapered legs. Furniture stands on slim, angled ("splayed") peg legs or hairpin metal legs, lifting it off the floor so the room looks airy. <!-- tell:Mid-century modern:1 ecbd96f7 -->
+- [x] **Mid-century modern** tell: Warm, grainy wood. Teak and walnut in an orange-brown tone, with the grain on show. Often the single biggest clue. <!-- tell:Mid-century modern:2 c9a29ceb -->
+- [x] **Mid-century modern** tell: Clean lines with soft curves. Plain, unornamented shapes. No carving, fringe or tufting, but plenty of gentle, organic curves. <!-- tell:Mid-century modern:3 c6d179bd -->
+- [x] **Mid-century modern** tell: Low and long. Sofas, sideboards and beds sit low and stretch wide, matching long, low-roofed houses. <!-- tell:Mid-century modern:4 02052adb -->
+- [x] **Mid-century modern** tell: New materials. Moulded plywood, fibreglass shells, wire and chrome: post-war factories turned wartime techniques into furniture. <!-- tell:Mid-century modern:5 2bcdb0ea -->
+- [x] **Mid-century modern** tell: Space-age motifs. Starburst clocks, atomic ball-and-stick shapes, boomerangs and kidney-shaped tables. <!-- tell:Mid-century modern:6 705e90cc -->
+- [x] **Mid-century modern** piece: Lounge chair and ottoman, Charles and Ray Eames, 1956: Moulded plywood shells in rosewood or walnut, black leather cushions, swivel base <https://en.wikipedia.org/wiki/Eames_Lounge_Chair> <!-- piece:Mid-century modern:1 9f1bcee5 -->
+- [x] **Mid-century modern** piece: Moulded plastic shell chair, Charles and Ray Eames, 1950: One-piece seat on wire "Eiffel" or wooden dowel legs; endlessly copied <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Eames%20fiberglass%20chair> <!-- piece:Mid-century modern:2 09ba4c7a -->
+- [x] **Mid-century modern** piece: Tulip table and chair, Eero Saarinen, 1957: White pedestal base, a single stem instead of four legs <https://en.wikipedia.org/wiki/Tulip_chair> <!-- piece:Mid-century modern:3 becd4ff6 -->
+- [x] **Mid-century modern** piece: Womb chair, Eero Saarinen, 1948: Big enveloping shell you curl up in <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Womb%20chair> <!-- piece:Mid-century modern:4 5e25a759 -->
+- [x] **Mid-century modern** piece: Coffee table, Isamu Noguchi, 1947: Free-form glass top resting on two interlocking wooden pieces <https://en.wikipedia.org/wiki/Noguchi_table> <!-- piece:Mid-century modern:5 b81e6ffc -->
+- [x] **Mid-century modern** piece: Wishbone chair, Hans Wegner, 1949: Y-shaped back splat, woven paper-cord seat <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Wishbone%20chair> <!-- piece:Mid-century modern:6 fb756a6e -->
+- [x] **Mid-century modern** piece: Egg chair, Arne Jacobsen, 1958: Curved high-backed shell on a swivel base <https://en.wikipedia.org/wiki/Egg_(chair)> <!-- piece:Mid-century modern:7 398a0089 -->
+- [x] **Mid-century modern** piece: Diamond chair, Harry Bertoia, 1952: Welded steel wire grid shaped like a gem <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bertoia%20Diamond%20chair> <!-- piece:Mid-century modern:8 1a10f164 -->
+- [x] **Mid-century modern** piece: Ball clock, George Nelson studio, late 1940s: Coloured balls on spokes instead of numbers <https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ball%20Clock%20George%20Nelson> <!-- piece:Mid-century modern:9 750f8794 -->
+- [x] **Mid-century modern** 1945: Post-war building boom. Young families move to new suburbs and want light, affordable, modern homes. <!-- history:Mid-century modern:1 0c9fe640 -->
+- [x] **Mid-century modern** 1950s: The peak. Herman Miller, Knoll and Danish workshops make the famous pieces; magazines spread the look. <!-- history:Mid-century modern:2 a74c2596 -->
+- [x] **Mid-century modern** 1960s: The style goes pop and space-age, then fades as the 1970s bring darker, heavier, cosier rooms. <!-- history:Mid-century modern:3 f6b0222e -->
+- [x] **Mid-century modern** 1984: Writer Cara Greenberg's book "Mid-Century Modern: Furniture of the 1950s" gives the look its name. <!-- history:Mid-century modern:4 27b5c42b -->
+- [x] **Mid-century modern** 1990s: Collectors and designers rediscover it; original pieces start rising in value. <!-- history:Mid-century modern:5 499e7361 -->
+- [x] **Mid-century modern** 2007: The TV series Mad Men turns it into a mass trend. <!-- history:Mid-century modern:6 2204143d -->
+- [x] **Mid-century modern** 2010s: Big chains sell affordable versions everywhere, which is why many people now find it overfamiliar. <!-- history:Mid-century modern:7 0f3f8801 -->
+- [x] **Mid-century modern** vs Scandinavian: A sibling: the Danish and Swedish branch of the same movement. Scandinavian rooms use paler woods (birch, ash, oak) and more white, wool and sheepskin. <!-- relative:Mid-century modern:1 cd3af926 -->
+- [x] **Mid-century modern** vs Japandi: Shares the low, clean-lined wood pieces, but in pale or very dark wood with stone, paper and linen, and almost no bright colour. <!-- relative:Mid-century modern:2 fa1fd644 -->
+- [x] **Mid-century modern** vs 1970s retro: Picks up where MCM left off: darker browns, shag carpet, rounder and puffier furniture, avocado and harvest gold. <!-- relative:Mid-century modern:3 11c6fdf3 -->
+- [x] **Mid-century modern** vs Atomic and Googie: The playful, space-age end of the same years: boomerangs, starbursts and diner signs, louder than classic MCM. <!-- relative:Mid-century modern:4 f257735f -->
+- [x] **Mid-century modern** vs Hollywood Regency: Same decades, opposite mood: glossy, gilded and glamorous rather than plain and practical. <!-- relative:Mid-century modern:5 5fa97d6a -->
 
 ## Scandinavian (2)
 
@@ -208,42 +208,42 @@ From the original fact-checked guide.
 
 Drafted from 12 cited pages; each row lists its sources.
 
-- [ ] **1970s** era: 1970–1979 <!-- era:1970s 8c36c9a5 -->
-- [ ] **1970s**: Earth tones, shag carpet and sunken seating, in a decade that swung from pop plastics to rattan, macramé and houseplants. <!-- about:1970s 0304c2d1 -->
-- [ ] **1970s** material: Synthetic shag pile <!-- material:1970s:1 6c2794e1 -->
-- [ ] **1970s** material: Wood panelling <!-- material:1970s:2 bcb4e276 -->
-- [ ] **1970s** material: Rattan and cane <!-- material:1970s:3 05107be2 -->
-- [ ] **1970s** material: Corduroy and velvet <!-- material:1970s:4 f7e58ab1 -->
-- [ ] **1970s** material: Plastic <!-- material:1970s:5 5d387fae -->
-- [ ] **1970s** material: Upholstery foam <!-- material:1970s:6 65ae20a6 -->
-- [ ] **1970s** material: Brass <!-- material:1970s:7 b2fefb6a -->
-- [ ] **1970s** motif: Macramé knots <!-- motif:1970s:1 6e20cb57 -->
-- [ ] **1970s** motif: Ferns and rubber plants <!-- motif:1970s:2 1029ffd7 -->
-- [ ] **1970s** motif: Victorian florals <!-- motif:1970s:3 422b545e -->
-- [ ] **1970s** motif: Lava-lamp blobs <!-- motif:1970s:4 934217c7 -->
-- [ ] **1970s** motif: Pop-art colour <!-- motif:1970s:5 ddb5c359 -->
-- [ ] **1970s** story: Western homes in the 1970s were full of earthy colour. Avocado green, harvest gold and burnt orange were common on cars, shag carpets and household appliances. Shag, with a long cut pile in synthetic fibre, was often laid wall to wall. Built-in seating sank into the floor in conversation pits, a feature seen across Europe and North America from the 1950s. Seating sat low, and Michel Ducaroy's Togo, designed for Ligne Roset in 1973, was made entirely of foam. · sources: <https://en.wikipedia.org/wiki/Avocado_(color)> <https://en.wikipedia.org/wiki/Shag_(fabric)> <https://www.aol.com/articles/5-things-every-70s-home-231009002.html> <https://en.wikipedia.org/wiki/Conversation_pit> <https://www.ligne-roset.com/us/designers/michel-ducaroy> <https://blog.materialbank.com/1970s-inspired-design/> <!-- essay:1970s:1 9547c8a7 -->
-- [ ] **1970s** story: The decade changed direction halfway through. The early years brought pop art, bright colour and newly available plastic furniture. After the 1973 oil crisis, recession and high unemployment, homes turned to nature and a homespun look: wood and rattan, Victorian florals and crafts such as macramé. Macramé came back for wall hangings, plant hangers and bedspreads, and houseplants were everywhere. Lava lamps and bean bags, both tied to hippie culture, added to the relaxed mood. · sources: <https://www.houzz.com.au/magazine/is-your-home-ready-for-a-1970s-revival-stsetivw-vs~44309097> <https://en.wikipedia.org/wiki/Macram%C3%A9> <https://en.wikipedia.org/wiki/Lava_lamp> <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- essay:1970s:2 1a420761 -->
-- [ ] **1970s** tell: Shag carpet. Long-pile shag runs wall to wall, often in avocado, gold or orange. · sources: <https://en.wikipedia.org/wiki/Shag_(fabric)> <!-- tell:1970s:1 87cbba73 -->
-- [ ] **1970s** tell: Coloured appliances. Fridges and cookers come in avocado green or harvest gold. · sources: <https://en.wikipedia.org/wiki/Avocado_(color)> <!-- tell:1970s:2 c93de414 -->
-- [ ] **1970s** tell: Sunken seating. Built-in seats set into a dip in the floor gather people round the middle of the room. · sources: <https://en.wikipedia.org/wiki/Conversation_pit> <!-- tell:1970s:3 8dec0caf -->
-- [ ] **1970s** tell: Macramé and plants. Knotted wall hangings and hanging plant holders fill walls and windows. · sources: <https://en.wikipedia.org/wiki/Macram%C3%A9> <!-- tell:1970s:4 c2b36a86 -->
-- [ ] **1970s** tell: Wood and rattan. Wood panelling lines the walls, with rattan or cane chairs beside it. · sources: <https://www.houzz.com.au/magazine/is-your-home-ready-for-a-1970s-revival-stsetivw-vs~44309097> <https://blog.materialbank.com/1970s-inspired-design/> <!-- tell:1970s:5 4a4610f5 -->
-- [ ] **1970s** tell: Low, soft seating. Sofas are low and modular, some made entirely of foam with no hard frame. · sources: <https://www.ligne-roset.com/us/designers/michel-ducaroy> <!-- tell:1970s:6 5f615817 -->
-- [ ] **1970s** piece: Togo sofa, Michel Ducaroy for Ligne Roset, 1973: All foam, with quilted polyester covers. <https://www.ligne-roset.com/us/designers/michel-ducaroy> · sources: <https://www.ligne-roset.com/us/designers/michel-ducaroy> <!-- piece:1970s:1 578e19f6 -->
-- [ ] **1970s** piece: Sacco bean bag, Piero Gatti, Cesare Paolini and Franco Teodoro for Zanotta, 1968: Shapeless seat aimed at the hippie community. <https://en.wikipedia.org/wiki/Bean_bag_chair> · sources: <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- piece:1970s:2 1c603785 -->
-- [ ] **1970s** piece: Lava lamp, Edward Craven Walker, 1963: Linked with hippie and psychedelic culture. <https://en.wikipedia.org/wiki/Lava_lamp> · sources: <https://en.wikipedia.org/wiki/Lava_lamp> <!-- piece:1970s:3 509dacef -->
-- [ ] **1970s** piece: Élysée Palace private apartments, Pierre Paulin, 1971: Redecorated for President Georges Pompidou. <https://en.wikipedia.org/wiki/Pierre_Paulin> · sources: <https://en.wikipedia.org/wiki/Pierre_Paulin> <!-- piece:1970s:4 c7991dc6 -->
-- [ ] **1970s** 1968: Zanotta launches the Sacco bean bag. · sources: <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- history:1970s:1 535632aa -->
-- [ ] **1970s** 1971: Pierre Paulin redecorates private apartments at the Élysée Palace for President Pompidou. · sources: <https://en.wikipedia.org/wiki/Pierre_Paulin> <!-- history:1970s:2 ca886efd -->
-- [ ] **1970s** 1972: The Sacco appears in an exhibition at the Museum of Modern Art in New York. · sources: <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- history:1970s:3 174b6c2d -->
-- [ ] **1970s** 1973: Michel Ducaroy designs the all-foam Togo for Ligne Roset. · sources: <https://www.ligne-roset.com/us/designers/michel-ducaroy> <!-- history:1970s:4 62454cba -->
-- [ ] **1970s** 1973: The oil crisis and recession push interiors towards wood, rattan and handicrafts. · sources: <https://www.houzz.com.au/magazine/is-your-home-ready-for-a-1970s-revival-stsetivw-vs~44309097> <!-- history:1970s:5 2b9d4acb -->
-- [ ] **1970s** 1980: Memphis forms in Milan and loud postmodern colour takes over. · sources: <https://en.wikipedia.org/wiki/Memphis_Group> <!-- history:1970s:6 aca0b655 -->
-- [ ] **1970s** vs Mid-century modern: Came just before and handed on the conversation pit, an early well-known example being the 1958 Miller House. · sources: <https://en.wikipedia.org/wiki/Conversation_pit> <!-- relative:1970s:1 aac86dad -->
-- [ ] **1970s** vs Bohemian: Shares the macramé, rattan and houseplants, but mixes eras and cultures rather than one decade's palette. <!-- relative:1970s:2 602982d7 -->
-- [ ] **1970s** vs Scandinavian: Shag pile was inspired partly by traditional Scandinavian rugs, remade in new synthetic fibres. · sources: <https://en.wikipedia.org/wiki/Shag_(fabric)> <!-- relative:1970s:3 9fcc9609 -->
-- [ ] **1970s** vs Memphis: Followed in 1980 in Milan, swapping earth tones for loud, clashing colour. · sources: <https://en.wikipedia.org/wiki/Memphis_Group> <!-- relative:1970s:4 37642c7b -->
+- [x] **1970s** era: 1970–1979 <!-- era:1970s 8c36c9a5 -->
+- [x] **1970s**: Earth tones, shag carpet and sunken seating, in a decade that swung from pop plastics to rattan, macramé and houseplants. <!-- about:1970s 0304c2d1 -->
+- [x] **1970s** material: Synthetic shag pile <!-- material:1970s:1 6c2794e1 -->
+- [x] **1970s** material: Wood panelling <!-- material:1970s:2 bcb4e276 -->
+- [x] **1970s** material: Rattan and cane <!-- material:1970s:3 05107be2 -->
+- [x] **1970s** material: Corduroy and velvet <!-- material:1970s:4 f7e58ab1 -->
+- [x] **1970s** material: Plastic <!-- material:1970s:5 5d387fae -->
+- [x] **1970s** material: Upholstery foam <!-- material:1970s:6 65ae20a6 -->
+- [x] **1970s** material: Brass <!-- material:1970s:7 b2fefb6a -->
+- [x] **1970s** motif: Macramé knots <!-- motif:1970s:1 6e20cb57 -->
+- [x] **1970s** motif: Ferns and rubber plants <!-- motif:1970s:2 1029ffd7 -->
+- [x] **1970s** motif: Victorian florals <!-- motif:1970s:3 422b545e -->
+- [x] **1970s** motif: Lava-lamp blobs <!-- motif:1970s:4 934217c7 -->
+- [x] **1970s** motif: Pop-art colour <!-- motif:1970s:5 ddb5c359 -->
+- [x] **1970s** story: Western homes in the 1970s were full of earthy colour. Avocado green, harvest gold and burnt orange were common on cars, shag carpets and household appliances. Shag, with a long cut pile in synthetic fibre, was often laid wall to wall. Built-in seating sank into the floor in conversation pits, a feature seen across Europe and North America from the 1950s. Seating sat low, and Michel Ducaroy's Togo, designed for Ligne Roset in 1973, was made entirely of foam. · sources: <https://en.wikipedia.org/wiki/Avocado_(color)> <https://en.wikipedia.org/wiki/Shag_(fabric)> <https://www.aol.com/articles/5-things-every-70s-home-231009002.html> <https://en.wikipedia.org/wiki/Conversation_pit> <https://www.ligne-roset.com/us/designers/michel-ducaroy> <https://blog.materialbank.com/1970s-inspired-design/> <!-- essay:1970s:1 9547c8a7 -->
+- [x] **1970s** story: The decade changed direction halfway through. The early years brought pop art, bright colour and newly available plastic furniture. After the 1973 oil crisis, recession and high unemployment, homes turned to nature and a homespun look: wood and rattan, Victorian florals and crafts such as macramé. Macramé came back for wall hangings, plant hangers and bedspreads, and houseplants were everywhere. Lava lamps and bean bags, both tied to hippie culture, added to the relaxed mood. · sources: <https://www.houzz.com.au/magazine/is-your-home-ready-for-a-1970s-revival-stsetivw-vs~44309097> <https://en.wikipedia.org/wiki/Macram%C3%A9> <https://en.wikipedia.org/wiki/Lava_lamp> <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- essay:1970s:2 1a420761 -->
+- [x] **1970s** tell: Shag carpet. Long-pile shag runs wall to wall, often in avocado, gold or orange. · sources: <https://en.wikipedia.org/wiki/Shag_(fabric)> <!-- tell:1970s:1 87cbba73 -->
+- [x] **1970s** tell: Coloured appliances. Fridges and cookers come in avocado green or harvest gold. · sources: <https://en.wikipedia.org/wiki/Avocado_(color)> <!-- tell:1970s:2 c93de414 -->
+- [x] **1970s** tell: Sunken seating. Built-in seats set into a dip in the floor gather people round the middle of the room. · sources: <https://en.wikipedia.org/wiki/Conversation_pit> <!-- tell:1970s:3 8dec0caf -->
+- [x] **1970s** tell: Macramé and plants. Knotted wall hangings and hanging plant holders fill walls and windows. · sources: <https://en.wikipedia.org/wiki/Macram%C3%A9> <!-- tell:1970s:4 c2b36a86 -->
+- [x] **1970s** tell: Wood and rattan. Wood panelling lines the walls, with rattan or cane chairs beside it. · sources: <https://www.houzz.com.au/magazine/is-your-home-ready-for-a-1970s-revival-stsetivw-vs~44309097> <https://blog.materialbank.com/1970s-inspired-design/> <!-- tell:1970s:5 4a4610f5 -->
+- [x] **1970s** tell: Low, soft seating. Sofas are low and modular, some made entirely of foam with no hard frame. · sources: <https://www.ligne-roset.com/us/designers/michel-ducaroy> <!-- tell:1970s:6 5f615817 -->
+- [x] **1970s** piece: Togo sofa, Michel Ducaroy for Ligne Roset, 1973: All foam, with quilted polyester covers. <https://www.ligne-roset.com/us/designers/michel-ducaroy> · sources: <https://www.ligne-roset.com/us/designers/michel-ducaroy> <!-- piece:1970s:1 578e19f6 -->
+- [x] **1970s** piece: Sacco bean bag, Piero Gatti, Cesare Paolini and Franco Teodoro for Zanotta, 1968: Shapeless seat aimed at the hippie community. <https://en.wikipedia.org/wiki/Bean_bag_chair> · sources: <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- piece:1970s:2 1c603785 -->
+- [x] **1970s** piece: Lava lamp, Edward Craven Walker, 1963: Linked with hippie and psychedelic culture. <https://en.wikipedia.org/wiki/Lava_lamp> · sources: <https://en.wikipedia.org/wiki/Lava_lamp> <!-- piece:1970s:3 509dacef -->
+- [x] **1970s** piece: Élysée Palace private apartments, Pierre Paulin, 1971: Redecorated for President Georges Pompidou. <https://en.wikipedia.org/wiki/Pierre_Paulin> · sources: <https://en.wikipedia.org/wiki/Pierre_Paulin> <!-- piece:1970s:4 c7991dc6 -->
+- [x] **1970s** 1968: Zanotta launches the Sacco bean bag. · sources: <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- history:1970s:1 535632aa -->
+- [x] **1970s** 1971: Pierre Paulin redecorates private apartments at the Élysée Palace for President Pompidou. · sources: <https://en.wikipedia.org/wiki/Pierre_Paulin> <!-- history:1970s:2 ca886efd -->
+- [x] **1970s** 1972: The Sacco appears in an exhibition at the Museum of Modern Art in New York. · sources: <https://en.wikipedia.org/wiki/Bean_bag_chair> <!-- history:1970s:3 174b6c2d -->
+- [x] **1970s** 1973: Michel Ducaroy designs the all-foam Togo for Ligne Roset. · sources: <https://www.ligne-roset.com/us/designers/michel-ducaroy> <!-- history:1970s:4 62454cba -->
+- [x] **1970s** 1973: The oil crisis and recession push interiors towards wood, rattan and handicrafts. · sources: <https://www.houzz.com.au/magazine/is-your-home-ready-for-a-1970s-revival-stsetivw-vs~44309097> <!-- history:1970s:5 2b9d4acb -->
+- [x] **1970s** 1980: Memphis forms in Milan and loud postmodern colour takes over. · sources: <https://en.wikipedia.org/wiki/Memphis_Group> <!-- history:1970s:6 aca0b655 -->
+- [x] **1970s** vs Mid-century modern: Came just before and handed on the conversation pit, an early well-known example being the 1958 Miller House. · sources: <https://en.wikipedia.org/wiki/Conversation_pit> <!-- relative:1970s:1 aac86dad -->
+- [x] **1970s** vs Bohemian: Shares the macramé, rattan and houseplants, but mixes eras and cultures rather than one decade's palette. <!-- relative:1970s:2 602982d7 -->
+- [x] **1970s** vs Scandinavian: Shag pile was inspired partly by traditional Scandinavian rugs, remade in new synthetic fibres. · sources: <https://en.wikipedia.org/wiki/Shag_(fabric)> <!-- relative:1970s:3 9fcc9609 -->
+- [x] **1970s** vs Memphis: Followed in 1980 in Milan, swapping earth tones for loud, clashing colour. · sources: <https://en.wikipedia.org/wiki/Memphis_Group> <!-- relative:1970s:4 37642c7b -->
 
 ## Memphis (2)
 
@@ -263,15 +263,15 @@ From the original fact-checked guide.
 
 From the original fact-checked guide.
 
-- [ ] **Global Village** era: 1991–2001 <!-- era:Global Village 5465af10 -->
-- [ ] **Global Village**: Moroccan lanterns, Indonesian rattan, African mudcloth, Mexican pottery and Southwestern suns, all in one warm room. <!-- about:Global Village 645073cd -->
-- [ ] **Global Village** colours: Spice-market colours: one warm wall, deep jewel textiles, cream to rest the eye. <!-- palette:Global Village 5dac899b -->
-- [ ] **Global Village** story: From about 1991 to 2001, American shops and cafés sold a cosy, hand-made version of "the whole world": Moroccan lanterns, Indonesian rattan, African mudcloth, Mexican pottery and Southwestern suns, all in one warm room. The name comes from the Consumer Aesthetics Research Institute (CARI), which catalogues late-20th-century looks. Think early Starbucks and independent coffeehouses, Pier 1 Imports, Cost Plus World Market and the hand-lettered ads of the era. It is optimistic, earthy, slightly crafty, and very good at making a room feel lived in. <!-- essay:Global Village:1 e3419a6f -->
-- [ ] **Global Village** vs Bohemian: Shares its layering and warmth. <!-- relative:Global Village:1 15b75486 -->
-- [ ] **Global Village** vs Tuscan: Shares its layering and warmth. <!-- relative:Global Village:2 576baae7 -->
-- [ ] **Global Village** vs Shabby chic: Shares its layering and warmth. <!-- relative:Global Village:3 7bfe8c25 -->
-- [ ] **Global Village** vs Maximalism: Shares its layering and warmth. <!-- relative:Global Village:4 03d0feaa -->
-- [ ] **Global Village** vs Southwestern: Southwestern decor of the same years feeds it the suns, cacti and Kokopelli figures. <!-- relative:Global Village:5 0d87572e -->
+- [x] **Global Village** era: 1991–2001 <!-- era:Global Village 5465af10 -->
+- [x] **Global Village**: Moroccan lanterns, Indonesian rattan, African mudcloth, Mexican pottery and Southwestern suns, all in one warm room. <!-- about:Global Village 645073cd -->
+- [x] **Global Village** colours: Spice-market colours: one warm wall, deep jewel textiles, cream to rest the eye. <!-- palette:Global Village 5dac899b -->
+- [x] **Global Village** story: From about 1991 to 2001, American shops and cafés sold a cosy, hand-made version of "the whole world": Moroccan lanterns, Indonesian rattan, African mudcloth, Mexican pottery and Southwestern suns, all in one warm room. The name comes from the Consumer Aesthetics Research Institute (CARI), which catalogues late-20th-century looks. Think early Starbucks and independent coffeehouses, Pier 1 Imports, Cost Plus World Market and the hand-lettered ads of the era. It is optimistic, earthy, slightly crafty, and very good at making a room feel lived in. <!-- essay:Global Village:1 e3419a6f -->
+- [x] **Global Village** vs Bohemian: Shares its layering and warmth. <!-- relative:Global Village:1 15b75486 -->
+- [x] **Global Village** vs Tuscan: Shares its layering and warmth. <!-- relative:Global Village:2 576baae7 -->
+- [x] **Global Village** vs Shabby chic: Shares its layering and warmth. <!-- relative:Global Village:3 7bfe8c25 -->
+- [x] **Global Village** vs Maximalism: Shares its layering and warmth. <!-- relative:Global Village:4 03d0feaa -->
+- [x] **Global Village** vs Southwestern: Southwestern decor of the same years feeds it the suns, cacti and Kokopelli figures. <!-- relative:Global Village:5 0d87572e -->
 
 ## Tuscan (2)
 
@@ -340,95 +340,95 @@ From the original fact-checked guide.
 
 Drafted from 8 cited pages; each row lists its sources.
 
-- [ ] **Wabi-sabi** era: Japanese aesthetic, 15th–16th-century roots · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- era:Wabi-sabi aacb4532 -->
-- [ ] **Wabi-sabi**: A Japanese way of finding beauty in what is imperfect, impermanent and incomplete: rough, worn, natural and quiet. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- about:Wabi-sabi 4afa0ecb -->
-- [ ] **Wabi-sabi** material: Natural wood <!-- material:Wabi-sabi:1 6ce6eb8e -->
-- [ ] **Wabi-sabi** material: Clay and unglazed pottery <!-- material:Wabi-sabi:2 1b070fb2 -->
-- [ ] **Wabi-sabi** material: Stone <!-- material:Wabi-sabi:3 fba2904b -->
-- [ ] **Wabi-sabi** material: Natural linen and wool <!-- material:Wabi-sabi:4 b64e112a -->
-- [ ] **Wabi-sabi** material: Shikkui (Japanese lime plaster) <!-- material:Wabi-sabi:5 4ca97b7e -->
-- [ ] **Wabi-sabi** material: Tatami <!-- material:Wabi-sabi:6 c9c9fab2 -->
-- [ ] **Wabi-sabi** material: Paper shōji screens <!-- material:Wabi-sabi:7 0fc4a392 -->
-- [ ] **Wabi-sabi** motif: Gold kintsugi seams <!-- motif:Wabi-sabi:1 6c6d036d -->
-- [ ] **Wabi-sabi** motif: A simple flower arrangement (chabana) <!-- motif:Wabi-sabi:2 ac4e6324 -->
-- [ ] **Wabi-sabi** motif: Calligraphy scrolls <!-- motif:Wabi-sabi:3 11a814a4 -->
-- [ ] **Wabi-sabi** motif: Bare branches and foliage <!-- motif:Wabi-sabi:4 08720ea1 -->
-- [ ] **Wabi-sabi** motif: Ash-glaze runs <!-- motif:Wabi-sabi:5 4494a04f -->
-- [ ] **Wabi-sabi** story: Wabi-sabi is a Japanese aesthetic centred on accepting transience and imperfection. It draws on the Buddhist teaching of the three marks of existence. Wabi suggests a subdued, austere beauty, and sabi the patina that comes with age. The idea grew out of the tea ceremony in the 15th and 16th centuries. The Zen priest Murata Jukō replaced ornate Chinese tea wares with simple wooden and clay ones, and the tea master Sen no Rikyū carried the idea into the design of tea houses. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- essay:Wabi-sabi:1 fec42f18 -->
-- [ ] **Wabi-sabi** story: Rikyū's Tai-an tea house, built in 1582 at Myōki-an temple in Yamazaki, Kyoto, has a floor of just two tatami mats. Tea rooms like it use plain, rustic materials, low ceilings, paper screens and an alcove for a scroll or a simple flower arrangement. Leonard Koren's 1994 book Wabi-Sabi for Artists, Designers, Poets & Philosophers brought the idea to many Western designers. In homes it shows up as handmade ceramics, natural linen, wood, stone and clay, and surfaces that carry the marks of use. · sources: <https://en.wikipedia.org/wiki/Tai-an> <https://en.wikipedia.org/wiki/Chashitsu> <https://en.wikipedia.org/wiki/Wabi-sabi> <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- essay:Wabi-sabi:2 bc6648aa -->
-- [ ] **Wabi-sabi** tell: Marks of age. Wood and stone show patina, wear and the marks of years of use. · sources: <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- tell:Wabi-sabi:1 e2b1d16d -->
-- [ ] **Wabi-sabi** tell: Visible repairs. Broken pottery is mended with gold-dusted lacquer, so the cracks stay on show. · sources: <https://en.wikipedia.org/wiki/Kintsugi> <!-- tell:Wabi-sabi:2 a8e1b494 -->
-- [ ] **Wabi-sabi** tell: Handmade ceramics. Bowls and vases are hand-shaped and uneven, and often left unglazed. · sources: <https://en.wikipedia.org/wiki/Raku_ware> <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- tell:Wabi-sabi:3 76de7873 -->
-- [ ] **Wabi-sabi** tell: Rough and asymmetric. Rough, irregular surfaces and off-balance arrangements are preferred to smooth, matched ones. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- tell:Wabi-sabi:4 234d2bd2 -->
-- [ ] **Wabi-sabi** tell: One thing on display. A single scroll or a simple flower arrangement gets an alcove to itself. · sources: <https://en.wikipedia.org/wiki/Chashitsu> <!-- tell:Wabi-sabi:5 412b1613 -->
-- [ ] **Wabi-sabi** tell: Muted colour. Colour comes from the materials: soft greys, creams and earthy tones. · sources: <https://livingetc.com/ideas/wabi-sabi> <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- tell:Wabi-sabi:6 432f138f -->
-- [ ] **Wabi-sabi** piece: Kintsugi, Late 15th century: Repair of broken pottery with lacquer and powdered gold. <https://en.wikipedia.org/wiki/Kintsugi> · sources: <https://en.wikipedia.org/wiki/Kintsugi> <!-- piece:Wabi-sabi:1 3b74ce46 -->
-- [ ] **Wabi-sabi** piece: Raku ware tea bowls, Chōjirō, with Sen no Rikyū, 16th century: Hand-shaped bowls for wabi-style tea. <https://en.wikipedia.org/wiki/Raku_ware> · sources: <https://en.wikipedia.org/wiki/Raku_ware> <!-- piece:Wabi-sabi:2 16b6b319 -->
-- [ ] **Wabi-sabi** piece: Tai-an tea house, Sen no Rikyū, 1582: A two-tatami room, a National Treasure of Japan. <https://en.wikipedia.org/wiki/Tai-an> · sources: <https://en.wikipedia.org/wiki/Tai-an> <!-- piece:Wabi-sabi:3 1739d56a -->
-- [ ] **Wabi-sabi** piece: Wabi-Sabi for Artists, Designers, Poets & Philosophers, Leonard Koren, 1994: The book that introduced the idea to many Western designers. <https://en.wikipedia.org/wiki/Wabi-sabi> · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- piece:Wabi-sabi:4 c6ac1657 -->
-- [ ] **Wabi-sabi** 15th century: Murata Jukō brings simple wooden and clay wares into the tea ceremony. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- history:Wabi-sabi:1 65dbcaab -->
-- [ ] **Wabi-sabi** Late 15th century: Kintsugi, mending pottery with gold, likely emerges. · sources: <https://en.wikipedia.org/wiki/Kintsugi> <!-- history:Wabi-sabi:2 fc14b245 -->
-- [ ] **Wabi-sabi** 16th century: Chōjirō and Sen no Rikyū create hand-shaped raku tea bowls. · sources: <https://en.wikipedia.org/wiki/Raku_ware> <!-- history:Wabi-sabi:3 e89cd349 -->
-- [ ] **Wabi-sabi** 1582: Sen no Rikyū builds the Tai-an tea house. · sources: <https://en.wikipedia.org/wiki/Tai-an> <!-- history:Wabi-sabi:4 76d47709 -->
-- [ ] **Wabi-sabi** 1994: Leonard Koren's book carries wabi-sabi into Western design. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- history:Wabi-sabi:5 5cba884b -->
-- [ ] **Wabi-sabi** vs Japandi: Blends wabi-sabi's acceptance of imperfection with Scandinavian comfort and clean lines. · sources: <https://www.thisoldhouse.com/design/japandi-style> <!-- relative:Wabi-sabi:1 89fafe35 -->
-- [ ] **Wabi-sabi** vs Minimalism: Both value simplicity, but wabi-sabi welcomes wear and irregularity that minimalism tends to smooth away. <!-- relative:Wabi-sabi:2 57addea6 -->
-- [ ] **Wabi-sabi** vs Scandinavian: Shares natural materials and calm rooms, but leans lighter and more polished. <!-- relative:Wabi-sabi:3 bcc11517 -->
+- [x] **Wabi-sabi** era: Japanese aesthetic, 15th–16th-century roots · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- era:Wabi-sabi aacb4532 -->
+- [x] **Wabi-sabi**: A Japanese way of finding beauty in what is imperfect, impermanent and incomplete: rough, worn, natural and quiet. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- about:Wabi-sabi 4afa0ecb -->
+- [x] **Wabi-sabi** material: Natural wood <!-- material:Wabi-sabi:1 6ce6eb8e -->
+- [x] **Wabi-sabi** material: Clay and unglazed pottery <!-- material:Wabi-sabi:2 1b070fb2 -->
+- [x] **Wabi-sabi** material: Stone <!-- material:Wabi-sabi:3 fba2904b -->
+- [x] **Wabi-sabi** material: Natural linen and wool <!-- material:Wabi-sabi:4 b64e112a -->
+- [x] **Wabi-sabi** material: Shikkui (Japanese lime plaster) <!-- material:Wabi-sabi:5 4ca97b7e -->
+- [x] **Wabi-sabi** material: Tatami <!-- material:Wabi-sabi:6 c9c9fab2 -->
+- [x] **Wabi-sabi** material: Paper shōji screens <!-- material:Wabi-sabi:7 0fc4a392 -->
+- [x] **Wabi-sabi** motif: Gold kintsugi seams <!-- motif:Wabi-sabi:1 6c6d036d -->
+- [x] **Wabi-sabi** motif: A simple flower arrangement (chabana) <!-- motif:Wabi-sabi:2 ac4e6324 -->
+- [x] **Wabi-sabi** motif: Calligraphy scrolls <!-- motif:Wabi-sabi:3 11a814a4 -->
+- [x] **Wabi-sabi** motif: Bare branches and foliage <!-- motif:Wabi-sabi:4 08720ea1 -->
+- [x] **Wabi-sabi** motif: Ash-glaze runs <!-- motif:Wabi-sabi:5 4494a04f -->
+- [x] **Wabi-sabi** story: Wabi-sabi is a Japanese aesthetic centred on accepting transience and imperfection. It draws on the Buddhist teaching of the three marks of existence. Wabi suggests a subdued, austere beauty, and sabi the patina that comes with age. The idea grew out of the tea ceremony in the 15th and 16th centuries. The Zen priest Murata Jukō replaced ornate Chinese tea wares with simple wooden and clay ones, and the tea master Sen no Rikyū carried the idea into the design of tea houses. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- essay:Wabi-sabi:1 fec42f18 -->
+- [x] **Wabi-sabi** story: Rikyū's Tai-an tea house, built in 1582 at Myōki-an temple in Yamazaki, Kyoto, has a floor of just two tatami mats. Tea rooms like it use plain, rustic materials, low ceilings, paper screens and an alcove for a scroll or a simple flower arrangement. Leonard Koren's 1994 book Wabi-Sabi for Artists, Designers, Poets & Philosophers brought the idea to many Western designers. In homes it shows up as handmade ceramics, natural linen, wood, stone and clay, and surfaces that carry the marks of use. · sources: <https://en.wikipedia.org/wiki/Tai-an> <https://en.wikipedia.org/wiki/Chashitsu> <https://en.wikipedia.org/wiki/Wabi-sabi> <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- essay:Wabi-sabi:2 bc6648aa -->
+- [x] **Wabi-sabi** tell: Marks of age. Wood and stone show patina, wear and the marks of years of use. · sources: <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- tell:Wabi-sabi:1 e2b1d16d -->
+- [x] **Wabi-sabi** tell: Visible repairs. Broken pottery is mended with gold-dusted lacquer, so the cracks stay on show. · sources: <https://en.wikipedia.org/wiki/Kintsugi> <!-- tell:Wabi-sabi:2 a8e1b494 -->
+- [x] **Wabi-sabi** tell: Handmade ceramics. Bowls and vases are hand-shaped and uneven, and often left unglazed. · sources: <https://en.wikipedia.org/wiki/Raku_ware> <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- tell:Wabi-sabi:3 76de7873 -->
+- [x] **Wabi-sabi** tell: Rough and asymmetric. Rough, irregular surfaces and off-balance arrangements are preferred to smooth, matched ones. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- tell:Wabi-sabi:4 234d2bd2 -->
+- [x] **Wabi-sabi** tell: One thing on display. A single scroll or a simple flower arrangement gets an alcove to itself. · sources: <https://en.wikipedia.org/wiki/Chashitsu> <!-- tell:Wabi-sabi:5 412b1613 -->
+- [x] **Wabi-sabi** tell: Muted colour. Colour comes from the materials: soft greys, creams and earthy tones. · sources: <https://livingetc.com/ideas/wabi-sabi> <https://homesandgardens.com/interior-design/wabi-sabi-trend> <!-- tell:Wabi-sabi:6 432f138f -->
+- [x] **Wabi-sabi** piece: Kintsugi, Late 15th century: Repair of broken pottery with lacquer and powdered gold. <https://en.wikipedia.org/wiki/Kintsugi> · sources: <https://en.wikipedia.org/wiki/Kintsugi> <!-- piece:Wabi-sabi:1 3b74ce46 -->
+- [x] **Wabi-sabi** piece: Raku ware tea bowls, Chōjirō, with Sen no Rikyū, 16th century: Hand-shaped bowls for wabi-style tea. <https://en.wikipedia.org/wiki/Raku_ware> · sources: <https://en.wikipedia.org/wiki/Raku_ware> <!-- piece:Wabi-sabi:2 16b6b319 -->
+- [x] **Wabi-sabi** piece: Tai-an tea house, Sen no Rikyū, 1582: A two-tatami room, a National Treasure of Japan. <https://en.wikipedia.org/wiki/Tai-an> · sources: <https://en.wikipedia.org/wiki/Tai-an> <!-- piece:Wabi-sabi:3 1739d56a -->
+- [x] **Wabi-sabi** piece: Wabi-Sabi for Artists, Designers, Poets & Philosophers, Leonard Koren, 1994: The book that introduced the idea to many Western designers. <https://en.wikipedia.org/wiki/Wabi-sabi> · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- piece:Wabi-sabi:4 c6ac1657 -->
+- [x] **Wabi-sabi** 15th century: Murata Jukō brings simple wooden and clay wares into the tea ceremony. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- history:Wabi-sabi:1 65dbcaab -->
+- [x] **Wabi-sabi** Late 15th century: Kintsugi, mending pottery with gold, likely emerges. · sources: <https://en.wikipedia.org/wiki/Kintsugi> <!-- history:Wabi-sabi:2 fc14b245 -->
+- [x] **Wabi-sabi** 16th century: Chōjirō and Sen no Rikyū create hand-shaped raku tea bowls. · sources: <https://en.wikipedia.org/wiki/Raku_ware> <!-- history:Wabi-sabi:3 e89cd349 -->
+- [x] **Wabi-sabi** 1582: Sen no Rikyū builds the Tai-an tea house. · sources: <https://en.wikipedia.org/wiki/Tai-an> <!-- history:Wabi-sabi:4 76d47709 -->
+- [x] **Wabi-sabi** 1994: Leonard Koren's book carries wabi-sabi into Western design. · sources: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- history:Wabi-sabi:5 5cba884b -->
+- [x] **Wabi-sabi** vs Japandi: Blends wabi-sabi's acceptance of imperfection with Scandinavian comfort and clean lines. · sources: <https://www.thisoldhouse.com/design/japandi-style> <!-- relative:Wabi-sabi:1 89fafe35 -->
+- [x] **Wabi-sabi** vs Minimalism: Both value simplicity, but wabi-sabi welcomes wear and irregularity that minimalism tends to smooth away. <!-- relative:Wabi-sabi:2 57addea6 -->
+- [x] **Wabi-sabi** vs Scandinavian: Shares natural materials and calm rooms, but leans lighter and more polished. <!-- relative:Wabi-sabi:3 bcc11517 -->
 
 ## Page prose (6)
 
 Landing page and footer text, as rendered.
 
-- [ ] Each style is shown in its own colours and in a typeface from its world. Open one for its room, palette, the details that give it away, its materials, and the styles it is mistaken for. <!-- prose:Each style is shown in its own colours a bcafdd1b -->
-- [ ] Rough years of peak popularity in American homes. A bar that reaches the right edge is still current. <!-- prose:Rough years of peak popularity in Americ 94fccf02 -->
-- [ ] Not on the chart: Wabi-sabi (Japanese aesthetic, 15th–16th-century roots). <!-- prose:Not on the chart: Wabi-sabi (Japanese ae e8232df0 -->
-- [ ] In order of appearance. <!-- prose:In order of appearance. a78f6632 -->
-- [ ] Room drawings, palettes and type pairings are made for this guide; the photo links open real examples on other sites. <!-- prose:Room drawings, palettes and type pairing c7019c66 -->
-- [ ] Dates and claims are checked against cited sources. Peak years are rough, for American homes. <!-- prose:Dates and claims are checked against cit cb79ea31 -->
+- [x] Each style is shown in its own colours and in a typeface from its world. Open one for its room, palette, the details that give it away, its materials, and the styles it is mistaken for. <!-- prose:Each style is shown in its own colours a bcafdd1b -->
+- [x] Rough years of peak popularity in American homes. A bar that reaches the right edge is still current. <!-- prose:Rough years of peak popularity in Americ 94fccf02 -->
+- [x] Not on the chart: Wabi-sabi (Japanese aesthetic, 15th–16th-century roots). <!-- prose:Not on the chart: Wabi-sabi (Japanese ae e8232df0 -->
+- [x] In order of appearance. <!-- prose:In order of appearance. a78f6632 -->
+- [x] Room drawings, palettes and type pairings are made for this guide; the photo links open real examples on other sites. <!-- prose:Room drawings, palettes and type pairing c7019c66 -->
+- [x] Dates and claims are checked against cited sources. Peak years are rough, for American homes. <!-- prose:Dates and claims are checked against cit cb79ea31 -->
 
 ## Outbound links (42)
 
 Each should open what its label promises.
 
-- [ ] **Victorian** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=victorian%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=victorian%20interior f58e54a2 -->
-- [ ] **Victorian** Wikipedia: <https://en.wikipedia.org/wiki/Victorian_decorative_arts> <!-- link:https://en.wikipedia.org/wiki/Victorian_decorative_arts 851831b4 -->
-- [ ] **Art Nouveau** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=art%20nouveau%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=art%20nouveau%20interior f5aa8908 -->
-- [ ] **Art Nouveau** Wikipedia: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- link:https://en.wikipedia.org/wiki/Art_Nouveau e124f06a -->
-- [ ] **Traditional** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=traditional%20interior%20design%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=traditional%20interior%20design%20bedroom a490ba66 -->
-- [ ] **Bauhaus** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=bauhaus%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=bauhaus%20interior d4d0f9d0 -->
-- [ ] **Bauhaus** Wikipedia: <https://en.wikipedia.org/wiki/Bauhaus> <!-- link:https://en.wikipedia.org/wiki/Bauhaus fc5c8583 -->
-- [ ] **Art Deco** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=art%20deco%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=art%20deco%20bedroom 9ae0989e -->
-- [ ] **Art Deco** Wikipedia: <https://en.wikipedia.org/wiki/Art_Deco> <!-- link:https://en.wikipedia.org/wiki/Art_Deco 0e231e6c -->
-- [ ] **Hollywood Regency** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=hollywood%20regency%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=hollywood%20regency%20interior 3cc605fa -->
-- [ ] **Hollywood Regency** Wikipedia: <https://en.wikipedia.org/wiki/Hollywood_Regency> <!-- link:https://en.wikipedia.org/wiki/Hollywood_Regency b469c2b2 -->
-- [ ] **Mid-century modern** Wikipedia: mid-century modern: <https://en.wikipedia.org/wiki/Mid-century_modern> <!-- link:https://en.wikipedia.org/wiki/Mid-century_modern 7ed52192 -->
-- [ ] **Mid-century modern** Living rooms on Pinterest: <https://www.pinterest.com/search/pins/?q=mid%20century%20modern%20living%20room> <!-- link:https://www.pinterest.com/search/pins/?q=mid%20century%20modern%20living%20room 175c45f0 -->
-- [ ] **Mid-century modern** Original 1950s rooms: <https://www.google.com/search?tbm=isch&q=1950s+mid+century+modern+interior+original> <!-- link:https://www.google.com/search?tbm=isch&q=1950s+mid+century+modern+interior+original dbf06379 -->
-- [ ] **Mid-century modern** The Eames lounge chair: <https://en.wikipedia.org/wiki/Eames_Lounge_Chair> <!-- link:https://en.wikipedia.org/wiki/Eames_Lounge_Chair 7d6f0d64 -->
-- [ ] **Scandinavian** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=scandinavian%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=scandinavian%20bedroom c5460470 -->
-- [ ] **Scandinavian** Wikipedia: <https://en.wikipedia.org/wiki/Scandinavian_design> <!-- link:https://en.wikipedia.org/wiki/Scandinavian_design bcc7ab77 -->
-- [ ] **Bohemian** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=bohemian%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=bohemian%20bedroom c5c5fe5e -->
-- [ ] **1970s** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=1970s%20interior%20design> <!-- link:https://www.pinterest.com/search/pins/?q=1970s%20interior%20design 0081c57a -->
-- [ ] **1970s** Wikipedia: <https://en.wikipedia.org/wiki/1970s> <!-- link:https://en.wikipedia.org/wiki/1970s 541110c8 -->
-- [ ] **Memphis** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=memphis%20design%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=memphis%20design%20interior 952c29e5 -->
-- [ ] **Memphis** Wikipedia: <https://en.wikipedia.org/wiki/Memphis_Group> <!-- link:https://en.wikipedia.org/wiki/Memphis_Group cdf78865 -->
-- [ ] **Shabby chic** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=shabby%20chic%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=shabby%20chic%20bedroom afda95a0 -->
-- [ ] **Global Village** CARI gallery of real examples: <https://cari.institute/aesthetics/global-village-coffeehouse> <!-- link:https://cari.institute/aesthetics/global-village-coffeehouse 0cbfef74 -->
-- [ ] **Global Village** Wikipedia article: <https://en.wikipedia.org/wiki/Global_Village_Coffeehouse> <!-- link:https://en.wikipedia.org/wiki/Global_Village_Coffeehouse ff0e9487 -->
-- [ ] **Global Village** Bedroom photos on Pinterest: <https://www.pinterest.com/search/pins/?q=global%20village%20coffeehouse%20aesthetic%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=global%20village%20coffeehouse%20aesthetic%20bedroom 91b3f92c -->
-- [ ] **Global Village** Image search: <https://www.google.com/search?tbm=isch&q=90s+global+village+aesthetic+interior> <!-- link:https://www.google.com/search?tbm=isch&q=90s+global+village+aesthetic+interior dca37748 -->
-- [ ] **Tuscan** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=tuscan%20style%20interior%2090s> <!-- link:https://www.pinterest.com/search/pins/?q=tuscan%20style%20interior%2090s eddc9117 -->
-- [ ] **Coastal** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=coastal%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=coastal%20bedroom 90bab971 -->
-- [ ] **Minimalism** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=minimalist%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=minimalist%20bedroom a29a3544 -->
-- [ ] **Minimalism** Wikipedia: <https://en.wikipedia.org/wiki/Minimalism> <!-- link:https://en.wikipedia.org/wiki/Minimalism 5a60f0c3 -->
-- [ ] **Industrial** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=industrial%20loft%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=industrial%20loft%20bedroom e49fbb59 -->
-- [ ] **Modern farmhouse** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=modern%20farmhouse%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=modern%20farmhouse%20bedroom d8ee0a2a -->
-- [ ] **Dark academia** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=dark%20academia%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=dark%20academia%20bedroom dd6aa019 -->
-- [ ] **Dark academia** Wikipedia: <https://en.wikipedia.org/wiki/Dark_academia> <!-- link:https://en.wikipedia.org/wiki/Dark_academia f69d00b1 -->
-- [ ] **Cottagecore** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=cottagecore%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=cottagecore%20bedroom 628143cb -->
-- [ ] **Cottagecore** Wikipedia: <https://en.wikipedia.org/wiki/Cottagecore> <!-- link:https://en.wikipedia.org/wiki/Cottagecore f6dc8ef0 -->
-- [ ] **Maximalism** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=maximalist%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=maximalist%20bedroom 8c8be86f -->
-- [ ] **Japandi** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=japandi%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=japandi%20bedroom 0f743c70 -->
-- [ ] **Japandi** Wikipedia: <https://en.wikipedia.org/wiki/Japandi> <!-- link:https://en.wikipedia.org/wiki/Japandi 09ebddce -->
-- [ ] **Wabi-sabi** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=wabi%20sabi%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=wabi%20sabi%20interior 1823727b -->
-- [ ] **Wabi-sabi** Wikipedia: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- link:https://en.wikipedia.org/wiki/Wabi-sabi 0a98f7b9 -->
+- [x] **Victorian** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=victorian%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=victorian%20interior f58e54a2 -->
+- [x] **Victorian** Wikipedia: <https://en.wikipedia.org/wiki/Victorian_decorative_arts> <!-- link:https://en.wikipedia.org/wiki/Victorian_decorative_arts 851831b4 -->
+- [x] **Art Nouveau** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=art%20nouveau%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=art%20nouveau%20interior f5aa8908 -->
+- [x] **Art Nouveau** Wikipedia: <https://en.wikipedia.org/wiki/Art_Nouveau> <!-- link:https://en.wikipedia.org/wiki/Art_Nouveau e124f06a -->
+- [x] **Traditional** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=traditional%20interior%20design%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=traditional%20interior%20design%20bedroom a490ba66 -->
+- [x] **Bauhaus** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=bauhaus%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=bauhaus%20interior d4d0f9d0 -->
+- [x] **Bauhaus** Wikipedia: <https://en.wikipedia.org/wiki/Bauhaus> <!-- link:https://en.wikipedia.org/wiki/Bauhaus fc5c8583 -->
+- [x] **Art Deco** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=art%20deco%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=art%20deco%20bedroom 9ae0989e -->
+- [x] **Art Deco** Wikipedia: <https://en.wikipedia.org/wiki/Art_Deco> <!-- link:https://en.wikipedia.org/wiki/Art_Deco 0e231e6c -->
+- [x] **Hollywood Regency** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=hollywood%20regency%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=hollywood%20regency%20interior 3cc605fa -->
+- [x] **Hollywood Regency** Wikipedia: <https://en.wikipedia.org/wiki/Hollywood_Regency> <!-- link:https://en.wikipedia.org/wiki/Hollywood_Regency b469c2b2 -->
+- [x] **Mid-century modern** Wikipedia: mid-century modern: <https://en.wikipedia.org/wiki/Mid-century_modern> <!-- link:https://en.wikipedia.org/wiki/Mid-century_modern 7ed52192 -->
+- [x] **Mid-century modern** Living rooms on Pinterest: <https://www.pinterest.com/search/pins/?q=mid%20century%20modern%20living%20room> <!-- link:https://www.pinterest.com/search/pins/?q=mid%20century%20modern%20living%20room 175c45f0 -->
+- [x] **Mid-century modern** Original 1950s rooms: <https://www.google.com/search?tbm=isch&q=1950s+mid+century+modern+interior+original> <!-- link:https://www.google.com/search?tbm=isch&q=1950s+mid+century+modern+interior+original dbf06379 -->
+- [x] **Mid-century modern** The Eames lounge chair: <https://en.wikipedia.org/wiki/Eames_Lounge_Chair> <!-- link:https://en.wikipedia.org/wiki/Eames_Lounge_Chair 7d6f0d64 -->
+- [x] **Scandinavian** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=scandinavian%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=scandinavian%20bedroom c5460470 -->
+- [x] **Scandinavian** Wikipedia: <https://en.wikipedia.org/wiki/Scandinavian_design> <!-- link:https://en.wikipedia.org/wiki/Scandinavian_design bcc7ab77 -->
+- [x] **Bohemian** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=bohemian%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=bohemian%20bedroom c5c5fe5e -->
+- [x] **1970s** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=1970s%20interior%20design> <!-- link:https://www.pinterest.com/search/pins/?q=1970s%20interior%20design 0081c57a -->
+- [x] **1970s** Wikipedia: <https://en.wikipedia.org/wiki/1970s> <!-- link:https://en.wikipedia.org/wiki/1970s 541110c8 -->
+- [x] **Memphis** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=memphis%20design%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=memphis%20design%20interior 952c29e5 -->
+- [x] **Memphis** Wikipedia: <https://en.wikipedia.org/wiki/Memphis_Group> <!-- link:https://en.wikipedia.org/wiki/Memphis_Group cdf78865 -->
+- [x] **Shabby chic** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=shabby%20chic%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=shabby%20chic%20bedroom afda95a0 -->
+- [x] **Global Village** CARI gallery of real examples: <https://cari.institute/aesthetics/global-village-coffeehouse> <!-- link:https://cari.institute/aesthetics/global-village-coffeehouse 0cbfef74 -->
+- [x] **Global Village** Wikipedia article: <https://en.wikipedia.org/wiki/Global_Village_Coffeehouse> <!-- link:https://en.wikipedia.org/wiki/Global_Village_Coffeehouse ff0e9487 -->
+- [x] **Global Village** Bedroom photos on Pinterest: <https://www.pinterest.com/search/pins/?q=global%20village%20coffeehouse%20aesthetic%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=global%20village%20coffeehouse%20aesthetic%20bedroom 91b3f92c -->
+- [x] **Global Village** Image search: <https://www.google.com/search?tbm=isch&q=90s+global+village+aesthetic+interior> <!-- link:https://www.google.com/search?tbm=isch&q=90s+global+village+aesthetic+interior dca37748 -->
+- [x] **Tuscan** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=tuscan%20style%20interior%2090s> <!-- link:https://www.pinterest.com/search/pins/?q=tuscan%20style%20interior%2090s eddc9117 -->
+- [x] **Coastal** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=coastal%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=coastal%20bedroom 90bab971 -->
+- [x] **Minimalism** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=minimalist%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=minimalist%20bedroom a29a3544 -->
+- [x] **Minimalism** Wikipedia: <https://en.wikipedia.org/wiki/Minimalism> <!-- link:https://en.wikipedia.org/wiki/Minimalism 5a60f0c3 -->
+- [x] **Industrial** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=industrial%20loft%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=industrial%20loft%20bedroom e49fbb59 -->
+- [x] **Modern farmhouse** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=modern%20farmhouse%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=modern%20farmhouse%20bedroom d8ee0a2a -->
+- [x] **Dark academia** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=dark%20academia%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=dark%20academia%20bedroom dd6aa019 -->
+- [x] **Dark academia** Wikipedia: <https://en.wikipedia.org/wiki/Dark_academia> <!-- link:https://en.wikipedia.org/wiki/Dark_academia f69d00b1 -->
+- [x] **Cottagecore** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=cottagecore%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=cottagecore%20bedroom 628143cb -->
+- [x] **Cottagecore** Wikipedia: <https://en.wikipedia.org/wiki/Cottagecore> <!-- link:https://en.wikipedia.org/wiki/Cottagecore f6dc8ef0 -->
+- [x] **Maximalism** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=maximalist%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=maximalist%20bedroom 8c8be86f -->
+- [x] **Japandi** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=japandi%20bedroom> <!-- link:https://www.pinterest.com/search/pins/?q=japandi%20bedroom 0f743c70 -->
+- [x] **Japandi** Wikipedia: <https://en.wikipedia.org/wiki/Japandi> <!-- link:https://en.wikipedia.org/wiki/Japandi 09ebddce -->
+- [x] **Wabi-sabi** Photos on Pinterest: <https://www.pinterest.com/search/pins/?q=wabi%20sabi%20interior> <!-- link:https://www.pinterest.com/search/pins/?q=wabi%20sabi%20interior 1823727b -->
+- [x] **Wabi-sabi** Wikipedia: <https://en.wikipedia.org/wiki/Wabi-sabi> <!-- link:https://en.wikipedia.org/wiki/Wabi-sabi 0a98f7b9 -->

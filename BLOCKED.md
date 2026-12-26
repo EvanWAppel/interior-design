@@ -1,4 +1,3 @@
 # BLOCKED — what I need from Evan
 
-- [ ] 🔴 **Check the facts in `CONTENT-REVIEW.md` (R-07).** 246 unticked rows: mid-century modern and the four new styles (Bauhaus, Art Nouveau, 1970s, Wabi-sabi) in full (incl. materials and motifs), plus landing prose and links (link rows re-listed because their labels changed); 52 rows you already checked carried over ticked. Rows for new styles list their sources inline. Soft spots flagged by the research: three claims rest on search snippets (MoMA Wagenfeld lamp, Met Brandt tea infuser, an AOL shag-carpet line); 1970s leans on design-press pages; Sacco (1968) and lava lamp (1963) predate the decade. Tick `[x]` as you go (ticks survive regeneration); fix or ask Claude to fix anything wrong. All ticked gates merging the redesign.
-- [ ] 🔴 **Review the Swatchbook preview and confirm DECISIONS D-008 to D-014.** Open the Worker preview URL on the redesign PR (Workers Builds posts it) on desktop and phone; the agent could only check down to 520 px wide. Then read D-008..D-014 in `DECISIONS.md` and tell Claude "confirmed" or what to change.
+Nothing blocked right now.

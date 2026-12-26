@@ -44,45 +44,45 @@ tricks and rewrites media queries. **Why:** the review found that the minified C
 equivalent today, but no test could prove it, and a toolchain upgrade could change it quietly.
 The cost is about 1 KB more over the wire after gzip.
 
-> Entries D-008 to D-012 come from the 2026-12-25 redesign interview. Drafts until Evan confirms.
+> Entries D-008 to D-012 come from the 2026-12-25 redesign interview. D-008 to D-014 confirmed by Evan 2026-12-26.
 
-## D-008 · Retire golden parity; new test bar for the redesign (2026-12-25) — draft
+## D-008 · Retire golden parity; new test bar for the redesign (2026-12-25)
 **Chose:** drop the byte-parity tests and the frozen-original fixture once the redesign lands;
 check data completeness, page builds, links, CSP, automated accessibility and a screenshot
 review instead. **Rejected:** keeping parity (impossible: the point is to change the page).
 **Why:** parity proved the port; the redesign changes every byte on purpose. Supersedes D-005.
 
-## D-009 · Index plus one pre-rendered page per style (2026-12-25) — draft
+## D-009 · Index plus one pre-rendered page per style (2026-12-25)
 **Chose:** a landing page linking to `/styles/<slug>/`, each built to static HTML at build time
 from the TypeScript renderers. **Rejected:** one long editorial page (no room per style); an
 exploration tool first (more interaction than content to support it); client-side routing
 (blank pages without JS, worse link previews). **Why:** every style gets a full page, links
 are shareable, and it stays an assets-only Worker.
 
-## D-010 · Neutral voice; every style at equal depth (2026-12-25) — draft
+## D-010 · Neutral voice; every style at equal depth (2026-12-25)
 **Chose:** one template for all styles, no featured style, no "avoid" framing.
 **Rejected:** keeping Global Village as the lead story; a relationship layer of swaps.
 **Why:** the site is now a general exploration rather than a personal style hunt.
 
-## D-011 · Add Bauhaus, Art Nouveau, 1970s and Wabi-sabi (2026-12-25) — draft
+## D-011 · Add Bauhaus, Art Nouveau, 1970s and Wabi-sabi (2026-12-25)
 **Chose:** four canonical gaps, drafted from cited sources and fact-checked via
 CONTENT-REVIEW. **Rejected:** same set only; going broad (30+, past this weekend).
 **Why:** they fill real holes in the story (Bauhaus → MCM, Art Nouveau between Victorian and
 Deco, the 1970s after MCM, Wabi-sabi under Japandi) at a size that fits the deadline.
 
-## D-012 · Choose the visual direction from mockups (2026-12-25) — draft
+## D-012 · Choose the visual direction from mockups (2026-12-25)
 **Chose:** 2–3 distinct mockups of the landing page and one style page; Evan picks or mixes.
 **Rejected:** building straight to a named direction. **Why:** the goal is a designer's eye;
 the agent can't judge looks without a browser, so the human chooses before the build.
 
-## D-013 · Swatchbook direction (2026-12-26) — draft
+## D-013 · Swatchbook direction (2026-12-26)
 **Chose:** mockup C, "Swatchbook": a dark shell; each style shown in its own colours and a
 typeface that evokes it; style pages themed from the style's palette. **Rejected:** A
 Monograph (editorial serif), B Index (Swiss grid, index as timeline). **Why:** Evan's pick. Cost:
 many display families; the landing loads each one subset to the glyphs of its style's name
 (Google Fonts `text=`), and a style page loads only its own family.
 
-## D-014 · Pre-render pages, then let Vite bundle them (2026-12-26) — draft
+## D-014 · Pre-render pages, then let Vite bundle them (2026-12-26)
 **Chose:** `scripts/prerender.ts` writes the landing and 23 style pages as static HTML from the
 TypeScript renderers into `site/`; Vite builds `site/` as a multi-page app (hashed CSS, no
 client JS). **Rejected:** client-side rendering (blank without JS, weak link previews);

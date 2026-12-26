@@ -55,9 +55,10 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
       pre-render `/styles/<slug>/` in the Vite build
 - [x] R-05 Drawings: restyle the room system; new rooms for MCM + the four new styles
 - [x] R-06 Tests: completeness, pages, links/CSP, axe; retire golden (D-008)
-- [~] R-07 CONTENT-REVIEW over all 23 → Evan ticks; screenshots → Evan reviews
+- [x] R-07 CONTENT-REVIEW over all 23 → Evan ticks; screenshots → Evan reviews
 - [ ] R-08 Review + merge; verify live; OG image refresh; enki card copy update
-      R-07 state 2026-12-26: 52 rows carried over ticked, 246 to check (MCM + the four new styles
+      R-07 done 2026-12-26: all rows checked by Evan; preview reviewed; D-008..D-014 confirmed.
+      Earlier state: 52 rows carried over ticked, 246 to check (MCM + the four new styles
       in full, prose, links). Known soft spots flagged by the research agent: three sources seen only
       as search snippets (MoMA Wagenfeld lamp, Met Brandt infuser, an AOL shag claim); 1970s leans on
       design-press sources; Sacco (1968) and lava lamp (1963) predate the decade.
