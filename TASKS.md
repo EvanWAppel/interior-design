@@ -62,5 +62,5 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
       in full, prose, links). Known soft spots flagged by the research agent: three sources seen only
       as search snippets (MoMA Wagenfeld lamp, Met Brandt infuser, an AOL shag claim); 1970s leans on
       design-press sources; Sacco (1968) and lava lamp (1963) predate the decade.
-- [ ] R-09 Backlog: bring the 17 original styles up to MCM's depth (story, tell sentences,
+- [~] R-09 Bring the 17 original styles (+ Global Village) up to MCM's depth (story, tell sentences,
       pieces, history, relatives), drafted from cited sources like R-03
