@@ -1,32 +1,44 @@
-// String renderers for the page's generated parts. Pure: same input, same markup.
-import {
-  type Era,
-  type StyleName,
-  type Style,
-  type Swatch,
-  LIGHT,
-  SUN_SHAFT,
-  TIMELINE_END,
-  TIMELINE_START,
-  TIMELINE_TICKS,
-} from "./data.ts";
-import { Defs } from "./draw.ts";
+// Room drawings: wraps a procedural scene in its lighting, grain and vignette.
+import type { Defs } from "./draw.ts";
 import { SCENES } from "./scenes.ts";
 
-export const swatches = (palette: readonly Swatch[]): string =>
-  palette.map(([c, n]) => `<div><i style="background:${c}"></i><span>${n}</span></div>`).join("");
+/** Where a scene's lamp light comes from (x across the 380-wide room) and whether it is warm. */
+export const LIGHT: Record<string, { x: number; warm: boolean }> = {
+  "Bauhaus": { x: 190, warm: false },
+  "Art Nouveau": { x: 52, warm: true },
+  "1970s": { x: 190, warm: true },
+  "Wabi-sabi": { x: 290, warm: false },
+  "Bohemian": { x: 285, warm: false },
+  "Tuscan": { x: 286, warm: false },
+  "Shabby chic": { x: 190, warm: false },
+  "Maximalism": { x: 60, warm: true },
+  "Traditional": { x: 190, warm: false },
+  "Victorian": { x: 315, warm: true },
+  "Art Deco": { x: 190, warm: true },
+  "Hollywood Regency": { x: 190, warm: false },
+  "Memphis": { x: 190, warm: false },
+  "Scandinavian": { x: 300, warm: false },
+  "Japandi": { x: 295, warm: false },
+  "Minimalism": { x: 115, warm: false },
+  "Industrial": { x: 285, warm: true },
+  "Modern farmhouse": { x: 170, warm: false },
+  "Coastal": { x: 290, warm: false },
+  "Cottagecore": { x: 290, warm: false },
+  "Dark academia": { x: 220, warm: true },
+};
 
-/** A year's position along the timeline track, in percent with two decimals. */
-const pct = (year: number): string => (((year - TIMELINE_START) / (TIMELINE_END - TIMELINE_START)) * 100).toFixed(2);
-
-export const timeline = (eras: readonly Era[]): string =>
-  eras
-    .map(
-      ({ name, start, end, featured }) =>
-        `<div class="row"><div class="nm">${name}</div><div class="tr"><div class="bar${featured ? " hot" : ""}" style="left:${pct(start)}%;width:${Math.max(1.2, Number(pct(end)) - Number(pct(start)))}%" title="${start}–${end === TIMELINE_END ? "today" : end}"></div></div></div>`,
-    )
-    .join("") +
-  `<div class="ax"><div></div><div>${TIMELINE_TICKS.map((y) => `<span style="left:${pct(y)}%">${y}</span>`).join("")}</div></div>`;
+/** Sunlight falling from a window onto the floor, between these x positions. */
+export const SUN_SHAFT: Record<string, readonly [number, number]> = {
+  "Bauhaus": [236, 340],
+  "Wabi-sabi": [250, 330],
+  "Bohemian": [250,320],
+  "Tuscan": [250,322],
+  "Scandinavian": [260,340],
+  "Minimalism": [40,190],
+  "Industrial": [230,340],
+  "Coastal": [240,340],
+  "Cottagecore": [250,330],
+};
 
 /** Filters and lighting gradients every scene shares (repeated per svg, as in the original). */
 const EFFECTS = `<filter id="blr" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
@@ -45,11 +57,15 @@ const EFFECTS = `<filter id="blr" x="-20%" y="-50%" width="140%" height="200%"><
 <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient>`;
 
 /** A style's bedroom drawing, lit from its lamp side, with grain, vignette and ambient shading. */
-export const scene = (d: Defs, name: StyleName): string => {
+export const sceneSvg = (d: Defs, name: string): string => {
   d.beginScene();
-  const body = SCENES[name](d);
+  const draw = SCENES[name];
+  if (!draw) throw new Error(`no scene drawn for ${name}`);
+  const body = draw(d);
+  const light = LIGHT[name];
+  if (!light) throw new Error(`no lighting for ${name}`);
   const id = d.current;
-  const { x, warm } = LIGHT[name];
+  const { x, warm } = light;
   const lc = warm ? "#ffcf80" : "#fffaf0";
   const shaft = SUN_SHAFT[name];
   const glow = `<radialGradient id="glow${id}" cx="${(x / 380).toFixed(3)}" cy=".25" r=".7"><stop offset="0" stop-color="${lc}" stop-opacity="${warm ? 0.3 : 0.4}"/><stop offset="1" stop-color="${lc}" stop-opacity="0"/></radialGradient>`;
@@ -61,21 +77,4 @@ ${shaft?`<path d="M${shaft[0]} 150h${shaft[1]-shaft[0]}l${(shaft[1]-shaft[0])*0.
 <path d="M0 0L22 10V168L0 186z" fill="url(#lw)"/><path d="M380 0L358 10V168L380 186z" fill="url(#rw)"/>
 <rect width="380" height="230" filter="url(#grn)" opacity=".14" style="mix-blend-mode:multiply"/>
 <rect width="380" height="230" fill="url(#vig)"/></svg>`;
-};
-
-export const card = (d: Defs, s: Style): string =>
-  `<article class="card">${scene(d, s.name)}<div class="bd">
- <h3>${s.name}</h3><div class="era">${s.era}</div>
- ${s.tag === "gv" ?'<span class="tag">Close to Global Village</span>': s.tag === "mcm" ?'<span class="tag mcm">Shares roots with mid-century modern</span>':''}
- <p>${s.description}</p>
- <div class="pal">${s.palette.map(c=>`<i style="background:${c}"></i>`).join('')}</div>
- <ul>${s.features.map(f=>`<li>${f}</li>`).join('')}</ul>
- <div class="mat"><b>Materials:</b> ${s.materials}</div>
- <div class="lk"><a href="https://www.pinterest.com/search/pins/?q=${encodeURIComponent(s.photos)}" target="_blank" rel="noopener">Photos</a>${s.wiki ?`<a href="https://en.wikipedia.org/wiki/${s.wiki}" target="_blank" rel="noopener">Read more</a>`:''}</div>
-</div></article>`;
-
-/** All style cards; ids stay unique across the cards' svgs. */
-export const cards = (styles: readonly Style[]): string => {
-  const d = new Defs();
-  return styles.map((s) => card(d, s)).join("");
 };

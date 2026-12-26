@@ -1,29 +1,32 @@
 # interior-design
 
-Interior styles field guide: eighteen decorating styles with sketches, palettes, telltale
-features and a timeline, led by the 1990s Global Village look. Live (soon) at
+Swatchbook: a field guide to 23 interior design styles, from the Victorian parlour to Japandi.
+Each style is shown in its own colours and in a typeface from its world, with a room drawing,
+palette, the details that give it away, materials, and the styles it is mistaken for. Live at
 https://interior-design.evanappel.me.
 
-A strict-TypeScript port of a single-file claude.ai artifact. The page renders byte-for-byte
-what the original rendered; `tests/golden.test.ts` holds it to that.
+The site is fully static: TypeScript renderers pre-render every page to HTML (no client JS),
+and Vite bundles them (D-014).
 
 ## Run it
 
 ```
 npm ci && prek install
-npm run dev             # Vite dev server
+npm run dev             # prerender on change + Vite dev server
 npm run check           # lint, typecheck, tests, build
 npm run build && npm run preview   # dist/ served by wrangler dev, with _headers applied
-npm run content-review  # regenerate CONTENT-REVIEW.md after changing data or prose
+npm run content-review  # regenerate CONTENT-REVIEW.md after changing content
 ```
 
 ## Layout
 
-- `index.html`: markup and the static hero drawing
-- `src/style.css`: the original stylesheet, shipped unminified
-- `src/data.ts`: palettes, timeline, the 17 style cards
-- `src/draw.ts`: SVG primitives (beds, windows, plants, lamps, rugs …)
-- `src/scenes.ts`: one bedroom drawing per style
-- `src/render.ts`: swatches, timeline and card markup; `src/mount.ts` puts them on the page
-- `public/`: `_headers` (CSP, caching) and `og.png`, copied into `dist/`
-- `tests/fixtures/original.html`: the frozen artifact the golden test compares against
+- `src/content/`: the styles (`styles.ts` from the original guide, `new-styles.ts` drafted with
+  sources), their type (`types.ts`) and order (`index.ts`)
+- `src/pages/`: landing page, style page template, shared HTML shell
+- `src/theme.ts`: per-style colours chosen by WCAG contrast
+- `src/draw.ts`, `src/scenes.ts`, `src/rooms.ts`: the procedural room drawings; `src/rooms/`:
+  static rooms and the mid-century piece sketches
+- `src/site.css`: the stylesheet, shipped unminified
+- `scripts/prerender.ts`: writes `site/`, which `vite build` turns into `dist/`
+- `content/sources/`: the original artifacts the content came from
+- `public/`: `_headers` (CSP, caching) and `og.png`

@@ -1,11 +1,12 @@
-// Builds CONTENT-REVIEW.md: every fact the page states, for Evan to check against a source
-// (D-006). The agent generates the list; it does not judge it. Ticks survive regeneration.
+// Builds CONTENT-REVIEW.md: every fact the site states, for Evan to check against a source
+// (D-006). The agent generates the list; it does not judge it. Ticks survive regeneration
+// while a row's text is unchanged; rows for drafted styles list the sources behind them.
 // Run: npm run content-review
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 import { JSDOM } from "jsdom";
-import { STYLES, TIMELINE, TIMELINE_END } from "../src/data.ts";
-import { mount } from "../src/mount.ts";
+import { STYLES, type Style } from "../src/content/index.ts";
+import { landingPage } from "../src/pages/landing.ts";
 
 export const FILE = "CONTENT-REVIEW.md";
 
@@ -16,44 +17,53 @@ interface Row {
 
 const clean = (s: string) => s.replace(/\s+/g, " ").trim();
 
-function rows(): { section: string; note: string; rows: Row[] }[] {
-  const doc = new JSDOM(readFileSync("index.html", "utf8")).window.document;
-  mount(doc);
-  const prose = [...doc.querySelectorAll("header p, #global-village p, #timeline p, #styles p.note, footer")]
-    .filter((el) => !el.closest(".card"))
-    .map((el) => clean(el.textContent ?? ""))
-    .filter(Boolean);
-  const links = [...doc.querySelectorAll<HTMLAnchorElement>("a[href^='https://']")];
+/** Sources a drafted style cites for one field, e.g. "essay[0]" or "history[2]". */
+function cites(s: Style, field: string): string {
+  const urls = [...new Set((s.sources ?? []).filter((x) => x.field === field || x.field.startsWith(field + ".")).map((x) => x.url))];
+  return urls.length ? ` · sources: ${urls.map((u) => `<${u}>`).join(" ")}` : "";
+}
+
+function styleRows(s: Style): Row[] {
+  const n = s.name;
+  const rows: Row[] = [
+    { id: `era:${n}`, text: `**${n}** era: ${s.era}${cites(s, "era")}` },
+    { id: `about:${n}`, text: `**${n}**: ${s.summary}${cites(s, "summary")}` },
+    ...s.essay.map((p, i) => ({ id: `essay:${n}:${i + 1}`, text: `**${n}** story: ${p}${cites(s, `essay[${i}]`)}` })),
+    // Tells with a sentence make claims; bare feature names (most original styles) are design notes.
+    ...s.tells.flatMap((t, i) => (t.p ? [{ id: `tell:${n}:${i + 1}`, text: `**${n}** tell: ${t.h}. ${t.p}${cites(s, `tells[${i}]`)}` }] : [])),
+    ...(s.pieces ?? []).map((p, i) => ({ id: `piece:${n}:${i + 1}`, text: `**${n}** piece: ${p.name}, ${[p.by, p.year].filter(Boolean).join(", ")}: ${p.note} <${p.url}>${cites(s, `pieces[${i}]`)}` })),
+    ...(s.history ?? []).map((b, i) => ({ id: `history:${n}:${i + 1}`, text: `**${n}** ${b.y}: ${b.t}${cites(s, `history[${i}]`)}` })),
+    ...(s.relatives ?? []).map((r, i) => ({ id: `relative:${n}:${i + 1}`, text: `**${n}** vs ${r.name}: ${r.text}${cites(s, `relatives[${i}]`)}` })),
+  ];
+  return rows;
+}
+
+function sections(): { section: string; note: string; rows: Row[] }[] {
+  const landing = new JSDOM(landingPage()).window.document;
+  const prose = [...landing.querySelectorAll(".lede, .section-head p, .tl-note, .foot span")].map((el) => clean(el.textContent ?? "")).filter(Boolean);
   return [
     {
       section: "Timeline",
       note: "Rough years each look peaked in American homes.",
-      rows: TIMELINE.map((e) => ({
-        id: `timeline:${e.name}`,
-        text: `**${e.name}**: ${e.start}–${e.end === TIMELINE_END ? "today" : e.end}`,
+      rows: STYLES.filter((s) => s.start !== null && s.end !== null).map((s) => ({
+        id: `timeline:${s.name}`,
+        text: `**${s.name}**: ${s.start}–${s.end === 2026 ? "today" : s.end}${cites(s, "start")}`,
       })),
     },
-    {
-      section: "Style cards",
-      note: "Era line and description on each card.",
-      rows: STYLES.flatMap((s) => [
-        { id: `era:${s.name}`, text: `**${s.name}** era: ${s.era}` },
-        { id: `about:${s.name}`, text: `**${s.name}**: ${s.description}` },
-      ]),
-    },
+    ...STYLES.map((s) => ({
+      section: s.name,
+      note: s.sources?.length ? `Drafted from ${new Set(s.sources.map((x) => x.url)).size} cited pages; each row lists its sources.` : "From the original fact-checked guide.",
+      rows: styleRows(s),
+    })),
     {
       section: "Page prose",
-      note: "Hero, Global Village paragraphs, section notes and footer, as rendered (bullet lists of decorating features and tips are left out).",
-      rows: prose.map((t, i) => ({ id: `prose:${i + 1}`, text: t })),
+      note: "Landing page and footer text, as rendered.",
+      rows: prose.map((t) => ({ id: `prose:${t.slice(0, 40)}`, text: t })),
     },
     {
       section: "Outbound links",
       note: "Each should open what its label promises.",
-      rows: links.map((a) => {
-        const card = a.closest(".card")?.querySelector("h3")?.textContent;
-        const label = clean(a.textContent ?? "");
-        return { id: `link:${a.href}`, text: `${card ? `**${card}** ${label}` : label}: <${a.href}>` };
-      }),
+      rows: STYLES.flatMap((s) => s.links.map((l) => ({ id: `link:${l.url}`, text: `**${s.name}** ${l.label}: <${l.url}>` }))),
     },
   ];
 }
@@ -64,17 +74,17 @@ const key = (r: Row) => `${r.id} ${createHash("sha256").update(r.text).digest("h
 /** Renders the checklist, keeping `[x]` on rows ticked in `previous` whose text is unchanged. */
 export function generate(previous = ""): string {
   const ticked = new Set([...previous.matchAll(/^- \[[xX]\] .*<!-- (.+?) -->\r?$/gm)].map((m) => m[1]));
-  const sections = rows();
-  const total = sections.reduce((n, s) => n + s.rows.length, 0);
+  const all = sections();
+  const total = all.reduce((n, s) => n + s.rows.length, 0);
   const lines = [
-    "# CONTENT-REVIEW — facts on the page",
+    "# CONTENT-REVIEW — facts on the site",
     "",
-    `Generated by \`npm run content-review\` from \`src/data.ts\` and \`index.html\`. ${total} rows.`,
+    `Generated by \`npm run content-review\` from \`src/content/\` and the rendered landing page. ${total} rows.`,
     "Tick `[x]` each row once you've checked it. Ticks survive regeneration unless the row's text",
     "changed (the hash in each row's comment), so an edited fact comes back for a re-check. All rows ticked gates",
-    "the custom domain (D-006). Fix wrong facts in the source, then regenerate.",
+    "the launch (D-006). Fix wrong facts in `src/content/`, then regenerate.",
   ];
-  for (const s of sections) {
+  for (const s of all) {
     lines.push("", `## ${s.section} (${s.rows.length})`, "", s.note, "");
     for (const r of s.rows) lines.push(`- [${ticked.has(key(r)) ? "x" : " "}] ${r.text} <!-- ${key(r)} -->`);
   }
@@ -89,5 +99,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if ((e as NodeJS.ErrnoException).code !== "ENOENT") throw e;
   }
   writeFileSync(FILE, generate(previous));
-  console.log(`wrote ${FILE}`);
+  const text = readFileSync(FILE, "utf8");
+  console.log(`wrote ${FILE}: ${(text.match(/^- \[x\]/gm) ?? []).length} ticked, ${(text.match(/^- \[ \]/gm) ?? []).length} to check`);
 }

@@ -1,6 +1,5 @@
 // The seventeen bedroom drawings, one per style, in the 380×230 room of draw.ts.
 // Hand-tuned coordinates from the original artifact; the golden test pins every byte.
-import type { StyleName } from "./data.ts";
 import {
   type Defs,
   bed,
@@ -19,7 +18,7 @@ import {
   windowView,
 } from "./draw.ts";
 
-export const SCENES: Record<StyleName, (d: Defs) => string> = {
+export const SCENES: Record<string, (d: Defs) => string> = {
 'Bohemian':(d)=>`${rect(0,0,380,230,'#efe3d0')}${windowView(250,34,70,104,{arch:true,frame:'#b88a5a',sky:d.gradient('#f6d79a','#f2ead6'),mull:'none',curtain:'#f6efe2',rod:'#8a5f2c'})}
 ${planks('#c59a6a')}${flatRug(60,290,180,'#c9a26b','#8a5f2c')}${flatRug(90,270,186,'#a4442b','#e0a32e',`<g fill="#f1e3c9">${[120,150,180,210,240].map(x=>`<path d="M${x} 205l8 -6 8 6 -8 6z"/>`).join('')}</g>`)}
 <g transform="translate(150 22)"><path d="M0 0h70" stroke="#8a5f2c" stroke-width="3"/>${range(9).map((i)=>`<path d="M${4+i*8} 0q${i%2?4:-4} 24 0 ${40+(i%3)*8}" stroke="#f6efe2" stroke-width="2.5" fill="none"/>`).join('')}<path d="M4 18l31 22 31 -22M4 30l31 22 31 -22" stroke="#f6efe2" stroke-width="2" fill="none"/></g>
@@ -163,5 +162,39 @@ ${planks('#3a2418')}${flatRug(60,300,182,'#6b1f2a','#b8923e',`<g fill="#2e4636">
 <path d="M-30 -44v-26M-38 -44h16" stroke="#b8923e" stroke-width="3"/><path d="M-44 -70h28q2 -10 -14 -12q-16 2 -14 12z" fill="#1f5c3a"/><circle cx="-30" cy="-66" r="10" fill="#ffd27a" opacity=".18"/>
 <circle cx="8" cy="-64" r="14" fill="#7a8a6a"/><path d="M-4 -70q12 4 22 -6M-2 -58q10 -6 22 2" stroke="#b8923e" stroke-width="1.2" fill="none"/><path d="M8 -50v6M0 -44h16" stroke="#b8923e" stroke-width="3"/><path d="M-8 -64a16 16 0 0 0 32 0" stroke="#b8923e" stroke-width="1.5" fill="none"/>
 <path d="M32 -44h16v-4h-4v-10q4 -6 0 -14q-4 -8 -8 0q-4 8 0 14v10h-4z" fill="#d9d2c4"/>${rect(-10,-50,30,6,'#6b1f2a')}${rect(-8,-56,26,6,'#2e4636')}</g>
-<g transform="translate(350 170)">${rect(-6,-34,12,34,'#4a2c1a')}${rect(-12,-6,24,6,'#4a2c1a')}${rect(-4,-48,8,14,'#efe6d2')}<path d="M0 -56q-4 6 0 8q4 -2 0 -8" fill="#f2b33a"/><circle cx="0" cy="-52" r="16" fill="#ffd27a" opacity=".14"/></g>`
+<g transform="translate(350 170)">${rect(-6,-34,12,34,'#4a2c1a')}${rect(-12,-6,24,6,'#4a2c1a')}${rect(-4,-48,8,14,'#efe6d2')}<path d="M0 -56q-4 6 0 8q4 -2 0 -8" fill="#f2b33a"/><circle cx="0" cy="-52" r="16" fill="#ffd27a" opacity=".14"/></g>`,
+'Bauhaus':(d)=>`${rect(0,0,380,230,'#f2efe8')}${rect(0,0,380,10,'#111111')}
+${windowView(236,28,104,112,{frame:'#111111',mull:'grid',n:3,m:3,sky:d.gradient('#cfdbe4','#f4f4f0')})}
+${pictureFrame(40,40,84,56,'#111111',`${rect(0,0,84,56,'#f7f5f0')}<circle cx="24" cy="24" r="14" fill="#d7262e"/>${rect(44,8,30,30,'#1f4fa0')}<path d="M10 54l18 -16 18 16z" fill="#f2c230"/><path d="M0 46h84M58 0v56" stroke="#111111" stroke-width="2"/>`)}
+${planks('#cfc7b6')}${rect(60,184,240,34,'#f7f5f0','stroke="#111111" stroke-width="2"')}<circle cx="110" cy="201" r="12" fill="#d7262e"/>${rect(166,189,24,24,'#1f4fa0')}<path d="M234 213l14 -24 14 24z" fill="#f2c230"/>
+<path d="M100 170V118M270 170V118M100 122h170M100 136h170" stroke="#b9bcbf" stroke-width="4" fill="none" stroke-linecap="round"/>
+${bed(104,162,{duvet:'#f7f5f0',skirt:'#111111',pillows:['#f7f5f0','#d7262e'],throwFill:'#1f4fa0'})}
+<path d="M190 10v30" stroke="#111111" stroke-width="1.5"/><circle cx="190" cy="48" r="11" fill="#fff8e0" stroke="#d6d2c8"/>
+${rect(30,140,40,30,'#111111')}${rect(30,140,40,4,'#ffffff','opacity=".2"')}${shadow(50,171,24,3)}<path d="M44 140v-18M44 122l14 -10" stroke="#111111" stroke-width="2.5" fill="none"/><path d="M52 104h16l-4 10h-8z" fill="#f2c230"/>
+<g transform="translate(330 170)">${shadow(0,1,30,3)}<path d="M-24 0v-30h44v30M-24 -30l-6 -30M20 -30l6 -30M-30 -60h56" stroke="#b9bcbf" stroke-width="3" fill="none" stroke-linecap="round"/>${rect(-24,-34,44,7,'#111111')}${rect(-28,-60,52,9,'#111111')}${rect(-30,-46,8,4,'#111111')}${rect(22,-46,8,4,'#111111')}</g>`,
+
+'Art Nouveau':(d)=>`${rect(0,0,380,230,'#e9dfc7')}<g fill="none" stroke="#b5c09a" stroke-width="2">${range(7).map((i)=>`<path d="M${i*60} 0q30 40 0 80t0 80" opacity=".7"/>`).join('')}</g>${rect(0,0,380,12,'#4f5e3a')}<path d="M0 12q95 18 190 0t190 0" stroke="#b5883e" stroke-width="2" fill="none"/>
+${windowView(254,34,76,108,{arch:true,frame:'#4f5e3a',mull:'none',sky:d.gradient('#d9e6c9','#f3ecd8'),view:`<path d="M292 142V80M292 100q-20 -10 -24 -34M292 100q20 -10 24 -34M292 120q-16 -6 -26 -20M292 120q16 -6 26 -20" stroke="#4f5e3a" stroke-width="3" fill="none"/><circle cx="268" cy="64" r="7" fill="#c47a5a" opacity=".85"/><circle cx="316" cy="64" r="7" fill="#7a9ab0" opacity=".85"/><circle cx="292" cy="58" r="8" fill="#d9b44a" opacity=".85"/>`})}
+${planks('#8a5a34')}${ovalRug(184,200,140,18,'#7a8b4f','#d9c08a','#b5883e')}
+<path d="M96 138V96q10 -40 46 -36q12 -26 46 -20q34 -6 46 20q36 -4 46 36v42z" fill="#6b4a2b"/><path d="M110 136V100q12 -30 40 -26q10 -20 38 -14q28 -6 38 14q28 -4 40 26v36" fill="none" stroke="#b5883e" stroke-width="2.5"/><path d="M188 60q-14 22 0 42q14 20 0 34" stroke="#b5883e" stroke-width="2" fill="none"/>
+${bed(100,176,{duvet:'#e3d6b4',skirt:'#4f5e3a',pillows:['#b5883e','#e9dfc7','#8a4b2f'],throwFill:'#7a8b4f',throwPattern:`<path d="M200 137q12 8 0 15q-12 7 0 13M230 137q12 8 0 15q-12 7 0 13" stroke="#d9c08a" stroke-width="2" fill="none"/>`})}
+${nightstand(28,170,46,40,'#5a3a22')}<g transform="translate(51 130)"><path d="M-2 0v-22M-8 0h16" stroke="#3a2a1c" stroke-width="3"/><path d="M-20 -22q20 -30 40 0z" fill="#d9b44a"/><path d="M-20 -22q20 -30 40 0" fill="none" stroke="#3a2a1c" stroke-width="1.5"/><path d="M-12 -24q4 -14 12 -18M0 -42v18M12 -24q-4 -14 -12 -18" stroke="#3a2a1c" stroke-width="1"/><circle r="22" cy="-26" fill="#ffd98a" opacity=".18"/></g>
+<g transform="translate(345 170)">${shadow(0,1,16,3)}<path d="M-10 0q-6 -20 4 -32q-8 -8 0 -16h12q8 8 0 16q10 12 4 32z" fill="#4f5e3a"/><path d="M0 -48q-10 -26 -22 -34M0 -48q4 -30 16 -40M0 -48q14 -18 24 -20" stroke="#5f7d3d" stroke-width="2" fill="none"/><circle cx="-22" cy="-82" r="5" fill="#f1e8d0"/><circle cx="16" cy="-88" r="5" fill="#f1e8d0"/><circle cx="24" cy="-68" r="4" fill="#f1e8d0"/></g>`,
+
+'1970s':(d)=>`${rect(0,0,380,230,'#7a5230')}<g stroke="#5e3d22" stroke-width="2">${range(19).map((i)=>`<path d="M${10+i*20} 0v170"/>`).join('')}</g>
+<g fill="none" stroke-width="12"><path d="M-10 110q120 -60 220 -20t180 -30" stroke="#e2c48a"/><path d="M-10 124q120 -60 220 -20t180 -30" stroke="#c8862e"/><path d="M-10 138q120 -60 220 -20t180 -30" stroke="#b5532a"/></g>
+${rect(0,170,380,60,d.gradient('#b5532a','#8e3f20'))}<g stroke="#d96a3a" stroke-width="1.5" stroke-linecap="round">${range(60).map((i)=>`<path d="M${(i*37)%380} ${176+((i*13)%50)}l${i%2?3:-3} -5"/>`).join('')}</g>
+<path d="M96 136V96q0 -26 26 -26h120q26 0 26 26v40z" fill="#8a8a2e"/>${range(5).map((i)=>`<path d="M${120+i*26} 76v58" stroke="#6f6f22" stroke-width="3"/>`).join('')}
+${bed(100,172,{duvet:'#c8862e',skirt:'#3a2a1c',pillows:['#e2c48a','#b5532a','#8a8a2e'],throwFill:'#e2c48a',throwPattern:`<path d="M199 140h80M199 148h80M199 156h80" stroke="#b5532a" stroke-width="3"/>`})}
+<path d="M190 0v26" stroke="#3a2a1c" stroke-width="2"/><circle cx="190" cy="44" r="18" fill="#5a3a24"/><circle cx="190" cy="44" r="18" fill="#ffcf80" opacity=".25"/><ellipse cx="190" cy="58" rx="10" ry="3" fill="#ffd98a"/>
+${nightstand(26,170,48,36,'#4a321c')}<g transform="translate(50 134)"><path d="M-6 0l3 -10h6l3 10z" fill="#c9a13d"/><path d="M-4 -10q-4 -18 0 -30h8q4 12 0 30z" fill="#b5532a" opacity=".85"/><ellipse cx="0" cy="-24" rx="2.5" ry="4" fill="#ffd23f"/><ellipse cx="1" cy="-16" rx="2" ry="3" fill="#ffd23f"/><path d="M-4 -40l2 -6h4l2 6z" fill="#c9a13d"/></g>
+<g transform="translate(330 170)">${shadow(0,2,36,4)}<path d="M-30 -10q-6 -36 30 -40q36 4 30 40z" fill="#e2c48a"/><path d="M-34 -10h68v10h-68z" fill="#c8862e"/><ellipse cx="0" cy="-30" rx="18" ry="10" fill="#c8862e"/></g>`,
+
+'Wabi-sabi':(d)=>`${rect(0,0,380,230,'#d8cfc0')}<g fill="#c9bfae" opacity=".55">${[[40,30,40],[150,70,60],[300,40,50],[230,120,40],[80,120,30]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*0.6}"/>`).join('')}</g><path d="M0 0h380v14h-380z" fill="#5a4a38"/><path d="M0 14q190 6 380 0" stroke="#3e3a33" stroke-width="2" fill="none"/>
+${windowView(250,40,80,80,{frame:'#6b5a46',mull:'cross',sky:d.gradient('#e8e2d4','#f4f0e6')})}<path d="M246 40h88" stroke="#6b5a46" stroke-width="2"/>
+${planks('#6b5a46')}${rect(70,182,230,36,'#bfb29a')}<g stroke="#a89a85" stroke-width="1">${range(12).map((i)=>`<path d="M${76+i*19} 182v36"/>`).join('')}</g>
+${rect(92,152,190,18,'#8c7b5e','rx="3"')}${rect(96,138,182,16,'#e6ddcc','rx="5"')}${rect(170,138,108,16,'#a89a85','rx="5"')}<rect x="104" y="126" width="46" height="14" rx="6" fill="#efe9df"/>${shadow(188,171,96,4)}
+${pictureFrame(120,44,70,50,'#8c7b5e',`${rect(0,0,70,50,'#efe9df')}<path d="M10 40q14 -30 26 -10q10 -18 24 4" stroke="#3e3a33" stroke-width="2.5" fill="none"/>`)}
+<g transform="translate(46 170)">${shadow(0,1,16,3)}<path d="M-12 0q-6 -16 2 -30q6 -6 2 -12h10q-2 6 4 12q8 14 2 30z" fill="#8c7b5e"/><path d="M-6 -30q4 6 10 2" stroke="#3e3a33" stroke-width="1"/><path d="M0 -42q-6 -24 -18 -40M0 -42q6 -18 16 -26" stroke="#3e3a33" stroke-width="1.5" fill="none"/><circle cx="-18" cy="-82" r="2.5" fill="#efe9df"/><circle cx="16" cy="-68" r="2" fill="#efe9df"/></g>
+<g transform="translate(330 170)">${rect(-22,-22,44,22,'#6b5a46','rx="2"')}${shadow(0,1,26,3)}<path d="M-14 -22q14 -14 28 0z" fill="#d8cfc0"/><path d="M-14 -22q14 -14 28 0" fill="none" stroke="#3e3a33" stroke-width="1"/><path d="M-6 -30l4 4 2 -2 4 5" stroke="#c9a13d" stroke-width="1.5" fill="none"/></g>`
 };

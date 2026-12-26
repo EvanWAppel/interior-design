@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Sketch of a 1990s Global Village bedroom: sponge-painted terracotta wall, iron curtain rod with sun finials, sun plaque, papasan chair, kilim rug, palm and pierced metal lantern">
+   <defs>
+    <linearGradient id="hw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9894f"></stop><stop offset="1" stop-color="#b9572f"></stop></linearGradient>
+    <linearGradient id="hf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4a2a"></stop><stop offset="1" stop-color="#5a341c"></stop></linearGradient>
+    <linearGradient id="hwin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d48a"></stop><stop offset="1" stop-color="#e9a95a"></stop></linearGradient>
+    <pattern id="sponge" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="8" cy="10" r="7" fill="#e8a161" opacity=".35"></circle><circle cx="28" cy="26" r="9" fill="#a8482a" opacity=".25"></circle><circle cx="30" cy="6" r="4" fill="#f0b97a" opacity=".3"></circle></pattern>
+   </defs>
+   <rect width="640" height="440" fill="url(#hw)"></rect>
+   <rect width="640" height="330" fill="url(#sponge)"></rect>
+   <!-- stencil border -->
+   <g fill="#2f6f73" opacity=".85">
+    <rect x="0" y="40" width="640" height="6"></rect>
+    <g id="st"><path d="M20 58 q10 -12 20 0 q-10 12 -20 0z"></path><circle cx="50" cy="58" r="3"></circle></g>
+   </g>
+   <g fill="#2f6f73" opacity=".85">
+    <path d="M80 58 q10 -12 20 0 q-10 12 -20 0z M140 58 q10 -12 20 0 q-10 12 -20 0z M200 58 q10 -12 20 0 q-10 12 -20 0z M260 58 q10 -12 20 0 q-10 12 -20 0z M320 58 q10 -12 20 0 q-10 12 -20 0z M380 58 q10 -12 20 0 q-10 12 -20 0z M440 58 q10 -12 20 0 q-10 12 -20 0z M500 58 q10 -12 20 0 q-10 12 -20 0z M560 58 q10 -12 20 0 q-10 12 -20 0z M620 58 q10 -12 20 0 q-10 12 -20 0z"></path>
+    <circle cx="110" cy="58" r="3"></circle><circle cx="170" cy="58" r="3"></circle><circle cx="230" cy="58" r="3"></circle><circle cx="290" cy="58" r="3"></circle><circle cx="350" cy="58" r="3"></circle><circle cx="410" cy="58" r="3"></circle><circle cx="470" cy="58" r="3"></circle><circle cx="530" cy="58" r="3"></circle><circle cx="590" cy="58" r="3"></circle>
+   </g>
+   <!-- window with curtains -->
+   <rect x="380" y="100" width="170" height="190" rx="85" ry="85" fill="url(#hwin)"></rect>
+   <path d="M380 185 h170 M465 100 v190" stroke="#5a341c" stroke-width="5"></path>
+   <path d="M360 92 h210" stroke="#2a1a10" stroke-width="5" stroke-linecap="round"></path>
+   <g fill="#2a1a10"><circle cx="356" cy="92" r="9"></circle><circle cx="574" cy="92" r="9"></circle></g>
+   <g stroke="#2a1a10" stroke-width="2"><path d="M356 78v28M342 92h28M346 82l20 20M366 82l-20 20"></path><path d="M574 78v28M560 92h28M564 82l20 20M584 82l-20 20"></path></g>
+   <path d="M366 96 q-8 100 6 210 l34 0 q-18 -100 -6 -210z" fill="#5b2c4b"></path>
+   <path d="M564 96 q8 100 -6 210 l-34 0 q18 -100 6 -210z" fill="#5b2c4b"></path>
+   <path d="M376 200 q16 6 28 0 M554 200 q-16 6 -28 0" stroke="#e0a32e" stroke-width="4" fill="none"></path>
+   <!-- sun plaque -->
+   <g transform="translate(170 150)">
+    <g fill="#e0a32e">
+     <path d="M0 -62 l8 22 -16 0z M0 62 l8 -22 -16 0z M-62 0 l22 8 0 -16z M62 0 l-22 8 0 -16z M44 -44 l-8 22 -14 -14z M-44 44 l8 -22 14 14z M44 44 l-22 -8 14 -14z M-44 -44 l22 8 -14 14z"></path>
+    </g>
+    <circle r="36" fill="#e0a32e"></circle><circle r="36" fill="none" stroke="#8a5a14" stroke-width="3"></circle>
+    <path d="M-14 -6 q6 -6 12 0 M4 -6 q6 -6 12 0" stroke="#5a3a12" stroke-width="3" fill="none"></path>
+    <path d="M-12 14 q12 10 24 0" stroke="#5a3a12" stroke-width="3" fill="none"></path>
+   </g>
+   <!-- floor -->
+   <rect y="330" width="640" height="110" fill="url(#hf)"></rect>
+   <path d="M0 330 h640" stroke="#3a2010" stroke-width="3"></path>
+   <!-- kilim rug -->
+   <g transform="translate(120 372)">
+    <path d="M0 0 h400 l30 52 h-460z" fill="#9c2f24"></path>
+    <path d="M20 8 h360 l20 36 h-400z" fill="#e0a32e"></path>
+    <path d="M40 16 h320 l12 20 h-344z" fill="#2f6f73"></path>
+    <g fill="#f3e2c3"><path d="M60 26 l14 -8 14 8 -14 8z M130 26 l14 -8 14 8 -14 8z M200 26 l14 -8 14 8 -14 8z M270 26 l14 -8 14 8 -14 8z M330 26 l14 -8 14 8 -14 8z"></path></g>
+   </g>
+   <!-- palm in terracotta pot -->
+   <g transform="translate(70 330)">
+    <path d="M-30 -60 h60 l-8 60 h-44z" fill="#b5532d"></path>
+    <path d="M-34 -64 h68 v10 h-68z" fill="#9a4322"></path>
+    <g fill="none" stroke="#5f7d3d" stroke-width="6" stroke-linecap="round">
+     <path d="M0 -64 q-10 -80 -60 -120"></path><path d="M0 -64 q20 -90 60 -110"></path><path d="M0 -64 q-4 -100 10 -170"></path><path d="M0 -64 q-40 -40 -80 -50"></path><path d="M0 -64 q40 -40 70 -40"></path>
+    </g>
+    <g fill="#7d9a52"><ellipse cx="-62" cy="-182" rx="20" ry="7" transform="rotate(-40 -62 -182)"></ellipse><ellipse cx="62" cy="-176" rx="20" ry="7" transform="rotate(30 62 -176)"></ellipse><ellipse cx="10" cy="-234" rx="8" ry="22"></ellipse><ellipse cx="-82" cy="-114" rx="20" ry="7"></ellipse><ellipse cx="72" cy="-104" rx="18" ry="7"></ellipse></g>
+   </g>
+   <!-- papasan chair -->
+   <g transform="translate(300 352)">
+    <ellipse cx="0" cy="8" rx="80" ry="12" fill="#3a2010" opacity=".5"></ellipse>
+    <path d="M-40 6 q40 -40 80 0 l-12 0 q-28 -24 -56 0z" fill="#b98a4c"></path>
+    <path d="M-96 -70 a96 52 0 0 0 192 0 z" fill="#d1a565"></path>
+    <path d="M-96 -70 a96 52 0 0 0 192 0" fill="none" stroke="#8a5f2c" stroke-width="5"></path>
+    <g stroke="#a77a40" stroke-width="2" opacity=".7"><path d="M-70 -50 q70 30 140 0 M-50 -32 q50 20 100 0 M-80 -64 q80 40 160 0"></path></g>
+    <ellipse cx="0" cy="-74" rx="92" ry="20" fill="#7d3b5b"></ellipse>
+    <ellipse cx="0" cy="-76" rx="80" ry="14" fill="#934a6c"></ellipse>
+    <!-- mudcloth throw -->
+    <path d="M10 -84 l50 -8 l20 40 l-44 10z" fill="#f1e3c9"></path>
+    <g stroke="#2b1c12" stroke-width="2.5"><path d="M20 -78 l36 -6 M26 -66 l38 -6 M32 -54 l38 -6"></path></g>
+   </g>
+   <!-- lantern -->
+   <g transform="translate(600 330)">
+    <path d="M-18 -60 h36 l6 50 h-48z" fill="#4a3a2a"></path>
+    <path d="M-12 -74 h24 l6 14 h-36z" fill="#3a2c20"></path>
+    <circle cy="-80" r="5" fill="#3a2c20"></circle>
+    <g fill="#ffd27a"><circle cx="-8" cy="-48" r="3"></circle><circle cx="6" cy="-44" r="3"></circle><circle cx="-4" cy="-30" r="3"></circle><circle cx="10" cy="-24" r="3"></circle><circle cx="-12" cy="-18" r="3"></circle><circle cx="0" cy="-60" r="2"></circle></g>
+   </g>
+   <!-- baskets -->
+   <g transform="translate(470 330)">
+    <path d="M-30 -40 h60 l-6 40 h-48z" fill="#c9a06a"></path><path d="M-30 -40 h60" stroke="#8a5f2c" stroke-width="4"></path>
+    <g stroke="#a3793f" stroke-width="2"><path d="M-27 -30 h54 M-26 -20 h52 M-25 -10 h50"></path></g>
+   </g>
+  </svg>

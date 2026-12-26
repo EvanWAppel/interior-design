@@ -74,3 +74,17 @@ Deco, the 1970s after MCM, Wabi-sabi under Japandi) at a size that fits the dead
 **Chose:** 2–3 distinct mockups of the landing page and one style page; Evan picks or mixes.
 **Rejected:** building straight to a named direction. **Why:** the goal is a designer's eye;
 the agent can't judge looks without a browser, so the human chooses before the build.
+
+## D-013 · Swatchbook direction (2026-12-26) — draft
+**Chose:** mockup C, "Swatchbook": a dark shell; each style shown in its own colours and a
+typeface that evokes it; style pages themed from the style's palette. **Rejected:** A
+Monograph (editorial serif), B Index (Swiss grid, index as timeline). **Why:** Evan's pick. Cost:
+many display families; the landing loads each one subset to the glyphs of its style's name
+(Google Fonts `text=`), and a style page loads only its own family.
+
+## D-014 · Pre-render pages, then let Vite bundle them (2026-12-26) — draft
+**Chose:** `scripts/prerender.ts` writes the landing and 23 style pages as static HTML from the
+TypeScript renderers into `site/`; Vite builds `site/` as a multi-page app (hashed CSS, no
+client JS). **Rejected:** client-side rendering (blank without JS, weak link previews);
+dropping Vite for a hand-rolled bundler (D-002 stands). **Why:** fully static pages served by
+the same assets-only Worker, with Vite's dev server and asset hashing kept.
