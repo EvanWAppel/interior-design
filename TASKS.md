@@ -43,3 +43,17 @@ Target: interior-design.evanappel.me live by Sun 2026-12-27. Groups run in order
       automatic setup (beacon verified with curl 2026-12-25)
 - [x] T-16 Verify with curl (200, headers, CSP, assets); update `project.toml` [deploy];
       refresh domain atlas
+
+## R — Redesign (target Sun 2026-12-27)
+
+- [x] R-00 Requirements interview → PRD phase 2, D-008..D-012 drafts
+- [ ] R-01 Mockups: 3 directions × (landing + MCM style page) → Evan picks (D-012)
+- [ ] R-02 Content model: one `Style` type for all 23; migrate the 18, restore MCM from its
+      artifact, neutral-voice pass (facts kept)
+- [ ] R-03 Draft Bauhaus, Art Nouveau, 1970s, Wabi-sabi from cited sources (sources in data)
+- [ ] R-04 Build: design tokens + CSS from the chosen mockup; index + style page renderers;
+      pre-render `/styles/<slug>/` in the Vite build
+- [ ] R-05 Drawings: restyle the room system; new rooms for MCM + the four new styles
+- [ ] R-06 Tests: completeness, pages, links/CSP, axe; retire golden (D-008)
+- [ ] R-07 CONTENT-REVIEW over all 23 → Evan ticks; screenshots → Evan reviews
+- [ ] R-08 Review + merge; verify live; OG image refresh; enki card copy update

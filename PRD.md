@@ -94,3 +94,52 @@ Evan to adjudicate; nothing is auto-actioned.
 
 - `*.workers.dev` stays on alongside the custom domain (the proposed default, confirmed with the
   decisions 2026-12-24): PR previews keep working, and the page is public anyway.
+
+---
+
+# Phase 2 — Redesign: a general exploration of interior design
+
+Interview: 2026-12-25. Decisions D-008 to D-012 in `DECISIONS.md` (drafts). Live by
+**Sun 2026-12-27**; the current site stays up until the redesign replaces it.
+
+## Goals
+
+1. **Look good to a graphic designer.** A real type system, grid and colour logic, chosen by
+   Evan from 2–3 mockups (landing + one style page each) before any build (D-012).
+2. **General exploration, neutral voice** (D-010). Global Village stops being the hero and
+   becomes one style among equals. The personal framing goes: MCM as "a look to avoid",
+   the "close to Global Village" tags, the "Bringing it into a bedroom today" list as GV-only.
+3. **Index + a page per style** (D-009). A landing page (timeline and a browsable grid of all
+   styles) links to one page per style at `/styles/<slug>/`, each pre-rendered to static HTML.
+4. **23 styles at the same depth:** today's 18 (Global Village included), mid-century modern
+   restored from its artifact (`DC6ZivNTBcqj3YRAgTABqD`), and four new ones: Bauhaus, Art
+   Nouveau, 1970s, Wabi-sabi (D-011).
+5. **Each style page:** room drawing, era, short essay, palette (named swatches), the features
+   that give it away, materials, motifs, relatives and how to tell it apart, famous pieces or
+   places where the source has them, history beats, photo and reading links.
+6. **Drawings:** keep one procedurally drawn room per style, restyled to one consistent
+   illustration system matching the chosen direction; new rooms for MCM and the four new
+   styles; small object sketches on style pages where useful.
+
+## Content rules
+
+- Existing fact-checked copy is reused; any rewrite for the neutral voice keeps its facts.
+- MCM's copy gets a fresh CONTENT-REVIEW pass; the four new styles' copy is drafted from
+  cited public sources (each fact with a source URL in the data), never from memory alone.
+- `CONTENT-REVIEW.md` is regenerated over all 23 styles; every row ticked gates the launch.
+
+## Check (replaces golden parity, D-008)
+
+- Data completeness: every style has every required field, valid colours, a drawing, a slug.
+- Pages: each style page and the index build, link to each other, and pass the site checks
+  (link hosts, https, CSP allowlist, no network calls) and an automated accessibility check
+  (axe-core in jsdom: landmarks, labels, alt text, heading order; colour contrast is checked
+  in the screenshot review instead, since jsdom has no layout).
+- Visual: headless-Chrome screenshots of the index and a sample of style pages at desktop and
+  phone widths, for Evan to review at each merge.
+- Unit tests for the drawing primitives and renderers continue.
+
+## Non-goals
+
+- A CMS, search backend, accounts or user-saved state.
+- Photos hosted on the site (licensing); photos stay outbound links.
