@@ -13,7 +13,7 @@ test("named interior-design, matching the Workers Builds project", () => {
 
 test("serves the Vite output directory with no Worker script", () => {
   expect(config.assets.directory).toBe("./dist");
-  expect(vite).toContain('outDir: "dist"');
+  expect(vite).toContain('outDir: resolve("dist")');
   expect(config.main).toBeUndefined();
   expect(config.assets.run_worker_first).toBeUndefined();
 });

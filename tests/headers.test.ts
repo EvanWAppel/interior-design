@@ -2,6 +2,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { expect, test } from "vitest";
+import { PAGES } from "./helpers.ts";
 
 const headers = readFileSync("public/_headers", "utf8");
 const csp: Record<string, string[]> = Object.fromEntries(
@@ -13,8 +14,8 @@ const csp: Record<string, string[]> = Object.fromEntries(
       return [k, v];
     }),
 );
-const html = readFileSync("index.html", "utf8");
-const sources = [html, ...readdirSync("src").map((f) => readFileSync(join("src", f), "utf8"))];
+const pages = Object.values(PAGES);
+const sources = [...pages, ...readdirSync("src", { recursive: true, encoding: "utf8" }).filter((f) => /\.(ts|css)$/.test(f)).map((f) => readFileSync(join("src", f), "utf8"))];
 
 test("headers apply to every path", () => {
   expect(headers).toMatch(/^\/\*$/m);
@@ -23,7 +24,7 @@ test("headers apply to every path", () => {
 test("scripts: self plus the Cloudflare analytics beacon, nothing inline", () => {
   expect(csp["script-src"]).toEqual(["'self'", "https://static.cloudflareinsights.com"]);
   expect(csp["connect-src"]).toEqual(["'self'", "https://cloudflareinsights.com"]);
-  expect(html).not.toMatch(/<script(?![^>]*\bsrc=)[^>]*>/);
+  for (const html of pages) expect(html).not.toMatch(/<script/);
 });
 
 test("no inline event handlers anywhere, since script-src forbids them", () => {
@@ -33,7 +34,7 @@ test("no inline event handlers anywhere, since script-src forbids them", () => {
 test("fonts and styles allow Google Fonts and the page's inline styles", () => {
   expect(csp["style-src"]).toEqual(["'self'", "'unsafe-inline'", "https://fonts.googleapis.com"]);
   expect(csp["font-src"]).toEqual(["https://fonts.gstatic.com"]);
-  expect(html).toContain("https://fonts.googleapis.com/css2");
+  for (const html of pages) expect(html).toContain("https://fonts.googleapis.com/css2");
 });
 
 test("locked down otherwise", () => {

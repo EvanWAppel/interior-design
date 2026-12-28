@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" role="img" aria-label="Sketch of a mid-century modern living room: wall of glass, walnut credenza on tapered legs, low sofa, sunburst clock, globe pendant, lounge chair, kidney-shaped coffee table and a planter on hairpin legs">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc3c4"></stop><stop offset="1" stop-color="#d9e6c9"></stop></linearGradient>
+    <linearGradient id="wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b36c35"></stop><stop offset="1" stop-color="#8a4d22"></stop></linearGradient>
+   </defs>
+   <rect width="680" height="460" fill="#f4efe4"></rect>
+   <!-- window wall -->
+   <rect x="300" y="30" width="360" height="300" fill="url(#sky)"></rect>
+   <path d="M330 330 q60 -90 140 -60 q60 -50 120 10 q40 -20 70 20v30z" fill="#7d9a52" opacity=".8"></path>
+   <path d="M300 30h360v300h-360z M420 30v300 M540 30v300" fill="none" stroke="#2b2620" stroke-width="7"></path>
+   <!-- wood ceiling -->
+   <rect width="680" height="26" fill="#a0602e"></rect>
+   <g stroke="#7a4520" stroke-width="2">
+    <path d="M60 0v26M140 0v26M220 0v26M300 0v26M380 0v26M460 0v26M540 0v26M620 0v26"></path></g>
+   <!-- sunburst clock -->
+   <g transform="translate(150 120)" stroke="#c88a22" stroke-width="4" stroke-linecap="round">
+    <path d="M0 -60v18M0 60v-18M-60 0h18M60 0h-18M42 -42l-12 12M-42 42l12 -12M42 42l-12 -12M-42 -42l12 12M23 -55l-7 16M-23 55l7 -16M55 23l-16 -7M-55 -23l16 7M23 55l-7 -16M-23 -55l7 16M55 -23l-16 7M-55 23l16 -7"></path>
+    <circle r="26" fill="#c88a22" stroke="none"></circle>
+    <circle r="16" fill="#f4efe4" stroke="none"></circle>
+    <path d="M0 0v-11M0 0l8 4" stroke="#2b2620" stroke-width="2.5"></path>
+   </g>
+   <!-- globe pendant -->
+   <path d="M470 26v80" stroke="#2b2620" stroke-width="2"></path>
+   <circle cx="470" cy="126" r="24" fill="#fdf6e4" stroke="#e6dcc6" stroke-width="2"></circle>
+   <!-- floor -->
+   <rect y="330" width="680" height="130" fill="#d9c7a3"></rect>
+   <path d="M0 330h680" stroke="#2b2620" stroke-width="3"></path>
+   <!-- credenza -->
+   <g transform="translate(40 240)">
+    <rect width="230" height="62" rx="3" fill="url(#wd)"></rect>
+    <rect x="8" y="8" width="68" height="46" fill="#9a5a2a"></rect><rect x="82" y="8" width="68" height="46" fill="#9a5a2a"></rect><rect x="156" y="8" width="66" height="46" fill="#9a5a2a"></rect>
+    <path d="M70 24v14M144 24v14M162 24v14" stroke="#3a2412" stroke-width="3" stroke-linecap="round"></path>
+    <path d="M14 62l-6 30M216 62l6 30" stroke="#5a3a24" stroke-width="7" stroke-linecap="round"></path>
+    <!-- vase and lamp -->
+    <path d="M30 0q-8 -26 6 -40q14 14 6 40z" fill="#d1612a"></path>
+    <path d="M180 0h20l-4 -24h-12z" fill="#2a7f86"></path><path d="M172 -24h36l-8 -26h-20z" fill="#f6f0e2" stroke="#d9cdb3"></path>
+   </g>
+   <!-- rug -->
+   <ellipse cx="370" cy="405" rx="250" ry="34" fill="#6f7a2e"></ellipse>
+   <ellipse cx="370" cy="405" rx="220" ry="26" fill="none" stroke="#e2a92a" stroke-width="3"></ellipse>
+   <!-- sofa -->
+   <g transform="translate(200 300)">
+    <rect x="10" y="0" width="250" height="44" rx="6" fill="#d1612a"></rect>
+    <rect x="0" y="34" width="270" height="34" rx="6" fill="#d1612a"></rect>
+    <rect x="0" y="52" width="270" height="16" rx="4" fill="#000" opacity=".12"></rect>
+    <path d="M90 6v30M180 6v30" stroke="#000" stroke-opacity=".15" stroke-width="3"></path>
+    <path d="M18 68l-10 30M252 68l10 30" stroke="#5a3a24" stroke-width="7" stroke-linecap="round"></path>
+   </g>
+   <!-- kidney coffee table -->
+   <g transform="translate(330 398)">
+    <path d="M-70 0q-20 -22 20 -26q30 -2 50 6q40 -14 70 0q20 14 -10 24q-70 10 -130 -4z" fill="#a0602e"></path>
+    <path d="M-40 4l-8 22M40 4l8 22M0 6v20" stroke="#5a3a24" stroke-width="5" stroke-linecap="round"></path>
+   </g>
+   <!-- lounge chair -->
+   <g transform="translate(560 330)">
+    <path d="M-50 -110q-12 30 -4 70l58 6q-10 -36 4 -74z" fill="#3a2a20"></path>
+    <path d="M-48 -104q-8 26 -2 58l46 4q-6 -30 4 -60z" fill="#7a4520"></path>
+    <path d="M-58 -42h90q12 0 12 14v14h-108q-6 -24 6 -28z" fill="#2b2620"></path>
+    <path d="M-60 -14h110" stroke="#7a4520" stroke-width="6"></path>
+    <path d="M-10 -14v18M-30 4h40" stroke="#555" stroke-width="5" stroke-linecap="round"></path>
+    <path d="M44 -6h50l-6 10h-38z" fill="#2b2620"></path><path d="M70 4v14M56 18h28" stroke="#555" stroke-width="4" stroke-linecap="round"></path>
+   </g>
+   <!-- planter on hairpin legs -->
+   <g transform="translate(640 300)">
+    <path d="M-20 0h40l-6 22h-28z" fill="#f6f0e2" stroke="#d9cdb3" stroke-width="2"></path>
+    <path d="M-12 22l-6 30M12 22l6 30M-6 22l4 30M6 22l-4 30" stroke="#2b2620" stroke-width="2"></path>
+    <g fill="#4d7a3a"><path d="M-4 0q-10 -40 -2 -70q6 34 6 70z"></path><path d="M2 0q6 -36 16 -54q-2 30 -8 54z"></path><path d="M-8 0q-16 -24 -20 -44q14 16 22 44z"></path></g>
+   </g>
+  </svg>

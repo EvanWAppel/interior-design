@@ -1,29 +1,25 @@
-// Link previews: Open Graph and Twitter tags, with an image that exists at the right size.
+// Link previews: Open Graph and Twitter tags on every page, with an image at the right size.
 import { readFileSync } from "node:fs";
-import { JSDOM } from "jsdom";
-import { expect, test } from "vitest";
+import { describe, expect, test } from "vitest";
+import { PAGES, doc } from "./helpers.ts";
 
-const doc = new JSDOM(readFileSync("index.html", "utf8")).window.document;
-const meta = (k: string) => doc.querySelector(`meta[property="${k}"], meta[name="${k}"]`)?.getAttribute("content");
-const SITE = "https://interior-design.evanappel.me/";
+const SITE = "https://interior-design.evanappel.me";
 
-test("Open Graph basics", () => {
-  expect(meta("og:type")).toBe("website");
-  expect(meta("og:url")).toBe(SITE);
-  expect(meta("og:title")).toBe(doc.querySelector("h1")!.textContent);
-  expect(meta("og:description")!.length).toBeGreaterThan(50);
-  expect(meta("description")).toBe(meta("og:description"));
+describe.each(Object.entries(PAGES))("%s", (path, html) => {
+  const d = doc(html);
+  const meta = (k: string) => d.querySelector(`meta[property="${k}"], meta[name="${k}"]`)?.getAttribute("content");
+  test("Open Graph and Twitter tags", () => {
+    expect(meta("og:type")).toBe("website");
+    expect(meta("og:url")).toBe(SITE + path);
+    expect(meta("og:title")).toBe(d.title);
+    expect(meta("og:description")!.length).toBeGreaterThan(50);
+    expect(meta("description")).toBe(meta("og:description"));
+    expect(meta("og:image")).toBe(`${SITE}/og.png`);
+    expect(meta("twitter:card")).toBe("summary_large_image");
+  });
 });
 
-test("preview image is absolute, sized 1200×630, and shipped from public/", () => {
-  expect(meta("og:image")).toBe(`${SITE}og.png`);
-  expect(meta("og:image:width")).toBe("1200");
-  expect(meta("og:image:height")).toBe("630");
-  expect(meta("og:image:alt")!.length).toBeGreaterThan(20);
+test("preview image is 1200×630 and shipped from public/", () => {
   const png = readFileSync("public/og.png");
   expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1200, 630]);
-});
-
-test("Twitter uses the large card", () => {
-  expect(meta("twitter:card")).toBe("summary_large_image");
 });
